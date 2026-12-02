@@ -25,7 +25,7 @@
      leva ao WhatsApp do Guilherme com a mensagem pronta. Nome provisorio.
   3. CORRESPONDENCIAS: card de noite que leva a /correspondencias.
   4. OBRAS: a pintura de cada card esta no style="--img:url('...')".
-  5. BLACK NOVEMBER: card temporario no topo (CSS .card-black, funcao vsBlack).
+  5. BLACK NOVEMBER: card temporario no topo (CSS .card-black), leva a /black/venda.html.
      Tirar depois que a Black fechar.
 -->
 
@@ -280,15 +280,15 @@ dialog.vs-contato{margin:auto} /* o * { margin: 0 } desta pagina tirava a janela
 
   <main>
 
-    <!-- BLACK NOVEMBER: card temporario no topo. Leva ao grupo do WhatsApp pelo
-         mesmo formulario da pagina /black (nome e telefone antes de entrar). -->
-    <a class="card card-black" href="https://chat.whatsapp.com/EuikHkBpzKpC0NvL6xvXBI" rel="noopener" onclick="return vsBlack(this.querySelector('.btn'))">
+    <!-- BLACK NOVEMBER: card temporario no topo. Leva direto as ofertas
+         (/black/venda.html) e some sozinho depois de 2/12/2026, 23h59. -->
+    <a class="card card-black" id="card-black" href="/black/venda.html">
       <div class="iluminura" aria-hidden="true"></div>
       <div class="conteudo">
-        <span class="eyebrow">Black November</span>
-        <h2>As condi&ccedil;&otilde;es abrem no grupo.</h2>
-        <p id="black-quando">Mapa Natal, Sinastria e a forma&ccedil;&atilde;o em astrologia, primeiro no grupo do WhatsApp: <b style="white-space:nowrap">16 de novembro, &agrave;s 8h</b>.</p>
-        <span class="btn">Entrar no grupo</span>
+        <span class="eyebrow">Black November &middot; &uacute;ltimo dia</span>
+        <h2>A Black fecha hoje.</h2>
+        <p>O Mapa Natal sai de R$ 697 por <b>R$ 397</b>, e mais oito condi&ccedil;&otilde;es, at&eacute; <b style="white-space:nowrap">hoje, 2 de dezembro, &agrave;s 23h59</b>.</p>
+        <span class="btn">Ver as ofertas</span>
       </div>
     </a>
 
@@ -363,20 +363,9 @@ dialog.vs-contato{margin:auto} /* o * { margin: 0 } desta pagina tirava a janela
 </div>
 
 <script>
-function vsBlack(b){
-  if(typeof vsContato!=="function")return true;
-  return vsContato("Black November",b,{
-    titulo:"Falta pouco.",
-    texto:"Escreva seu nome e seu WhatsApp. Em seguida, o grupo abre e você já está dentro.",
-    aviso:"Seu número fica só com a Via Simbólica.",
-    botao:"ENTRAR NO GRUPO",
-    aguarde:"ABRINDO O GRUPO…",
-    destino:"https://chat.whatsapp.com/EuikHkBpzKpC0NvL6xvXBI"
-  });
-}
-if(Date.now()>=Date.parse("2026-11-16T08:00:00-03:00")){
-  var q=document.getElementById("black-quando");
-  if(q)q.innerHTML="As condi&ccedil;&otilde;es para o Mapa Natal, a Sinastria e a forma&ccedil;&atilde;o em astrologia <b>j&aacute; est&atilde;o abertas</b> no grupo do WhatsApp.";
+if(Date.now()>Date.parse("2026-12-02T23:59:59-03:00")){
+  var cb=document.getElementById("card-black");
+  if(cb)cb.style.display="none";
 }
 </script>
 </body>
