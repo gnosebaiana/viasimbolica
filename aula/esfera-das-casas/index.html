@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A esfera das Casas em 3D — Regiomontano, Campanus e Plácido</title>
+<style>
+ :root{--bg:#faf7f0;--ink:#2b2b2b;--hs:#6f4bd8;--line:#e2ddd0}
+ *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+ body{margin:0;font-family:-apple-system,system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.45}
+ header{padding:14px 18px 6px;max-width:1500px;margin:0 auto}
+ h1{font-size:23px;margin:0 0 4px}header p{margin:0;font-size:15px;color:#555}
+ #grid{display:grid;gap:14px;padding:10px 14px 14px;max-width:1500px;margin:0 auto;grid-template-columns:minmax(0,1fr);grid-template-areas:"top" "stage" "more"}
+ @media (min-width:900px) and (orientation:landscape){#grid{grid-template-columns:minmax(0,1fr) 410px;grid-template-areas:"stage top" "stage more";align-items:start}}
+ #top{grid-area:top}#stage{grid-area:stage}#more{grid-area:more}
+ .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+ .card h2{font-size:16px;margin:0 0 8px}
+ .grp{margin:0 0 12px}.grp:last-child{margin-bottom:0}
+ .lab{display:flex;justify-content:space-between;gap:8px;font-size:15px;margin:2px 0 4px;font-weight:600}
+ .lab span:last-child{font-variant-numeric:tabular-nums;font-weight:500;color:#444}
+ .btns{display:flex;flex-wrap:wrap;gap:8px}
+ button{font:inherit;font-size:16px;min-height:48px;padding:8px 14px;border:1.5px solid #cfc7b2;background:#f6f1e4;border-radius:12px;cursor:pointer;touch-action:manipulation;color:var(--ink)}
+ button.on{background:var(--hs);border-color:var(--hs);color:#fff;font-weight:600}
+ button.pri{background:#2e9e6b;border-color:#2e9e6b;color:#fff;font-weight:600}
+ .chips button{min-width:52px;padding:8px 6px}
+ input[type=range]{width:100%;height:44px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;touch-action:pan-y}
+ input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:5px;background:#d9d1bd}
+ input[type=range]::-moz-range-track{height:10px;border-radius:5px;background:#d9d1bd}
+ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:var(--hs);border:3px solid #fff;box-shadow:0 1px 4px #0006;margin-top:-12px}
+ input[type=range]::-moz-range-thumb{width:30px;height:30px;border-radius:50%;background:var(--hs);border:3px solid #fff}
+ label.t{display:flex;align-items:center;gap:12px;min-height:46px;font-size:16px;cursor:pointer}
+ label.t input{width:26px;height:26px;flex:none;accent-color:var(--hs)}
+ canvas{width:100%;display:block;background:#fffdf8;border:1px solid #ddd;border-radius:14px;touch-action:none;cursor:grab;margin:0 auto}
+ canvas:active{cursor:grabbing}
+ .hint{font-size:14px;color:#666;margin:8px 2px 0}
+ .legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;margin:8px 2px 0}.legend i{display:inline-block;width:14px;height:6px;border-radius:3px;margin-right:6px;vertical-align:middle}
+ #cur{font-size:15px;background:#f1ecff;border:1px solid #d9ccff;border-radius:10px;padding:10px 12px;margin-top:8px;display:none}
+ section.wide{max-width:1500px;margin:0 auto;padding:0 14px 14px}
+ table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+ th,td{padding:6px 8px;border-bottom:1px solid #eee;text-align:left}th{font-size:13px;color:#666;font-weight:600}
+ td.d{background:#fff3d6}
+ .two{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+ .bb{font-size:16px;line-height:1.5}.bb ul{padding-left:20px;margin:6px 0}.bb li{margin:8px 0}.bb q{font-style:italic}
+ .pg{display:inline-block;background:#eef5ff;border:1px solid #c9dcf7;border-radius:6px;padding:0 6px;font-size:13px;font-weight:600;margin-right:4px}
+ small{color:#666}
+ .cls{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.cls div{border:1px solid var(--line);border-radius:10px;padding:10px;background:#fcfaf4}
+</style></head><body>
+<header><h1>A esfera das Casas: como o céu é dividido em 12 setores</h1>
+<p>Arraste a esfera para girar, belisque para aproximar. Os controles ficam em cima ou ao lado do desenho.</p></header>
+<div id="grid">
+ <div id="top" class="card">
+  <div class="grp"><div class="lab"><span>Sistema de Casas</span></div>
+   <div class="btns" id="bSys"><button data-v="reg">Regiomontano</button><button data-v="camp">Campanus</button><button data-v="plac">Plácido</button></div></div>
+  <div class="grp"><div class="lab"><span>Latitude do lugar</span><span id="vLat"></span></div>
+   <input type="range" id="sLat" min="-66" max="66" step="0.1" value="-3.119" aria-label="Latitude">
+   <div class="btns" id="bPlace"><button data-v="-3.119">Manaus 3°S</button><button data-v="-29.26">Garibaldi 29°S</button><button data-v="0">Equador</button></div></div>
+  <div class="grp"><div class="lab"><span>Hora sideral (giro do céu)</span><span id="vTh"></span></div>
+   <input type="range" id="sTh" min="0" max="24" step="0.01" value="15.857" aria-label="Hora sideral">
+   <div class="btns"><button id="bM1">−1 h</button><button id="bP1">+1 h</button><button id="bPlay">▶ Girar</button><button id="pLara" class="pri">Céu da Lara</button></div></div>
+  <div class="grp"><div class="lab"><span>Vista</span></div>
+   <div class="btns"><button id="vMap">Vista de mapa (como na carta)</button><button id="v3d">Vista 3D</button></div></div>
+ </div>
+ <div id="stage"><canvas id="cv" width="900" height="900"></canvas>
+  <div class="legend"><span><i style="background:#2e9e6b"></i>horizonte</span><span><i style="background:#1aa6b7"></i>meridiano</span><span><i style="background:#9b59b6"></i>1º vertical</span><span><i style="background:#2f7de1"></i>equador celeste</span><span><i style="background:#6f4bd8"></i>círculos das casas</span><span><i style="background:#d9a21b"></i>eclíptica</span><span><i style="background:#e0457b"></i>planetas de Lara</span></div>
+  <p class="hint" id="sysnote"></p>
+  <p class="hint">Linhas claras ou tracejadas ficam atrás da esfera ou abaixo do horizonte.</p></div>
+ <div id="more" class="card">
+  <div class="grp"><div class="lab"><span>Casa em foco (toque numa casa)</span></div>
+   <div class="btns chips" id="bFocus"></div><div id="cur"></div></div>
+  <div class="grp"><div class="lab"><span>O que mostrar</span></div>
+   <label class="t"><input type="checkbox" id="tHouses" checked>Círculos das casas</label>
+   <label class="t"><input type="checkbox" id="tEqdiv" checked>Divisão do equador em arcos de 30°</label>
+   <label class="t"><input type="checkbox" id="tRefs" checked>Meridiano e primeiro vertical</label>
+   <label class="t"><input type="checkbox" id="tSigns">Os 12 signos na eclíptica</label>
+   <label class="t"><input type="checkbox" id="tPlan" checked>Os sete planetas de Lara</label>
+   <label class="t"><input type="checkbox" id="tStars" checked>Estrelas</label></div>
+ </div>
+</div>
+<section class="wide"><div class="two">
+ <div class="card"><h2>Cúspides nos três sistemas (céu mostrado)</h2><div id="tblC"></div>
+  <small id="noteC"></small></div>
+ <div class="card"><h2>Os planetas de Lara em cada casa (céu mostrado)</h2><div id="tblP"></div>
+  <small>Planetas de 02/03/1988, 05:10, Manaus (Swiss Ephemeris, posições geocêntricas). Pela regra de Lilly, um planeta a menos de 5° antes da cúspide da casa seguinte conta nela. Se você girar o céu ou mudar a latitude, as casas mudam, mas os planetas continuam nos mesmos graus do zodíaco.</small></div>
+</div></section>
+<section class="wide"><div class="two">
+ <div class="card bb"><h2>O que Barbault diz sobre as Casas</h2>
+  <small>Resumo meu do Manual Prático de Astrologia (Europa-América). As citações são curtas e as páginas são as do livro.</small>
+  <ul>
+   <li><span class="pg">p. 28</span>A esfera dos signos foi dividida <q>tomando-se o equador (grande círculo de base do movimento diurno) como círculo de equipartição de doze sectores chamados Casas</q>. A divisão em Casas acompanha o movimento diurno.</li>
+   <li><span class="pg">p. 29</span>Cada Casa corresponde a duas horas planetárias e <q>os astros ocupam as 12 Casas na ordem inversa da sua numeração</q>. A Casa XII tem os astros nas duas primeiras horas do dia; a VI, nas duas primeiras da noite; a I, nas duas últimas da noite.</li>
+   <li><span class="pg">p. 29</span>O Ascendente é a <q>ponta</q> (cúspide) da Casa I, o Meio-do-Céu é a ponta da X, o Descendente a da VII e o Fundo-do-Céu a da IV. <q>As Casas XII a VII inclusive são Casas diurnas, e as Casas VI a I nocturnas.</q></li>
+   <li><span class="pg">p. 29</span><q>Contadas no equador celeste, as Casas são iguais (30° como os signos)</q>, mas quanto maior a latitude, mais desigual fica a extensão delas na eclíptica. É exatamente o que você vê no modelo ao mudar de Manaus para Garibaldi.</li>
+   <li><span class="pg">p. 29</span>Ele cita a divisão de Ptolomeu e Plácido de Tito, e também os sistemas de Regiomontanus e Campanus. Diz que Regiomontanus e Campanus fazem uma divisão geométrica do espaço, enquanto o sistema de Plácido tem caráter horário, conforme a natureza do movimento diurno. <q>Só variam as posições das pontas das Casas intercalares</q>; os quatro ângulos (AS, MC, DS, FC) são os mesmos em todos os sistemas.</li>
+   <li><span class="pg">p. 100</span>Antes das doze Casas, durante muito tempo a única subdivisão foi a dos quatro pontos angulares. Depois se notou que em cada ângulo há uma zona de nascente, a culminação e uma zona de poente, o que levou ao tema com oito Casas e depois ao de doze.</li>
+   <li><span class="pg">p. 101</span>As Casas são <q>os signos dum zodíaco terrestre</q>; ele prefere chamá-las <q>sectores</q>. O sector não diz se a pessoa terá fortuna, mas como ela se comporta diante do assunto daquele sector.</li>
+   <li><span class="pg">p. 102</span>Lista dos sectores: I o mundo do Eu; II o mundo do ter, o dinheiro; III os contactos imediatos, irmãos, estudos; IV o mundo familiar, o lar; V o mundo criativo, amores, filhos; VI o mundo doméstico, saúde, trabalho; VII o complementar ou oposto, casamento, associações; VIII as crises, a morte, heranças; IX o longínquo, viagens, filosofia, religião; X o mundo social, profissão, honras; XI o mundo das afinidades, amizades; XII o mundo da provação, doenças, cativeiros. Os eixos opostos têm sentidos paralelos (III–IX viagens; II–VIII dinheiro; V–XI trocas afetivas; VI–XII saúde); só I–VII e IV–X parecem complementares ou antagonistas.</li>
+  </ul>
+  <small>Nota: na p. 29 Barbault descreve cada Casa como <q>um terço do seu semiarco</q>, que é a ideia de Plácido, e também como um arco de 30° no equador, que é a construção de Regiomontano. O modelo mostra os dois métodos separados.</small></div>
+ <div class="card bb"><h2>Casas angulares, sucedentes e cadentes</h2>
+  <p>Explicação minha, na linha da tradição de Lilly e Frawley; Barbault, nas páginas lidas, não usa esses três nomes.</p>
+  <div class="cls">
+   <div><b>Angulares: I, IV, VII, X.</b> Ficam nas pontas dos quatro ângulos (Ascendente, Fundo do Céu, Descendente, Meio do Céu). São os pontos de nascer, culminar, pôr-se e culminar embaixo; a tradição os vê como os mais visíveis e ativos.</div>
+   <div><b>Sucedentes: II, V, VIII, XI.</b> Vêm logo depois de cada ângulo. Sustentam e dão continuidade ao que o ângulo anterior começa.</div>
+   <div><b>Cadentes: III, VI, IX, XII.</b> Vêm antes do ângulo seguinte e “caem” para longe dele, como a zona que antecede o nascente ou o poente. A tradição os vê como os mais discretos.</div>
+  </div>
+  <p>Repare no modelo: as Casas I, IV, VII e X são as cunhas que começam nos quatro ângulos. Com a Casa em foco acesa você vê a cunha, o arco de 30° no equador e o trecho da eclíptica que ela cobre.</p>
+  <h2>Como o modelo constrói as Casas</h2>
+  <ol>
+   <li><b>Regiomontano:</b> o equador celeste é cortado em 12 arcos de 30°, a partir do ponto leste. Por cada ponto passa um círculo que liga o Norte e o Sul do horizonte.</li>
+   <li><b>Cúspide:</b> onde cada círculo corta a eclíptica. Os que passam pelo ponto leste e pelo meridiano dão o Ascendente e o Meio do Céu.</li>
+   <li><b>Campanus:</b> a mesma ideia, mas os 12 arcos de 30° são cortados no primeiro vertical, não no equador.</li>
+   <li><b>Plácido:</b> as cúspides saem da divisão do tempo que o ponto leva para nascer e culminar, e por isso não formam círculos máximos; o modelo mostra só as cúspides na eclíptica.</li>
+  </ol>
+  <small>Os três sistemas foram conferidos contra a Swiss Ephemeris 2.10.</small></div>
+</div></section>
+<script>
+(function(){
+const D = Math.PI / 180;
+const EPS = 23.4393 * D;
+const BLUE = "#2f7de1";
+const GOLD = "#d9a21b";
+const GREEN = "#2e9e6b";
+const TEAL = "#1aa6b7";
+const VIOL = "#9b59b6";
+const PINK = "#e0457b";
+const RED = "#c0392b";
+const HOUSE = "#6f4bd8";
+const SIGNS = ["Áries", "Touro", "Gêmeos", "Câncer", "Leão", "Virgem", "Libra", "Escorpião", "Sagitário", "Capricórnio", "Aquário", "Peixes"];
+const GLY = ["♈", "♉", "♊", "♋", "♌", "♍", "♎", "♏", "♐", "♑", "♒", "♓"].map((s) => s + "\uFE0E");
+const ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
+const MANAUS = -3.119;
+const GARIBALDI = -29.26;
+const LARA_TH = 237.8554;
+
+                                   
+                                   
+                                                                                                                                                                    
+                                                      
+                                           
+
+const PLANETS                                                       = [
+  { k: "Sol", g: "☉", lon: 342.01071, lat: 0.00013 },
+  { k: "Lua", g: "☽", lon: 148.05933, lat: 2.23616 },
+  { k: "Mercúrio", g: "☿", lon: 315.51929, lat: 0.48788 },
+  { k: "Vênus", g: "♀", lon: 25.42676, lat: 0.88671 },
+  { k: "Marte", g: "♂", lon: 276.03586, lat: -0.30541 },
+  { k: "Júpiter", g: "♃", lon: 28.71874, lat: -1.03532 },
+  { k: "Saturno", g: "♄", lon: 271.28079, lat: 1.12164 },
+];
+
+const mod360 = (x        )         => ((x % 360) + 360) % 360;
+function ecl2eq(lon        , lat        )     {
+  const l = lon * D;
+  const b = lat * D;
+  const cb = Math.cos(b);
+  return [cb * Math.cos(l), cb * Math.sin(l) * Math.cos(EPS) - Math.sin(b) * Math.sin(EPS), cb * Math.sin(l) * Math.sin(EPS) + Math.sin(b) * Math.cos(EPS)];
+}
+// equatorial (x para γ, z para o polo) -> local (x Leste, y Norte, z Zênite)
+function toENU(v    , phi        , th        )     {
+  const t = th * D;
+  const p = phi * D;
+  const E = -Math.sin(t) * v[0] + Math.cos(t) * v[1];
+  const u = Math.cos(t) * v[0] + Math.sin(t) * v[1];
+  return [E, v[2] * Math.cos(p) - u * Math.sin(p), v[2] * Math.sin(p) + u * Math.cos(p)];
+}
+function ascOf(th        , phi        )         {
+  return mod360(Math.atan2(Math.cos(th * D), -(Math.sin(th * D) * Math.cos(EPS) + Math.tan(phi * D) * Math.sin(EPS))) / D);
+}
+function mcOf(th        )         {
+  let m = mod360(Math.atan2(Math.tan(th * D), Math.cos(EPS)) / D);
+  if (Math.abs(((m - th + 540) % 360) - 180) > 90) m = (m + 180) % 360;
+  return m;
+}
+// ponto do equador a (ascensão reta) -> vetor local
+const eqPoint = (ra        , phi        , th        )     => toENU([Math.cos(ra * D), Math.sin(ra * D), 0], phi, th);
+// ponto do primeiro vertical, b graus a partir do Leste, descendo pelo Nadir
+const pvPoint = (b        )     => [Math.cos(b * D), 0, -Math.sin(b * D)];
+// semicírculo máximo do Norte ao Sul passando por q
+function semi(q    , n        )       {
+  const m = Math.hypot(q[0], q[2]) || 1;
+  const u0 = q[0] / m;
+  const u2 = q[2] / m;
+  const out       = [];
+  for (let i = 0; i <= n; i++) {
+    const t = (Math.PI * i) / n;
+    out.push([Math.sin(t) * u0, Math.cos(t), Math.sin(t) * u2]);
+  }
+  return out;
+}
+// longitude em que o círculo máximo (N, q, S) corta a eclíptica
+function cuspFromQ(q    , phi        , th        )         {
+  const n     = [q[2], 0, -q[0]];
+  const e0 = toENU(ecl2eq(0, 0), phi, th);
+  const e9 = toENU(ecl2eq(90, 0), phi, th);
+  const A = n[0] * e0[0] + n[1] * e0[1] + n[2] * e0[2];
+  const B = n[0] * e9[0] + n[1] * e9[1] + n[2] * e9[2];
+  let lam = Math.atan2(-A, B) / D;
+  const p = toENU(ecl2eq(lam, 0), phi, th);
+  if (p[0] * q[0] + p[2] * q[2] < 0) lam += 180;
+  return mod360(lam);
+}
+function eclFromRA(ra        )         {
+  return mod360(Math.atan2(Math.sin(ra * D), Math.cos(ra * D) * Math.cos(EPS)) / D);
+}
+function placCusp(th        , phi        , mode        )         {
+  // mode: 11, 12 (acima do horizonte) ou 2, 3 (abaixo)
+  let ra = th + 30 * (mode === 11 ? 1 : mode === 12 ? 2 : mode === 2 ? 4 : 5);
+  for (let i = 0; i < 60; i++) {
+    const lam = eclFromRA(ra) * D;
+    const dec = Math.asin(Math.sin(EPS) * Math.sin(lam));
+    const c = -Math.tan(phi * D) * Math.tan(dec);
+    if (Math.abs(c) > 1) return NaN;
+    const dsa = Math.acos(c) / D;
+    const nsa = 180 - dsa;
+    const next = th + (mode === 11 ? dsa / 3 : mode === 12 ? (2 * dsa) / 3 : mode === 2 ? dsa + nsa / 3 : dsa + (2 * nsa) / 3);
+    if (Math.abs(next - ra) < 1e-9) {
+      ra = next;
+      break;
+    }
+    ra = next;
+  }
+  return eclFromRA(ra);
+}
+// 12 cúspides (índice 0 = casa I)
+function cuspsOf(sys     , phi        , th        )           {
+  const c           = [];
+  if (sys === "plac") {
+    const asc = ascOf(th, phi);
+    const mc = mcOf(th);
+    const c11 = placCusp(th, phi, 11);
+    const c12 = placCusp(th, phi, 12);
+    const c2 = placCusp(th, phi, 2);
+    const c3 = placCusp(th, phi, 3);
+    return [asc, c2, c3, mod360(mc + 180), mod360(c11 + 180), mod360(c12 + 180), mod360(asc + 180), mod360(c2 + 180), mod360(c3 + 180), mc, c11, c12];
+  }
+  for (let k = 0; k < 12; k++) {
+    const q = sys === "reg" ? eqPoint(th + 90 + 30 * k, phi, th) : pvPoint(30 * k);
+    c.push(cuspFromQ(q, phi, th));
+  }
+  return c;
+}
+function houseOf(lon        , cusps          )                             {
+  let geo = 0;
+  for (let k = 0; k < 12; k++) {
+    const a = cusps[k];
+    const b = cusps[(k + 1) % 12];
+    const span = mod360(b - a);
+    if (mod360(lon - a) < span) geo = k;
+  }
+  const nextC = cusps[(geo + 1) % 12];
+  const h = mod360(nextC - lon) <= 5 ? (geo + 1) % 12 : geo;
+  return { h, geo };
+}
+function dmParts(lon        )                                         {
+  const tot = Math.round(mod360(lon) * 60) % 21600;
+  const sign = Math.floor(tot / 1800);
+  const rem = tot % 1800;
+  return { sign, d: Math.floor(rem / 60), m: rem % 60 };
+}
+function dm(x        )         {
+  const a = Math.abs(x);
+  let d = Math.floor(a);
+  let m = Math.round((a - d) * 60);
+  if (m === 60) {
+    d += 1;
+    m = 0;
+  }
+  return d + "°" + String(m).padStart(2, "0") + "′";
+}
+function zod(lon        )         {
+  const p = dmParts(lon);
+  return p.d + "°" + String(p.m).padStart(2, "0") + "′ " + GLY[p.sign];
+}
+function signTxt(lon        )         {
+  const p = dmParts(lon);
+  return p.d + "°" + String(p.m).padStart(2, "0") + "′ de " + SIGNS[p.sign];
+}
+function hm(h        )         {
+  const x = ((h % 24) + 24) % 24;
+  let hh = Math.floor(x);
+  let mm = Math.round((x - hh) * 60);
+  if (mm === 60) {
+    hh = (hh + 1) % 24;
+    mm = 0;
+  }
+  return hh + "h" + String(mm).padStart(2, "0") + "m";
+}
+
+let STAR_SEED = 7;
+const STARS                                     = (() => {
+  const rnd = () => {
+    STAR_SEED = (STAR_SEED * 16807) % 2147483647;
+    return STAR_SEED / 2147483647;
+  };
+  const out                                     = [];
+  for (let i = 0; i < 150; i++) {
+    const z = rnd() * 2 - 1;
+    const a = rnd() * 2 * Math.PI;
+    const r = Math.sqrt(1 - z * z);
+    out.push([r * Math.cos(a), r * Math.sin(a), z, rnd()]);
+  }
+  return out;
+})();
+
+                                                                                                                                          
+
+function drawScene(ctx                          , W        , H        , sc       , view      , cols      )       {
+  const ink = cols.ink;
+  const paper = cols.paper;
+  const R = Math.min(W, H) * 0.36 * view.zoom;
+  const cx = W / 2;
+  const cy = H / 2;
+  ctx.clearRect(0, 0, W, H);
+  ctx.lineCap = "round";
+  ctx.lineJoin = "round";
+  const phi = sc.lat;
+  const th = sc.th;
+  const cs = Math.cos(view.yaw);
+  const sn = Math.sin(view.yaw);
+  const ce = Math.cos(view.el);
+  const se = Math.sin(view.el);
+  const proj = (p    ) => {
+    const x1 = cs * p[0] - sn * p[1];
+    const y1 = sn * p[0] + cs * p[1];
+    return { x: cx + R * x1, y: cy - R * (y1 * se + p[2] * ce), d: -y1 * ce + p[2] * se };
+  };
+  const poly = (pts      , color        , w        , dash           , back         , below         ) => {
+    const ba = back === undefined ? 0.3 : back;
+    const bw = below === undefined ? 0.5 : below;
+    const P = pts.map(proj);
+    const runs                                                               = [];
+    let cur                                                                    = null;
+    for (let i = 0; i < P.length - 1; i++) {
+      const f = (P[i].d + P[i + 1].d) / 2 >= 0;
+      const bl = (pts[i][2] + pts[i + 1][2]) / 2 < -0.002;
+      if (!cur || cur.f !== f || cur.bl !== bl) {
+        cur = { f, bl, p: [P[i]] };
+        runs.push(cur);
+      }
+      cur.p.push(P[i + 1]);
+    }
+    [false, true].forEach((fr) =>
+      runs.forEach((r) => {
+        if (r.f !== fr) return;
+        ctx.beginPath();
+        r.p.forEach((q, i) => (i ? ctx.lineTo(q.x, q.y) : ctx.moveTo(q.x, q.y)));
+        ctx.globalAlpha = (fr ? 1 : ba) * (r.bl ? bw : 1);
+        ctx.strokeStyle = color;
+        ctx.lineWidth = w * (fr ? 1 : 0.85);
+        ctx.setLineDash(r.bl ? [5, 5] : dash || []);
+        ctx.stroke();
+      })
+    );
+    ctx.globalAlpha = 1;
+    ctx.setLineDash([]);
+  };
+  const circle = (fn                   , n        )       => {
+    const a       = [];
+    for (let i = 0; i <= n; i++) a.push(fn((i / n) * 360));
+    return a;
+  };
+  const arcPts = (fn                   , from        , to        )       => {
+    const a       = [];
+    const n = Math.max(3, Math.ceil(Math.abs(to - from) / 2));
+    for (let i = 0; i <= n; i++) a.push(fn(from + ((to - from) * i) / n));
+    return a;
+  };
+  const labs        = [];
+  const label = (p    , txt        , color        , size        , o                                                                                     ) => {
+    const op = o || {};
+    labs.push({ p, txt, color, size, bold: op.bold !== false, dx: op.dx || 0, dy: op.dy || 0, align: op.align || "center", pr: op.pr || 1 });
+  };
+  const dot = (p    , r        , color        ) => {
+    const q = proj(p);
+    ctx.save();
+    ctx.globalAlpha = q.d >= -0.12 ? 1 : 0.5;
+    ctx.beginPath();
+    ctx.arc(q.x, q.y, r, 0, 7);
+    ctx.fillStyle = color;
+    ctx.fill();
+    ctx.strokeStyle = paper;
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+    ctx.restore();
+  };
+  const sc3 = (v    , k        )     => [v[0] * k, v[1] * k, v[2] * k];
+  const EC = (lon        , lat         )     => toENU(ecl2eq(lon, lat || 0), phi, th);
+  const cusps = cuspsOf(sc.sys, phi, th);
+  const cuspOk = cusps.every((c) => !isNaN(c));
+
+  // esfera e disco do horizonte
+  {
+    const pts = circle((t) => [Math.sin(t * D), Math.cos(t * D), 0], 90).map(proj);
+    ctx.beginPath();
+    pts.forEach((q, i) => (i ? ctx.lineTo(q.x, q.y) : ctx.moveTo(q.x, q.y)));
+    ctx.closePath();
+    ctx.globalAlpha = 0.1;
+    ctx.fillStyle = GREEN;
+    ctx.fill();
+    ctx.globalAlpha = 0.25;
+    ctx.beginPath();
+    ctx.arc(cx, cy, R, 0, 7);
+    ctx.strokeStyle = ink;
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+  }
+  if (sc.stars) {
+    STARS.forEach((s) => {
+      const p = toENU([s[0], s[1], s[2]], phi, th);
+      const q = proj(p);
+      ctx.globalAlpha = (q.d >= 0 ? 0.6 : 0.2) * (p[2] < 0 ? 0.45 : 1);
+      ctx.fillStyle = ink;
+      ctx.beginPath();
+      ctx.arc(q.x, q.y, 0.8 + s[3] * 1.2, 0, 7);
+      ctx.fill();
+    });
+    ctx.globalAlpha = 1;
+  }
+  // casa em foco: lúnula entre dois círculos de casa
+  if (sc.focus >= 0 && sc.sys !== "plac" && sc.houses) {
+    const qs = (k        )     => (sc.sys === "reg" ? eqPoint(th + 90 + 30 * k, phi, th) : pvPoint(30 * k));
+    const qa = qs(sc.focus);
+    const qb = qs((sc.focus + 1) % 12);
+    const pa = Math.atan2(qa[2], qa[0]) / D;
+    const pb = Math.atan2(qb[2], qb[0]) / D;
+    const dl = ((pb - pa + 540) % 360) - 180;
+    const NS = 24;
+    for (let i = 0; i <= NS; i++) {
+      const ph = (pa + (dl * i) / NS) * D;
+      const pts = semi([Math.cos(ph), 0, Math.sin(ph)], 40).map(proj);
+      ctx.beginPath();
+      pts.forEach((q, j) => (j ? ctx.lineTo(q.x, q.y) : ctx.moveTo(q.x, q.y)));
+      ctx.globalAlpha = 0.09;
+      ctx.strokeStyle = HOUSE;
+      ctx.lineWidth = Math.max(3, (R * Math.abs(dl) * D) / NS + 2);
+      ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+  }
+  // horizonte e pontos cardeais
+  poly(circle((t) => [Math.sin(t * D), Math.cos(t * D), 0], 144), GREEN, 2.6, [], 0.55, 1);
+  const card                         = [
+    ["N", [0, 1, 0], 0],
+    ["E (Leste)", [1, 0, 0], 1],
+    ["S", [0, -1, 0], 0],
+    ["W (Oeste)", [-1, 0, 0], -1],
+  ];
+  card.forEach((c) => {
+    dot(c[1], 4.5, GREEN);
+    label(c[1], c[0], GREEN, 13, { dx: c[2] * 8, align: c[2] > 0 ? "left" : c[2] < 0 ? "right" : "center", dy: c[0] === "N" ? -14 : c[0] === "S" ? 14 : 0, pr: 3 });
+  });
+  poly([[0, 0, -1.12], [0, 0, 1.12]], ink, 1.1, [4, 4], 0.5, 1);
+  dot([0, 0, 1], 4.5, ink);
+  dot([0, 0, -1], 4.5, "#888888");
+  label([0, 0, 1], "Zênite", ink, 12, { dy: -14, pr: 2 });
+  label([0, 0, -1], "Nadir", ink, 12, { dy: 14, pr: 2 });
+  if (sc.refs) {
+    poly(circle((t) => [0, Math.cos(t * D), Math.sin(t * D)], 144), TEAL, 2, [], 0.35, 0.55);
+    poly(circle((t) => [Math.cos(t * D), 0, Math.sin(t * D)], 144), VIOL, 1.6, [], 0.3, 0.55);
+    label([0, -Math.cos(52 * D), Math.sin(52 * D)], "Meridiano", TEAL, 12, { dx: -6, align: "right", pr: 1 });
+    label([Math.cos(35 * D), 0, Math.sin(35 * D)], "1º vertical", VIOL, 11, { dx: 8, align: "left", pr: 0 });
+  }
+  // equador celeste
+  const EQf = (t        )     => toENU([Math.cos(t * D), Math.sin(t * D), 0], phi, 0);
+  poly(circle(EQf, 144), BLUE, 2.6, [], 0.35, 0.55);
+  {
+    const pN = toENU([0, 0, 1], phi, 0);
+    const pS = toENU([0, 0, -1], phi, 0);
+    poly([sc3(pS, 1.12), sc3(pN, 1.12)], BLUE, 1.2, [6, 4], 0.4, 1);
+    dot(phi >= 0 ? pN : pS, 5, BLUE);
+    label(phi >= 0 ? pN : pS, phi >= 0 ? "Polo N" : "Polo S", BLUE, 11, { dy: -13, pr: 0 });
+    label(EQf(232), "Equador celeste", BLUE, 12, { dy: -12, pr: 1 });
+  }
+  // divisão do equador (Regiomontano) ou do primeiro vertical (Campanus)
+  if (sc.eqdiv && sc.sys !== "plac") {
+    const col = sc.sys === "reg" ? BLUE : VIOL;
+    for (let k = 0; k < 12; k++) {
+      const q = sc.sys === "reg" ? eqPoint(th + 90 + 30 * k, phi, th) : pvPoint(30 * k);
+      dot(q, k === 0 ? 5.5 : 3.8, col);
+      if (k < 4) label(q, k === 0 ? (sc.sys === "reg" ? "0° (ponto leste do equador)" : "0° (Leste)") : k * 30 + "°", col, 11, { dy: 13, pr: 0, dx: 0 });
+    }
+    if (sc.focus >= 0) {
+      const f = sc.focus;
+      const fn = (t        )     => (sc.sys === "reg" ? eqPoint(th + 90 + 30 * f + t, phi, th) : pvPoint(30 * f + t));
+      poly(arcPts(fn, 0, 30), col, 6, [], 0.85, 1);
+    }
+  }
+  // círculos de casa
+  if (sc.houses && sc.sys !== "plac") {
+    for (let k = 0; k < 12; k++) {
+      if (k % 3 === 0) continue; // horizonte e meridiano já desenhados
+      const q     = sc.sys === "reg" ? eqPoint(th + 90 + 30 * k, phi, th) : pvPoint(30 * k);
+      poly(semi(q, 72), HOUSE, 2.1, [], 0.4, 0.75);
+    }
+  }
+  // eclíptica
+  poly(circle((t) => EC(t), 180), GOLD, 3, [], 0.45, 0.6);
+  if (sc.signs) {
+    for (let k = 0; k < 12; k++) {
+      poly([EC(k * 30, 3), EC(k * 30, -3)], GOLD, 1.8);
+      const m = sc3(EC(k * 30 + 15), 1.0);
+      label(m, GLY[k], "#8a6bbf", 15, { dy: 0, pr: 0 });
+    }
+  }
+  if (sc.focus >= 0 && cuspOk) {
+    const a = cusps[sc.focus];
+    const span = mod360(cusps[(sc.focus + 1) % 12] - a);
+    poly(arcPts((t) => EC(a + t), 0, span), RED, 6, [], 0.85, 1);
+  }
+  // cúspides
+  if (cuspOk) {
+    for (let k = 0; k < 12; k++) {
+      const p = EC(cusps[k]);
+      const ang = k % 3 === 0;
+      dot(p, ang ? 7 : 4.8, ang ? RED : HOUSE);
+      const names = ["Ascendente", "", "", "Fundo do Céu", "", "", "Descendente", "", "", "Meio do Céu", "", ""];
+      const txt = ang ? names[k] + " " + zod(cusps[k]) : ROMAN[k] + " · " + zod(cusps[k]);
+      label(p, txt, ang ? RED : HOUSE, ang ? 13 : 11.5, { dy: ang ? (k === 9 ? -18 : k === 3 ? 18 : -18) : p[2] < 0 ? 14 : -14, pr: ang ? 4 : 2 });
+    }
+  }
+  // chips com o número da casa
+  const chips                                                               = [];
+  if (cuspOk) {
+    for (let k = 0; k < 12; k++) {
+      const a = cusps[k];
+      const span = mod360(cusps[(k + 1) % 12] - a);
+      const p = sc3(EC(a + span / 2), 0.84);
+      const q = proj(p);
+      chips.push({ x: q.x, y: q.y, d: q.d, t: ROMAN[k], f: k === sc.focus });
+    }
+  }
+  // planetas
+  if (sc.planets) {
+    PLANETS.forEach((pl) => {
+      const p = EC(pl.lon, pl.lat);
+      dot(p, 7, PINK);
+      label(p, pl.g, PINK, 17, { dx: 0, dy: -15, pr: 3 });
+    });
+  }
+  {
+    const q = proj([0, 0, 0]);
+    ctx.beginPath();
+    ctx.arc(q.x, q.y, 5, 0, 7);
+    ctx.fillStyle = ink;
+    ctx.fill();
+    ctx.strokeStyle = paper;
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    label([0, 0, 0], "Você", ink, 11, { dy: 13, pr: 0 });
+  }
+  // chips
+  chips.forEach((c) => {
+    ctx.save();
+    ctx.globalAlpha = c.d >= -0.12 ? 1 : 0.5;
+    ctx.beginPath();
+    ctx.arc(c.x, c.y, 13, 0, 7);
+    ctx.fillStyle = c.f ? HOUSE : paper;
+    ctx.fill();
+    ctx.lineWidth = 1.6;
+    ctx.strokeStyle = HOUSE;
+    ctx.stroke();
+    ctx.fillStyle = c.f ? "#ffffff" : HOUSE;
+    ctx.font = "bold " + (c.t.length > 2 ? 9.5 : 12) + "px sans-serif";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(c.t, c.x, c.y + 0.5);
+    ctx.restore();
+  });
+  // rótulos, com antichoque
+  const placed                                                       = [];
+  chips.forEach((c) => placed.push({ x0: c.x - 14, y0: c.y - 14, x1: c.x + 14, y1: c.y + 14 }));
+  labs.sort((a, b) => b.pr - a.pr);
+  labs.forEach((l) => {
+    const q = proj(l.p);
+    ctx.font = (l.bold ? "bold " : "") + l.size + "px sans-serif";
+    ctx.textBaseline = "middle";
+    const w = ctx.measureText(l.txt).width;
+    const hgt = l.size + 6;
+    let best = 0;
+    let bx = 0;
+    let by = 0;
+    for (let t = 0; t < 9; t++) {
+      const off = t === 0 ? 0 : (t % 2 ? -1 : 1) * Math.ceil(t / 2) * (hgt - 1);
+      const x = q.x + l.dx;
+      const y = q.y + l.dy + off;
+      let x0 = l.align === "left" ? x - 2 : l.align === "right" ? x - w - 4 : x - w / 2 - 3;
+      x0 = Math.max(3, Math.min(W - w - 9, x0));
+      const r = { x0, y0: y - hgt / 2, x1: x0 + w + 6, y1: y + hgt / 2 };
+      const hit = placed.some((o) => r.x0 < o.x1 && r.x1 > o.x0 && r.y0 < o.y1 && r.y1 > o.y0);
+      if (!hit || t === 8) {
+        best = t;
+        bx = x0;
+        by = y;
+        placed.push(r);
+        break;
+      }
+    }
+    void best;
+    ctx.save();
+    ctx.globalAlpha = (q.d >= -0.12 ? 1 : 0.45) * 0.85;
+    ctx.fillStyle = paper;
+    ctx.fillRect(bx, by - hgt / 2, w + 6, hgt);
+    ctx.globalAlpha = q.d >= -0.12 ? 1 : 0.55;
+    ctx.fillStyle = l.color;
+    ctx.textAlign = "left";
+    ctx.fillText(l.txt, bx + 3, by);
+    ctx.restore();
+  });
+}
+
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
+const g=id=>document.getElementById(id);
+const st={lat:MANAUS,th:LARA_TH,sys:'reg',houses:true,eqdiv:true,refs:true,signs:false,planets:true,stars:true,focus:-1,play:false};
+const VIEW3D={yaw:Math.PI+0.62,el:0.32,zoom:1}, VIEWMAP={yaw:Math.PI,el:0,zoom:1};
+const view={...VIEW3D};
+(location.hash||'').slice(1).split('&').forEach(kv=>{const [k,v]=kv.split('=');if(!k||v===undefined)return;
+ if(k in st){st[k]=typeof st[k]==='boolean'?!!+v:(typeof st[k]==='string'?v:+v)} else if(k in view){view[k]=+v}});
+let CW=900,CH=900;
+function size(){const col=g('stage').clientWidth;const land=window.matchMedia('(min-width:900px) and (orientation:landscape)').matches;
+ let s=Math.min(col,land?Math.max(420,window.innerHeight-150):1100);const dpr=Math.min(window.devicePixelRatio||1,2.5);
+ cv.style.width=s+'px';cv.style.height=s+'px';cv.width=Math.round(s*dpr);cv.height=Math.round(s*dpr);CW=CH=s;ctx.setTransform(dpr,0,0,dpr,0,0);}
+function draw(){ctx.setTransform(cv.width/CW,0,0,cv.height/CH,0,0);drawScene(ctx,CW,CH,st,view,{ink:'#2b2b2b',paper:'#fffdf8'});}
+const SYSN={reg:'Regiomontano',camp:'Campanus',plac:'Plácido'};
+function tables(){
+ const all={reg:cuspsOf('reg',st.lat,st.th),camp:cuspsOf('camp',st.lat,st.th),plac:cuspsOf('plac',st.lat,st.th)};
+ const nm=['Asc','','','FC','','','Desc','','','MC','',''];
+ let h='<table><tr><th>Casa</th><th>Regiomontano</th><th>Campanus</th><th>Plácido</th></tr>';
+ for(let k=0;k<12;k++){const ang=k%3===0;h+='<tr><td><b>'+ROMAN[k]+'</b>'+(nm[k]?' <small>'+nm[k]+'</small>':'')+'</td>';
+  ['reg','camp','plac'].forEach(s=>{const c=all[s][k];const df=isNaN(c)?false:Math.abs(((c-all.reg[k]+540)%360)-180)>0.008;
+   h+='<td class="'+(df&&s!=='reg'?'d':'')+'">'+(isNaN(c)?'—':zod(c)+' '+SIGNS[dmParts(c).sign].slice(0,3))+'</td>'});h+='</tr>'}
+ g('tblC').innerHTML=h+'</table>';
+ g('noteC').textContent='Os quatro ângulos (I, IV, VII, X) são iguais nos três sistemas; as cúspides intermediárias, marcadas em amarelo, é que mudam. Latitude '+dm(Math.abs(st.lat))+(st.lat<0?' S':' N')+', hora sideral '+hm(st.th/15)+'. Plácido não existe perto dos círculos polares.';
+ const cu=all[st.sys];let p='<table><tr><th>Planeta</th><th>Posição</th><th>Casa ('+SYSN[st.sys]+')</th></tr>';
+ if(cu.every(c=>!isNaN(c)))PLANETS.forEach(pl=>{const r=houseOf(pl.lon,cu);p+='<tr><td>'+pl.g+'\uFE0E '+pl.k+'</td><td>'+zod(pl.lon)+'</td><td>'+ROMAN[r.h]+(r.h!==r.geo?' <small>(está na '+ROMAN[r.geo]+', conta na '+ROMAN[r.h]+')</small>':'')+'</td></tr>'});
+ g('tblP').innerHTML=p+'</table>';
+}
+function sync(){g('vLat').textContent=dm(Math.abs(st.lat))+(st.lat<0?' S':' N');g('vTh').textContent=hm(st.th/15);g('sLat').value=st.lat;g('sTh').value=st.th/15;
+ [...g('bSys').children].forEach(b=>b.classList.toggle('on',b.dataset.v===st.sys));
+ [...g('bPlace').children].forEach(b=>b.classList.toggle('on',Math.abs(+b.dataset.v-st.lat)<0.05));
+ [...g('bFocus').children].forEach(b=>b.classList.toggle('on',+b.dataset.v===st.focus));
+ [['tHouses','houses'],['tEqdiv','eqdiv'],['tRefs','refs'],['tSigns','signs'],['tPlan','planets'],['tStars','stars']].forEach(([i,k])=>g(i).checked=st[k]);
+ g('bPlay').textContent=st.play?'⏸ Parar':'▶ Girar';
+ const c=g('cur');if(st.focus>=0){const cu=cuspsOf(st.sys,st.lat,st.th);const a=cu[st.focus],b=cu[(st.focus+1)%12];
+  const kind=[0,3,6,9].includes(st.focus)?'angular':[1,4,7,10].includes(st.focus)?'sucedente':'cadente';
+  c.style.display='block';c.innerHTML='<b>Casa '+ROMAN[st.focus]+'</b> ('+kind+'): vai de '+(isNaN(a)?'—':zod(a))+' a '+(isNaN(b)?'—':zod(b))+(isNaN(a+b)?'':' · extensão na eclíptica '+dm(((b-a+360)%360))+'. '+(sc_note()))}else c.style.display='none';
+ g('sysnote').textContent=({reg:'Regiomontano: o equador celeste é cortado em 12 arcos de 30° (pontos azuis), a partir do ponto leste. Cada círculo de casa liga o Norte e o Sul do horizonte a um desses pontos.',camp:'Campanus: o primeiro vertical (violeta) é cortado em 12 arcos de 30°. Cada círculo de casa liga o Norte e o Sul do horizonte a um desses pontos.',plac:'Plácido: as casas não são círculos máximos. Só as cúspides ficam marcadas na eclíptica.'})[st.sys];
+ tables();}
+function sc_note(){return ({reg:'Arco de 30° no equador (azul grosso).',camp:'Arco de 30° no primeiro vertical (violeta grosso).',plac:'Em Plácido a casa não é um arco de 30°.'})[st.sys]}
+function render(){sync();draw();}
+g('bSys').onclick=e=>{const v=e.target.dataset&&e.target.dataset.v;if(v){st.sys=v;render()}};
+g('bPlace').onclick=e=>{const v=e.target.dataset&&e.target.dataset.v;if(v!==undefined){st.lat=+v;render()}};
+g('sLat').addEventListener('input',e=>{st.lat=+e.target.value;render()});
+g('sTh').addEventListener('input',e=>{st.th=+e.target.value*15;render()});
+g('bM1').onclick=()=>{st.th=(st.th-15+360)%360;render()};g('bP1').onclick=()=>{st.th=(st.th+15)%360;render()};
+g('bPlay').onclick=()=>{st.play=!st.play;sync()};
+g('pLara').onclick=()=>{st.lat=MANAUS;st.th=LARA_TH;st.sys='reg';st.planets=true;st.houses=true;st.play=false;st.focus=-1;render()};
+g('vMap').onclick=()=>{Object.assign(view,VIEWMAP);draw()};g('v3d').onclick=()=>{Object.assign(view,VIEW3D);draw()};
+for(let k=0;k<12;k++){const b=document.createElement('button');b.textContent=ROMAN[k];b.dataset.v=k;g('bFocus').appendChild(b)}
+{const b=document.createElement('button');b.textContent='Nenhuma';b.dataset.v=-1;g('bFocus').appendChild(b)}
+g('bFocus').onclick=e=>{const v=e.target.dataset&&e.target.dataset.v;if(v!==undefined){st.focus=+v;render()}};
+[['tHouses','houses'],['tEqdiv','eqdiv'],['tRefs','refs'],['tSigns','signs'],['tPlan','planets'],['tStars','stars']].forEach(([id,k])=>g(id).addEventListener('change',e=>{st[k]=e.target.checked;render()}));
+setInterval(()=>{if(st.play){st.th=(st.th+0.9)%360;g('sTh').value=st.th/15;g('vTh').textContent=hm(st.th/15);draw();if((window.__t=(window.__t||0)+1)%8===0)tables()}},40);
+// toque e mouse
+const pts=new Map();let last=null,pd=0;
+cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);pts.set(e.pointerId,[e.clientX,e.clientY]);last=[e.clientX,e.clientY];if(pts.size==2){const a=[...pts.values()];pd=Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]);last=null}});
+cv.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,[e.clientX,e.clientY]);
+ if(pts.size>=2){const a=[...pts.values()],d=Math.hypot(a[0][0]-a[1][0],a[0][1]-a[1][1]);if(pd)view.zoom=Math.max(.6,Math.min(2.6,view.zoom*d/pd));pd=d;draw();return}
+ if(last){view.yaw+=(e.clientX-last[0])*0.009;view.el=Math.max(-1.5,Math.min(1.5,view.el+(e.clientY-last[1])*0.009));last=[e.clientX,e.clientY];draw()}});
+function up(e){pts.delete(e.pointerId);pd=0;last=pts.size==1?[...pts.values()][0]:null}
+cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+cv.addEventListener('wheel',e=>{e.preventDefault();view.zoom=Math.max(.6,Math.min(2.6,view.zoom*(e.deltaY<0?1.08:1/1.08)));draw()},{passive:false});
+window.addEventListener('resize',()=>{size();draw()});window.addEventListener('orientationchange',()=>setTimeout(()=>{size();draw()},250));
+size();render();
+if(location.hash.includes('selftest')){const o={};['reg','camp','plac'].forEach(s=>o[s]=cuspsOf(s,MANAUS,LARA_TH).map(c=>zod(c)));
+ o.pl=PLANETS.map(p=>p.k+':'+ROMAN[houseOf(p.lon,cuspsOf('reg',MANAUS,LARA_TH)).h]);document.title='ST'+JSON.stringify(o)}
+})();
+</script></body></html>

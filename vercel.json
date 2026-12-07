@@ -1,3 +1,9 @@
 {
-  "redirects": []
+  "redirects": [],
+  "headers": [
+    {
+      "source": "/aula/(.*)",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+    }
+  ]
 }
