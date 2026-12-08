@@ -25,6 +25,8 @@
 }
 body.g-degrade .cv,body.g-degrade .post{background:linear-gradient(180deg,var(--capa) 0%,var(--fundo2) 100%)}
 body.c-verde2{--fundo2:#153721;--capa:#3a6448;--osso:#dccdb4;--glifo:#dccdb4;--acc:#3a6448;--tinta:#1f2a22;--sec:#55605a;--papel:#f6f1e8;--linha:#d6cbbb}
+body.c-azul{--fundo2:#17274f;--capa:#4f66a1;--osso:#dccdb4;--glifo:#dccdb4;--acc:#4f66a1;--tinta:#1e2230;--sec:#555b6b;--papel:#f6f1e8;--linha:#d6cbbb}
+body.c-oliva{--fundo2:#203617;--capa:#46643a;--osso:#dccdb4;--glifo:#dccdb4;--acc:#46643a;--tinta:#22281f;--sec:#5a6055;--papel:#f6f1e8;--linha:#d6cbbb}
 body.c-verde{--fundo2:#29332a;--capa:#455243;--osso:#dccdb4;--glifo:#dccdb4;--acc:#455243;--tinta:#262a25;--sec:#5a5e57;--papel:#f6f1e8;--linha:#d6cbbb}
 body.t-chillax{--ft:"Chillax Variable";--tw:500;--ts:1;--tls:-.015em;--gw:300}
 body.t-cormorant{--ft:"Cormorant";--tw:600;--ts:1.2;--tls:0em;--gw:400}
@@ -193,6 +195,8 @@ footer{padding:36px 0 60px;color:var(--uisec);font-size:14px}
   <div class="grp"><span class="lbl">Cor</span>
     <button class="pill" data-k="c" data-v="vinho"><i style="background:#8f314c"></i>Vinho</button>
     <button class="pill" data-k="c" data-v="verde2"><i style="background:#3a6448"></i>Verde</button>
+    <button class="pill" data-k="c" data-v="azul"><i style="background:#4f66a1"></i>Azul</button>
+    <button class="pill" data-k="c" data-v="oliva"><i style="background:#46643a"></i>Oliva</button>
   </div>
   <div class="grp"><span class="lbl">Capa</span>
     <button class="pill" data-k="g" data-v="chapada">Chapada</button>
@@ -314,11 +318,32 @@ footer{padding:36px 0 60px;color:var(--uisec);font-size:14px}
   </div>
   <p class="note2">Na segunda faixa, o roxo desce até a noite da própria Via. Fica no mesmo peso das outras duas sem mudar nenhuma cor da Via.</p>
 </div></section>
+<section class="s"><div class="wrap">
+  <div class="lbl">5 · Tríade perfeita</div>
+  <h2>Vinho, azul e oliva</h2>
+  <p>A tríade fechada a partir do vinho: três cores a 120° uma da outra no círculo, com o mesmo peso. Nesta tríade o azul entra no lugar do roxo e o oliva no lugar do verde. Use os botões Azul e Oliva no alto para ver o livro e o cartaz em cada uma.</p>
+  <div class="pal">
+    <figure><div class="sw" style="background:linear-gradient(180deg,#8f314c,#5a0912)"><b>Vinho</b></div><figcaption><b>Vinho</b> · #8f314c → #5a0912 · 343°</figcaption></figure>
+    <figure><div class="sw" style="background:linear-gradient(180deg,#4f66a1,#17274f)"><b>Azul</b></div><figcaption><b>Azul</b> · #4f66a1 → #17274f · 223°</figcaption></figure>
+    <figure><div class="sw" style="background:linear-gradient(180deg,#46643a,#203617)"><b>Oliva</b></div><figcaption><b>Oliva</b> · #46643a → #203617 · 103°</figcaption></figure>
+  </div>
+  <div class="trio3" style="margin-top:18px">
+    <div style="background:linear-gradient(180deg,#8f314c,#5a0912)"><b>Vinho</b><i>343°</i></div>
+    <div style="background:linear-gradient(180deg,#4f66a1,#17274f)"><b>Azul</b><i>223°</i></div>
+    <div style="background:linear-gradient(180deg,#46643a,#203617)"><b>Oliva</b><i>103°</i></div>
+  </div>
+  <div class="lbl" style="color:var(--uisec);margin:18px 0 10px">Para comparar: a tríade de hoje</div>
+  <div class="trio3">
+    <div style="background:linear-gradient(180deg,#8f314c,#5a0912)"><b>Vinho</b><i>343°</i></div>
+    <div style="background:linear-gradient(180deg,#664fa1,#1a152a)"><b>Roxo</b><i>257°</i></div>
+    <div style="background:linear-gradient(180deg,#3a6448,#153721)"><b>Verde</b><i>140°</i></div>
+  </div>
+</div></section>
 </main>
 <footer><div class="wrap">Escola LiterAstro · teste para escolha · texto de Guilherme Santana · marca de Samira Souza</div></footer>
 
 <script>
-const B=document.body, KEY='escola-fontes-3';
+const B=document.body, KEY='escola-fontes-4';
 let st={t:'cormorant',b:'sans',k:'classica',c:'vinho',g:'degrade'};
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null'); if(s) st=Object.assign(st,s);}catch(e){}
 const NM={chillax:'Chillax',cormorant:'Cormorant',garamond:'EB Garamond',literata:'Literata'};
