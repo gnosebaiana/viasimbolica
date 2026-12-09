@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Story · Via Simbólica</title>
+<link rel="stylesheet" href="assets/tokens.css">
+<style>
+/* Modelo de story da Via Simbólica: obra de arte escurecida e embaçada, marca d'água de relance.
+   Abrir com ?obra=jeronimo&tipo=tela|janela|pe
+   O PRETO dos stories mora em --preto: troque aqui e todos os modelos acompanham. */
+:root{ --preto:#151a29; }
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;overflow:hidden;position:relative;background:var(--preto);font-family:var(--texto)}
+.fundo{position:absolute;inset:-60px;background:center/cover no-repeat;filter:blur(var(--blur,18px)) saturate(.85);transform:scale(1.06)}
+.veu{position:absolute;inset:0;background:var(--preto);opacity:var(--veu,.68)}
+.janela{display:none;position:absolute;left:50%;top:250px;transform:translateX(-50%);width:760px;height:980px;border-radius:8px;
+  background:center/cover no-repeat;box-shadow:0 0 0 1.5px rgba(242,242,242,.14)}
+.desce{display:none;position:absolute;inset:0;background:linear-gradient(180deg,transparent 0%,transparent 22%,var(--preto) 62%,var(--preto) 100%)}
+.marca{position:absolute;left:50%;bottom:150px;transform:translateX(-50%);width:190px;opacity:.38}
+.fonte-teste{position:absolute;opacity:0;font-family:var(--display)}
+/* tipos */
+body.t-tela{--blur:18px;--veu:.66}
+body.t-janela{--blur:26px;--veu:.74}
+body.t-janela .janela{display:block}
+body.t-pe{--blur:8px;--veu:.42}
+body.t-pe .desce{display:block}
+</style>
+</head>
+<body>
+<div class="fundo"></div>
+<div class="veu"></div>
+<div class="desce"></div>
+<div class="janela"></div>
+<img class="marca" src="assets/marcas/principal-claro.svg" alt="">
+<span class="fonte-teste">via <b style="font-family:var(--texto)">simbólica</b></span>
+<script>
+const q=new URLSearchParams(location.search), obra=q.get('obra')||'jeronimo', tipo=q.get('tipo')||'tela';
+document.body.classList.add("t-"+tipo);
+const u='url(img/'+obra+'.webp)';
+document.querySelector('.fundo').style.backgroundImage=u;
+document.querySelector('.janela').style.backgroundImage=u;
+if(q.get('preto')) document.documentElement.style.setProperty('--preto','#'+q.get('preto'));
+</script>
+</body>
+</html>

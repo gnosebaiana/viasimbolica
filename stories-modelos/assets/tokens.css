@@ -1,0 +1,24 @@
+/* Via Simbólica · tokens (cores fechadas em 08/12/2026: azul, ouro, papel e noite; capa em degradê). Gerado; a fonte é o sistema de design. */
+@font-face{font-family:"Chillax Variable";src:url("fontes/Chillax-Variable.woff2") format("woff2");font-weight:200 700}
+@font-face{font-family:"Satoshi";src:url("fontes/Satoshi-Variable.woff2") format("woff2");font-weight:300 900;font-style:normal}
+@font-face{font-family:"Satoshi";src:url("fontes/Satoshi-VariableItalic.woff2") format("woff2");font-weight:300 900;font-style:italic}
+@font-face{font-family:"Glifos";src:url("fontes/Glifos-DejaVu.woff2") format("woff2")}
+:root,.dia{
+  --fundo:#f6f3ee; --papel:#ffffff; --tinta:#2e2e2e; --tinta-suave:#5e5e5e; --linha:#d5d0c8;
+  --azul-texto:#4f66a1; --destaque:#4f66a1; --sobre-destaque:#f2f2f2;
+  --azul:#4f66a1; --azul-escuro:#17274f; --azul-claro:#a9b8e0; --sobre-azul:#f2f2f2; --ouro:#e4bc58; --sobre-ouro:#2e2e2e;
+  --cinza:#8f8f8f; --veu:#151a2999;
+  --degrade-capa:linear-gradient(180deg,#4f66a1,#17274f);
+  --display:"Chillax Variable",Chillax,Outfit,ui-sans-serif,system-ui,sans-serif; --texto:Satoshi,"DM Sans",ui-sans-serif,system-ui,sans-serif;
+  /* apelidos dos nomes antigos, para peças e skills que ainda os usam: já apontam para as cores novas */
+  --roxo:var(--azul); --roxo-claro:var(--azul-claro); --roxo-texto:var(--azul-texto); --sobre-roxo:var(--sobre-azul); --sol:var(--ouro); --sobre-sol:var(--sobre-ouro);
+}
+.noite{
+  --fundo:#151a29; --papel:#272e40; --tinta:#f2f2f2; --tinta-suave:#b8b8b8; --linha:#3c4353;
+  --azul-texto:#a9b8e0; --destaque:#e4bc58; --sobre-destaque:#2e2e2e;
+}
+.capa{
+  --fundo:#4f66a1; --papel:#4f66a1; --tinta:#f2f2f2; --tinta-suave:#f2f2f2; --linha:#a9b8e0;
+  --azul-texto:#f2f2f2; --destaque:#e4bc58; --sobre-destaque:#2e2e2e;
+  background-image:var(--degrade-capa); /* a capa é sempre em degradê, de azul a azul-escuro */
+}
