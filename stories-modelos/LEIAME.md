@@ -1,10 +1,14 @@
-# Modelos de story · Via Simbólica
+# Fundos de story · Via Simbólica
 
-Obra de arte escurecida e embaçada no fundo, marca d'água de relance. 1080×1920.
+Obra desfocada e escurecida no preto da casa, com a marca d'água de relance no pé. 1080×1920.
+O jeito é o da capa "Câncer e Leão combinam no amor?".
 
-- `png/` — os 21 prontos: 7 obras × 3 tipos.
-  - `tela`: a obra inteira, embaçada e escura. Espaço livre para escrever em qualquer lugar.
-  - `janela`: a obra nítida num quadro no alto, o resto embaçado. Texto embaixo.
-  - `pe`: a obra mais clara em cima, descendo para o preto. Texto na metade de baixo.
-- `modelo.html?obra=jeronimo&tipo=janela` — gera qualquer combinação. Obra nova: põe o `.webp` em `img/`.
-- O preto mora em `--preto`, no alto do `modelo.html` (ou `&preto=XXXXXX` na URL). Trocou ali, troca em todos.
+Cores dos stories:
+- preto `#161616` (fundo)
+- amarelo `#fec744`
+- vermelho `#fd3457`
+
+## Obras novas
+Põe o `.jpg` em `obras/` e roda `python3 gerar.py`. O véu se ajusta sozinho:
+pintura escura recebe menos, foto clara recebe mais, e os claros são segurados para não brigar com o texto.
+Ajustes no alto do `gerar.py`: `ALVO` (brilho geral), `VEU_MIN`, `JOELHO`, `GAMA`.
