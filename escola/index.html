@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escola LiterAstro · em breve</title>
+<meta name="claude:search" content="Página de anúncio da Escola LiterAstro, a escola da Via Simbólica, que lê grandes romances com a astrologia como chave. Mostra a finalidade, o método, para quem é e o primeiro livro, com colagens de pintura flamenga sobre vinho e papel, e um formulário de lista de espera.">
+<meta name="description" content="A escola da Via Simbólica. Grandes romances lidos com a astrologia como chave, para uma visão sólida do que é o mundo e do que é o homem. Primeira turma em 2027. Entre na lista de espera.">
+<meta property="og:title" content="Escola LiterAstro · em breve">
+<meta property="og:description" content="Uma visão sólida do que é o mundo e do que é o homem. Primeira turma em 2027.">
+<meta property="og:image" content="/escola/img/retabulo.webp">
+<link rel="preload" href="/escola/fontes/Cormorant-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/escola/fontes/EBGaramond-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<!--
+  Página "em breve" da Escola LiterAstro (14/12/2026).
+  Identidade da Escola: vinho em degradê e papel, ouro uma vez, Cormorant nos títulos, EB Garamond no texto,
+  Satoshi nos rótulos, composição clássica centrada. Colagem: figuras recortadas (acervo da casa) que
+  atravessam as emendas entre as faixas e descem mais devagar que o texto ao rolar. Sem sombra (regra atual).
+  Formulário: grava na planilha "Contatos do site" (o mesmo Apps Script das Correspondências),
+  produto "Escola LiterAstro · lista de espera". Dispara o pixel "Lead" se o pixel estiver na página.
+  PIXEL: para ligar o pixel da Meta, cole aqui o código-base com o ID do pixel.
+-->
+<style>
+@font-face{font-family:"Cormorant";src:url("/escola/fontes/Cormorant-Variable.woff2") format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Cormorant";src:url("/escola/fontes/Cormorant-VariableItalic.woff2") format("woff2");font-weight:300 700;font-style:italic;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url("/escola/fontes/EBGaramond-Variable.woff2") format("woff2");font-weight:400 800;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url("/escola/fontes/EBGaramond-VariableItalic.woff2") format("woff2");font-weight:400 800;font-style:italic;font-display:swap}
+@font-face{font-family:"Satoshi";src:url("/assets/fontes/Satoshi-Variable.woff2") format("woff2");font-weight:300 900;font-display:swap}
+:root{--vinho:#8f314c;--vinho2:#5a0912;--papel:#f6f0e6;--tinta:#2a1a1f;--suave:#5e4a50;--ouro:#e4bc58;--linha:#dccdc4;--fh:min(60vw,600px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--tinta);font:19px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Cormorant,Georgia,serif;font-weight:600;text-transform:uppercase;letter-spacing:.1em;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+.rotulo{font-family:Satoshi,system-ui,sans-serif;font-weight:500;font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+.fio{width:56px;border-top:1px solid currentColor;opacity:.6;margin:22px auto}
+.faixa{position:relative;padding:150px 24px;text-align:center}
+.vinho{background:linear-gradient(180deg,var(--vinho),var(--vinho2));color:var(--papel)}
+.coluna{max-width:560px;margin:0 auto}
+.coluna p+p{margin-top:18px}
+.faixa h2{font-size:clamp(30px,4.2vw,44px)}
+.papel .rotulo{color:var(--vinho)}
+.vinho .rotulo{opacity:.85}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.capa{position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--papel);overflow:hidden;padding:80px 24px}
+.capa .quadro{position:absolute;inset:-8% 0 0;background:url("/escola/img/retabulo.webp") center 35%/cover;will-change:transform}
+.capa .veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(143,49,76,.84),rgba(90,9,18,.96))}
+.capa .dentro{position:relative;display:flex;flex-direction:column;align-items:center;gap:20px}
+.capa img{width:104px;height:104px}
+.capa h1{font-size:clamp(40px,7vw,78px)}
+.capa .sub{font-family:Cormorant,serif;font-style:italic;font-size:clamp(22px,2.6vw,28px);line-height:1.3;max-width:520px}
+.capa .breve{margin-top:22px}
+.capa .desce{position:absolute;left:0;right:0;bottom:28px;text-align:center;opacity:.7;color:var(--papel);text-decoration:none}
+</style>
+<header class="capa">
+  <div class="quadro" data-lento="0.25"></div>
+  <div class="veu"></div>
+  <div class="dentro">
+    <img src="/escola/img/simbolo-ouro.svg" alt="">
+    <p class="rotulo">Uma escola da Via Simbólica</p>
+    <h1>Escola<br>LiterAstro</h1>
+    <div class="fio" style="margin:4px auto"></div>
+    <p class="sub">Uma visão sólida do que é o mundo e do que é o homem.</p>
+    <p class="rotulo breve">Em breve · primeira turma em 2027</p>
+  </div>
+  <a class="desce rotulo" href="#finalidade">Role ↓</a>
+</header>
+
+<style>
+.figura{position:relative;height:0;z-index:3;pointer-events:none}
+.figura img{position:absolute;height:var(--fh);width:auto;top:calc(var(--fh) / -2);will-change:transform}
+.figura.dir img{right:max(-40px,calc(50% - 720px))}
+.figura.esq img{left:max(-40px,calc(50% - 720px))}
+@media (max-width:1100px){
+  :root{--fh:min(78vw,440px)}
+  .faixa.antes{padding-bottom:calc(var(--fh) / 2 + 70px)}
+  .faixa.depois{padding-top:calc(var(--fh) / 2 + 70px)}
+  .figura.dir img{right:-6vw}.figura.esq img{left:-6vw}
+}
+</style>
+<section class="faixa papel antes" id="finalidade">
+  <div class="coluna">
+    <p class="rotulo">A finalidade</p>
+    <h2>Ver o mundo e o homem</h2>
+    <div class="fio"></div>
+    <p>A Escola LiterAstro existe para oferecer uma visão sólida do que é o mundo e do que é o homem. Ler literatura e aprender astrologia não são fins em si mesmos: são os meios dessa visão.</p>
+    <p>O fim é a maturidade. Quem passa por ela sai mais capaz de cuidar da família, de ir bem no trabalho, de descobrir e realizar a própria vocação e de encarar os problemas concretos da vida.</p>
+  </div>
+</section>
+
+<div class="figura dir" aria-hidden="true"><img src="/escola/img/virgem-lendo-grande.webp" alt="" data-lento="0.18"></div>
+
+<section class="faixa vinho depois antes">
+  <div class="coluna">
+    <p class="rotulo">O método</p>
+    <h2>Os romances como casos, os astros como categorias</h2>
+    <div class="fio"></div>
+    <p>A astrologia dá as categorias com que se entende o mundo: o que é marcial, o que é venusiano, o que é saturnino. A literatura dá os casos: biografias inteiras, com começo, meio e fim, que um grande romancista já viveu por nós.</p>
+    <p>Na Escola, um romance não se lê por passatempo. Lê-se como matéria em que se examinam as intenções, as virtudes e os vícios de cada personagem, para tirar dali juízo para a própria vida.</p>
+  </div>
+</section>
+
+<div class="figura esq" aria-hidden="true"><img src="/escola/img/sao-jeronimo.webp" alt="" data-lento="0.18"></div>
+
+<style>
+.quem{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:22px;text-align:center}
+.quem li{border-top:1px solid var(--linha);padding-top:22px}
+.quem b{display:block;font-family:Cormorant,serif;font-weight:600;font-size:24px;letter-spacing:.04em;margin-bottom:4px}
+</style>
+<section class="faixa papel depois">
+  <div class="coluna">
+    <p class="rotulo">Para quem</p>
+    <h2>Adultos que querem crescer</h2>
+    <div class="fio"></div>
+    <p>Para quem busca desenvolvimento pessoal, familiar e profissional por meio de uma visão sólida de mundo e de homem.</p>
+    <ul class="quem">
+      <li><b>Quem lida com os dramas humanos</b>Psicólogos, professores, terapeutas.</li>
+      <li><b>Pais e mães</b>Que querem educar os filhos e firmar a família.</li>
+      <li><b>Os vocacionados</b>Que sentem o chamado da vida intelectual.</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.livro{position:relative;max-width:560px;margin:46px auto 0;border:1px solid rgba(246,240,230,.35);overflow:hidden}
+.livro .quadro{position:absolute;inset:0;background:url("/escola/img/retabulo.webp") center 80%/cover}
+.livro .veu{position:absolute;inset:0;background:rgba(90,9,18,.88)}
+.livro .dentro{position:relative;padding:44px 32px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.livro h3{font-size:clamp(28px,4vw,38px)}
+.livro .autor{font-family:Cormorant,serif;font-style:italic;font-size:22px}
+</style>
+<section class="faixa vinho">
+  <div class="coluna">
+    <p class="rotulo">O primeiro livro</p>
+    <h2>A unidade é o livro</h2>
+    <div class="fio"></div>
+    <p>A Escola se organiza em Seminários: cada um é um livro, lido junto, ao vivo, ao longo de algumas semanas.</p>
+    <div class="livro">
+      <div class="quadro"></div><div class="veu"></div>
+      <div class="dentro">
+        <p class="rotulo">Seminário de abertura</p>
+        <h3>A Morte de Ivan Ilitch</h3>
+        <p class="autor">Liev Tolstói</p>
+        <div class="fio" style="margin:6px auto"></div>
+        <p>Um juiz respeitado, que fez tudo como se espera, descobre diante da morte que talvez tenha vivido errado. Em poucas páginas, Tolstói põe a pergunta que toda biografia precisa encarar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.lista{padding-top:150px}
+.lista form{display:grid;gap:16px;text-align:left;margin-top:30px}
+.lista label span{display:block;font-family:Satoshi,sans-serif;font-weight:500;font-size:13px;letter-spacing:.06em;color:var(--suave);margin-bottom:6px}
+.lista input{width:100%;font:18px/1.4 "EB Garamond",serif;color:var(--tinta);background:#fffaf2;border:1px solid var(--linha);padding:14px 16px;border-radius:2px}
+.lista input:focus{outline:2px solid var(--vinho);outline-offset:1px;border-color:var(--vinho)}
+.lista .isca{position:absolute;left:-9999px}
+.lista button{margin-top:6px;font-family:Satoshi,sans-serif;font-weight:700;font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--papel);background:linear-gradient(180deg,var(--vinho),var(--vinho2));border:0;padding:18px 22px;cursor:pointer;min-height:56px}
+.lista button:disabled{opacity:.7;cursor:wait}
+.lista .erro{color:var(--vinho);font-size:16px;min-height:1em}
+.lista .aviso{font-size:15px;color:var(--suave);text-align:center}
+.lista .feito{display:none;text-align:center}
+.lista.ok form{display:none}.lista.ok .feito{display:block}
+.lista .feito h3{font-size:30px;margin:8px 0 14px}
+</style>
+<section class="faixa papel lista" id="lista">
+  <div class="coluna">
+    <p class="rotulo">Lista de espera</p>
+    <h2>Seja avisado primeiro</h2>
+    <div class="fio"></div>
+    <p>As vagas abrem por turmas. Quem estiver na lista recebe a notícia antes de todos, com os detalhes da Escola.</p>
+    <form novalidate>
+      <label><span>Seu nome</span><input name="nome" type="text" autocomplete="name" required minlength="2" maxlength="80"></label>
+      <label><span>Seu e-mail</span><input name="email" type="email" inputmode="email" autocomplete="email" required maxlength="120" placeholder="voce@exemplo.com"></label>
+      <label><span>Seu WhatsApp, com DDD</span><input name="telefone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" placeholder="(81) 90000-0000"></label>
+      <label class="isca" aria-hidden="true">Não preencha<input name="site" type="text" tabindex="-1" autocomplete="off"></label>
+      <button type="submit">Quero ser avisado</button>
+      <p class="erro" role="alert"></p>
+      <p class="aviso">Uso os seus dados só para avisar sobre a Escola LiterAstro.</p>
+    </form>
+    <div class="feito" aria-live="polite">
+      <img src="/escola/img/simbolo-vinho.svg" alt="" width="64" height="64">
+      <h3>Está na lista</h3>
+      <p>Obrigado, <span data-nome></span>. Quando as vagas abrirem, você será avisado antes de todos.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.rodape{background:linear-gradient(180deg,var(--vinho),var(--vinho2));color:var(--papel);text-align:center;padding:90px 24px 48px}
+.rodape .marca{width:150px;height:150px}
+.rodape .divisa{font-family:Cormorant,serif;font-style:italic;font-size:22px;margin-top:6px}
+.rodape .creditos{font-size:14px;opacity:.75;margin-top:46px;line-height:1.5}
+.rodape a{color:var(--papel)}
+</style>
+<footer class="rodape">
+  <img class="marca" src="/escola/img/literastro-vertical-papel.svg" alt="LiterAstro">
+  <p class="divisa">Caeli enarrant</p>
+  <p class="rotulo" style="margin-top:28px">Uma escola da <a href="/">Via Simbólica</a> · Guilherme Santana</p>
+  <p class="creditos">Na capa: Hubert e Jan van Eyck, <i>Retábulo de Gand</i>, 1432. Nas colagens: a Virgem do mesmo retábulo e São Jerônimo, de Jan van Eyck e oficina.</p>
+</footer>
+
+<script>
+{
+  /* Colagem: as figuras e o quadro da capa descem mais devagar que o texto. */
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const lentos = [...document.querySelectorAll('[data-lento]')];
+  let pedido = false;
+  const mover = () => {
+    pedido = false;
+    const meio = innerHeight / 2;
+    const fator = innerWidth < 1100 ? 0.3 : 1;
+    for (const el of lentos) {
+      const caixa = (el.closest('.figura') || el.parentElement).getBoundingClientRect();
+      const d = (caixa.top - meio) * -parseFloat(el.dataset.lento) * (el.closest('.figura') ? fator : 1);
+      el.style.transform = 'translate3d(0,' + d.toFixed(1) + 'px,0)';
+    }
+  };
+  if (!calmo) {
+    addEventListener('scroll', () => { if (!pedido) { pedido = true; requestAnimationFrame(mover); } }, { passive: true });
+    addEventListener('resize', mover);
+    mover();
+  }
+
+  /* Lista de espera: grava na planilha "Contatos do site" (Apps Script). So mostra a
+     confirmacao depois que o pedido chega ao servidor; se a rede falhar, deixa tentar de novo. */
+  const PLANILHA = 'https://script.google.com/macros/s/AKfycbzlSehDlHXqCe-Wgx02_WAEtPvBhAuPBYfOpXM03Th8-OWeOS0ZXRS2SvNGPxpQSDgd/exec';
+  const caixa = document.getElementById('lista');
+  const form = caixa.querySelector('form');
+  const erro = form.querySelector('.erro');
+  const botao = form.querySelector('button');
+  const TEXTO = botao.textContent;
+  const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  const origem = () => {
+    const q = new URLSearchParams(location.search), p = [];
+    ['utm_source', 'utm_medium', 'utm_campaign'].forEach(k => { if (q.get(k)) p.push(q.get(k)); });
+    if (p.length) return p.join(' / ');
+    if (q.get('origem')) return q.get('origem');
+    try { if (document.referrer) { const h = new URL(document.referrer).hostname.replace(/^www\./, ''); if (h && h !== location.hostname.replace(/^www\./, '')) return h; } } catch (e) {}
+    return 'direto';
+  };
+  const ORIGEM = origem();
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const nome = form.elements.nome.value.trim().replace(/\s+/g, ' ');
+    const email = form.elements.email.value.trim().toLowerCase();
+    const tel = form.elements.telefone.value.replace(/[^\d+]/g, '');
+    if (nome.length < 2) { erro.textContent = 'Escreva o seu nome.'; form.elements.nome.focus(); return; }
+    if (!EMAIL.test(email)) { erro.textContent = 'Confira o e-mail.'; form.elements.email.focus(); return; }
+    if (tel.replace(/\D/g, '').length < 10) { erro.textContent = 'Confira o WhatsApp, com o DDD.'; form.elements.telefone.focus(); return; }
+    erro.textContent = '';
+    botao.disabled = true; botao.textContent = 'Enviando…';
+    const pronto = () => {
+      try { if (window.fbq) window.fbq('track', 'Lead', { content_name: 'Escola LiterAstro' }); } catch (err) {}
+      caixa.querySelector('[data-nome]').textContent = nome.split(' ')[0];
+      caixa.classList.add('ok');
+      caixa.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    };
+    const falhou = () => { botao.disabled = false; botao.textContent = TEXTO; erro.textContent = 'Não consegui registrar agora. Confira a sua conexão e tente de novo.'; };
+    const local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+    if (form.elements.site.value || local) { setTimeout(pronto, 400); return; }
+    const dados = new URLSearchParams({
+      nome, email, telefone: tel,
+      produto: 'Escola LiterAstro · lista de espera',
+      origem: 'e-mail: ' + email + ' · whatsapp: ' + tel + ' · origem: ' + ORIGEM,
+      pagina: location.pathname
+    });
+    const limite = new Promise((_, rej) => setTimeout(() => rej(new Error('tempo')), 15000));
+    Promise.race([fetch(PLANILHA, { method: 'POST', mode: 'no-cors', body: dados }), limite]).then(pronto, falhou);
+  });
+}
+</script>
+</body>
+</html>
