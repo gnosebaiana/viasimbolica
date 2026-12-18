@@ -94,6 +94,13 @@ def inline(txt, origem, eu=None):
         alvo = ALVOS.get(nome)
         if alvo and existe(*alvo) and alvo != eu:
             return f'<strong><a href="{link(origem, caminho_verbete(*alvo))}">{nome}</a></strong>'
+        cru = html_lib.unescape(nome)
+        termo = FORMAS.get(cru.lower())
+        if termo and termo_escrito(termo) and eu != ('glossario', termo):
+            return f'<strong><a class="termo" href="{link(origem, caminho_termo(termo))}" title="{esc(definicao(termo))}">{nome}</a></strong>'
+        autor = NOMES_AUTOR.get(cru)
+        if autor and eu != ('autores', autor):
+            return f'<strong><a href="{link(origem, caminho_autor(autor))}">{nome}</a></strong>'
         return f'<strong>{nome}</strong>'
     t = re.sub(r'\*\*(.+?)\*\*', negrito, t)
     t = re.sub(r'\*(.+?)\*', r'<em>\1</em>', t)
@@ -176,7 +183,7 @@ def topo(origem):
 
 def rodape(origem):
     itens = [('enciclopedia/', 'Enciclopédia'), ('enciclopedia/planetas/', 'Os sete planetas'), ('enciclopedia/signos/', 'Os doze signos'),
-             ('enciclopedia/casas/', 'As doze casas'), ('enciclopedia/aspectos/', 'Os cinco aspectos'), ('biblioteca/', 'Biblioteca'),
+             ('enciclopedia/casas/', 'As doze casas'), ('enciclopedia/aspectos/', 'Os cinco aspectos'), ('enciclopedia/glossario/', 'Glossário'), ('biblioteca/', 'Biblioteca'), ('biblioteca/autores/', 'Autores'),
              ('enciclopedia/planetas-nos-signos/', 'Planetas nos signos'), ('enciclopedia/planetas-nas-casas/', 'Planetas nas casas'),
              ('cartas/', 'Cartas'), ('aulas/', 'Aulas'), ('a-casa/', 'A casa'), ('sobre/', 'Sobre a Via Simbólica'),
              ('busca/', 'Busca'), ('mapa-do-site/', 'Mapa do portal')]
@@ -257,7 +264,7 @@ def escrever(destino, conteudo):
     if destino.endswith('/') or destino == '':
         tit = re.search(r'<h1>(.*?)</h1>', conteudo, re.S)
         des = re.search(r'<meta name="description" content="([^"]*)"', conteudo)
-        rot = re.search(r'<p class="rotulo">([^<]*)</p>', conteudo)
+        rot = re.search(r'<p class="rotulo(?: azul)?">([^<]*)</p>', conteudo)
         if tit:
             INDICE.append({'t': html_lib.unescape(re.sub(r'<[^>]+>', '', tit.group(1))), 'u': destino,
                            's': html_lib.unescape(rot.group(1)) if rot else '', 'r': html_lib.unescape(des.group(1)) if des else '',
@@ -275,12 +282,16 @@ HOT = r'''<script type="module">const h=self.claude?.hot,$=i=>document.getElemen
 def quadro_planeta(p, origem):
     s_nome = lambda i: D.SIGNOS[i]['nome']
     dig = D.DIGNIDADES[p['slug']]
-    dom = [s_nome(i) for i, v in sorted(dig.items()) if v == 'D']
-    exi = [s_nome(i) for i, v in sorted(dig.items()) if v == 'X']
-    linhas = [('Verbo', p['infinitivo'].capitalize()), ('Faculdade', p['faculdade']), ('Domicílio', ' e '.join(dom)),
-              ('Exaltação', s_nome(D.EXALTACAO[p['slug']])), ('Exílio', ' e '.join(exi)), ('Queda', s_nome(D.QUEDA[p['slug']])),
-              ('Seita', p['seita']), ('Alegria', f'Casa {D.ROMANOS[p["casa_alegria"] - 1]}'), ('Natureza', p['natureza']),
-              ('Elemento', p['elemento']), ('Idade', p['idade']), ('Dia', p['dia'])]
+    ps = lambda i: f'<a href="{link(origem, caminho_ps(p, D.SIGNOS[i]))}">{s_nome(i)}</a>'
+    dom = [ps(i) for i, v in sorted(dig.items()) if v == 'D']
+    exi = [ps(i) for i, v in sorted(dig.items()) if v == 'X']
+    n_al = p['casa_alegria']
+    linhas = [('Verbo', p['infinitivo'].capitalize()), (tl(origem, 'faculdade', 'Faculdade'), tl(origem, FORMAS.get(p['faculdade'].lower(), ''), p['faculdade'])),
+              (tl(origem, 'domicilio', 'Domicílio'), ' e '.join(dom)), (tl(origem, 'exaltacao', 'Exaltação'), ps(D.EXALTACAO[p['slug']])),
+              (tl(origem, 'exilio', 'Exílio'), ' e '.join(exi)), (tl(origem, 'queda', 'Queda'), ps(D.QUEDA[p['slug']])),
+              (tl(origem, 'seita', 'Seita'), p['seita']), (tl(origem, 'alegria', 'Alegria'), f'<a href="{link(origem, caminho_pc(p, n_al))}">Casa {D.ROMANOS[n_al - 1]}</a>'),
+              ('Natureza', tl(origem, NAT_TERMO.get(p['natureza'], ''), p['natureza'])),
+              (tl(origem, 'elemento', 'Elemento'), p['elemento']), (tl(origem, 'idades', 'Idade'), p['idade']), ('Dia', p['dia'])]
     return ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in linhas)
 
 def pagina_verbete(tipo, slug, nome_secao, itens, quadro_fn, chamada):
@@ -351,10 +362,11 @@ def quadro_signo(s, origem):
     exilio = [pl(p['slug']) for p in D.PLANETAS if D.DIGNIDADES[p['slug']].get(i) == 'X']
     queda = [pl(p) for p, k in D.QUEDA.items() if k == i]
     oposto = D.SIGNOS[(i + 6) % 12]
-    linhas = [('Elemento', s['elemento']), ('Modo', s['modo']), ('Estação', s['estacao'] + ', no hemisfério norte'),
-              ('Senhor', pl(s['regente'])), ('Exaltação', lista_nomes(exalt)), ('Exílio', lista_nomes(exilio)),
-              ('Queda', lista_nomes(queda)), ('Signo oposto', ref(origem, 'signos', oposto['slug'], oposto['nome'])),
-              ('Casa afim', ref(origem, 'casas', f'casa-{i + 1}', f'Casa {D.ROMANOS[i]}'))]
+    linhas = [(tl(origem, 'elemento', 'Elemento'), tl(origem, ELEM_TERMO[s['elemento']], s['elemento'])),
+              (tl(origem, 'modo', 'Modo'), tl(origem, MODO_TERMO[s['modo']], s['modo'])), ('Estação', s['estacao'] + ', no hemisfério norte'),
+              (tl(origem, 'regente', 'Senhor'), pl(s['regente'])), (tl(origem, 'exaltacao', 'Exaltação'), lista_nomes(exalt)), (tl(origem, 'exilio', 'Exílio'), lista_nomes(exilio)),
+              (tl(origem, 'queda', 'Queda'), lista_nomes(queda)), ('Signo oposto', ref(origem, 'signos', oposto['slug'], oposto['nome'])),
+              (tl(origem, 'signo-afim', 'Casa afim'), ref(origem, 'casas', f'casa-{i + 1}', f'Casa {D.ROMANOS[i]}'))]
     return ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in linhas)
 
 def chamada_signos(item, origem):
@@ -368,9 +380,10 @@ def quadro_casa(c, origem):
     alegria = [ref(origem, 'planetas', p['slug'], p['nome']) for p in D.PLANETAS if p['casa_alegria'] == c['n']]
     eixo = f'Casas {D.ROMANOS[min(i, oposta)]} e {D.ROMANOS[max(i, oposta)]}'
     tipo = 'Angular' if c['n'] in (1, 4, 7, 10) else ('Sucedente' if c['n'] in (2, 5, 8, 11) else 'Cadente')
-    linhas = [('Campo', c['campo']), ('Signo afim', ref(origem, 'signos', s['slug'], s['nome'])),
-              ('Elemento', s['elemento']), ('Posição', tipo), ('Casa oposta', ref(origem, 'casas', f'casa-{oposta + 1}', f'Casa {D.ROMANOS[oposta]}')),
-              ('Eixo', eixo), ('Alegria de', lista_nomes(alegria) if alegria else 'Nenhum planeta')]
+    linhas = [('Campo', c['campo']), (tl(origem, 'signo-afim', 'Signo afim'), ref(origem, 'signos', s['slug'], s['nome'])),
+              (tl(origem, 'elemento', 'Elemento'), tl(origem, ELEM_TERMO[s['elemento']], s['elemento'])), ('Posição', tl(origem, POS_TERMO[tipo], tipo)),
+              ('Casa oposta', ref(origem, 'casas', f'casa-{oposta + 1}', f'Casa {D.ROMANOS[oposta]}')),
+              ('Eixo', eixo), (tl(origem, 'alegria', 'Alegria de'), lista_nomes(alegria) if alegria else 'Nenhum planeta')]
     return ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in linhas)
 
 def chamada_casas(item, origem):
@@ -575,8 +588,9 @@ def pagina_planeta_signo(p, s):
                    f'<a href="{link(origem, caminho_ps(p, seg))}">{esc(nome_ps(p, seg))} →</a></nav>')
     r = PLANETA[s['regente']]
     quadro = [('Planeta', ref(origem, 'planetas', p['slug'], p['nome'])), ('Signo', ref(origem, 'signos', s['slug'], s['nome'])),
-              ('Condição', nome_condicao(p, c)), ('Senhor do signo', ref(origem, 'planetas', r['slug'], r['nome'])),
-              ('Elemento', s['elemento']), ('Modo', s['modo']), ('Seita do planeta', p['seita'])]
+              (tl(origem, 'condicao', 'Condição'), condicao_html(origem, p, c)), (tl(origem, 'regente', 'Senhor do signo'), ref(origem, 'planetas', r['slug'], r['nome'])),
+              ('Elemento', tl(origem, ELEM_TERMO[s['elemento']], s['elemento'])), ('Modo', tl(origem, MODO_TERMO[s['modo']], s['modo'])),
+              (tl(origem, 'seita', 'Seita do planeta'), p['seita'])]
     quadro_html = ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in quadro)
     grades = grades_do_planeta(origem, p, sig_atual=s['slug'], so='signos') + grade_do_signo(origem, s, plan_atual=p['slug'])
     out += layout_cruzamento(origem, 'planetas-nos-signos', slug, corpo_html, secs, quadro_html, chamada_mapa(p, origem), passos_html, grades)
@@ -640,8 +654,8 @@ def pagina_planeta_casa(p, n):
     afim = D.SIGNOS[n - 1]
     alegria = 'Sim' if p['casa_alegria'] == n else next((f'De {q["nome"]}' for q in D.PLANETAS if q['casa_alegria'] == n), 'De nenhum planeta')
     quadro = [('Planeta', ref(origem, 'planetas', p['slug'], p['nome'])), ('Casa', ref(origem, 'casas', f'casa-{n}', f'Casa {R}')),
-              ('Campo', c['campo']), ('Posição', POSICAO[n]), ('Alegria', alegria),
-              ('Signo afim', ref(origem, 'signos', afim['slug'], afim['nome'])), ('Seita do planeta', p['seita'])]
+              ('Campo', c['campo']), ('Posição', tl(origem, POS_TERMO[POSICAO[n]], POSICAO[n])), (tl(origem, 'alegria', 'Alegria'), alegria),
+              (tl(origem, 'signo-afim', 'Signo afim'), ref(origem, 'signos', afim['slug'], afim['nome'])), (tl(origem, 'seita', 'Seita do planeta'), p['seita'])]
     quadro_html = ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in quadro)
     grades = grades_do_planeta(origem, p, casa_atual=n, so='casas') + grade_da_casa(origem, n, plan_atual=p['slug'])
     out += layout_cruzamento(origem, 'planetas-nas-casas', slug, corpo_html, secs, quadro_html, chamada_mapa(p, origem), passos_html, grades)
@@ -661,7 +675,7 @@ def tabela_casas(origem):
         linhas += f'<tr><th scope="row"><span class="glifo" style="color:var(--azul);margin-right:8px">{p["glifo"]}{D.VS}</span>{ref(origem, "planetas", p["slug"], p["nome"])}</th>{cel}</tr>'
     return f'''<div class="tabela" role="region" aria-label="Tabela: os sete planetas nas doze casas" tabindex="0"><table>
 <thead><tr><th></th>{cab}</tr></thead><tbody>{linhas}</tbody></table></div>
-<div class="legenda"><span><b>A</b> a alegria do planeta</span><span>· as outras casas</span><span>Casas I, IV, VII e X: angulares</span><span>Cada casa da tabela abre o verbete</span></div>'''
+<div class="legenda"><span><b>A</b> a {tl(origem, 'alegria', 'alegria')} do planeta</span><span>· as outras casas</span><span>Casas I, IV, VII e X: {tl(origem, 'angular', 'angulares')}</span><span>Cada casa da tabela abre o verbete</span></div>'''
 
 def pagina_planetas_nos_signos():
     origem = 'enciclopedia/planetas-nos-signos/'
@@ -740,7 +754,7 @@ def tabela_dignidades(origem, links=False):
         linhas += f'<tr><th scope="row"><span class="glifo" style="color:var(--azul);margin-right:8px">{p["glifo"]}{D.VS}</span>{alvo}</th>{cel}</tr>'
     return f'''<div class="tabela" role="region" aria-label="Tabela das dignidades: planetas e signos" tabindex="0"><table>
 <thead><tr><th></th>{cab}</tr></thead><tbody>{linhas}</tbody></table></div>
-<div class="legenda"><span><b>D</b> domicílio</span><span><b>E</b> exaltação</span><span><b>X</b> exílio</span><span><b>Q</b> queda</span><span>· peregrino</span>{'<span>Cada casa da tabela abre o verbete</span>' if links else ''}</div>'''
+<div class="legenda"><span><b>D</b> {tl(origem, 'domicilio', 'domicílio')}</span><span><b>E</b> {tl(origem, 'exaltacao', 'exaltação')}</span><span><b>X</b> {tl(origem, 'exilio', 'exílio')}</span><span><b>Q</b> {tl(origem, 'queda', 'queda')}</span><span>· {tl(origem, 'peregrino', 'peregrino')}</span>{'<span>Cada casa da tabela abre o verbete</span>' if links else ''}</div>'''
 
 def roda_svg(origem):
     import math
@@ -796,6 +810,15 @@ def pagina_enciclopedia():
 <p class="intro">Com as quatro partes se leem as combinações: cada planeta em cada signo, cada planeta em cada casa. Um planeta está em casa em certos signos, exaltado num, em exílio noutros, em queda num último; a tabela mostra as quatro condições, e cada casa dela abre um verbete.</p>
 <div class="grade" style="margin-bottom:34px">{cards2}</div>
 {tabela_dignidades(origem, links=True)}</div></section>'''
+    grupos = ''
+    for g in D.GRUPOS:
+        ts = [t for t in D.GLOSSARIO if t['grupo'] == g]
+        grupos += (f'<a class="cartao" href="{link(origem, "enciclopedia/glossario/#" + ancora_assunto(g))}"><span class="rotulo">{len(ts)} termos</span>'
+                   f'<h3>{esc(g)}</h3><p>{esc(", ".join(t["termo"] for t in ts[:4]))}{"…" if len(ts) > 4 else "."}</p></a>')
+    out += f'''<section class="secao branco"><div class="caixa"><p class="rotulo azul">Glossário</p><h2>As palavras do ofício</h2>
+<p class="intro">Seita, dignidade, cúspide, alegria: os {len(D.GLOSSARIO)} termos técnicos que os verbetes usam, cada um com a definição curta. Nos verbetes, um termo em negrito leva até ele.</p>
+<div class="grade">{grupos}</div>
+<p style="margin-top:28px"><a class="botao contorno" href="{link(origem, 'enciclopedia/glossario/')}">Abrir o glossário, de A a Z</a></p></div></section>'''
     out += inscricao(origem)
     out += rodape(origem)
     escrever(origem, out)
@@ -1033,9 +1056,9 @@ def pagina_biblioteca():
     def partes(b):
         n_caps = contar_caps(b)
         return f'{len(b["livros"])} {"livros" if len(b["livros"]) > 1 else "texto"}' + (f' · {n_caps} capítulos' if n_caps else '')
-    itens = ''.join(f'<li><a href="{link(origem, caminho_obra(b))}"><b>{esc(b["titulo"])}</b></a><span class="selo">Tradução prevista</span><span>{esc(b["autor"])} · {esc(b["epoca"])} · do {esc(b["lingua"])} · {partes(b)}</span><p>{esc(b["nota"])}</p></li>' for b in D.BIBLIOTECA)
+    itens = ''.join(f'<li><a href="{link(origem, caminho_obra(b))}"><b>{esc(b["titulo"])}</b></a><span class="selo">Tradução prevista</span><span><a href="{link(origem, caminho_autor(b["autor_slug"]))}">{esc(b["autor"])}</a> · {esc(b["epoca"])} · do {esc(b["lingua"])} · {partes(b)}</span><p>{esc(b["nota"])}</p></li>' for b in D.BIBLIOTECA)
     out += f'''<section class="secao"><div class="caixa"><p class="rotulo azul">A estante</p><h2>O que vai entrar</h2>
-<p class="intro">Cada obra vai sair aos poucos, capítulo por capítulo: o texto na tradução de cá, o comentário ao lado de cada parágrafo, e as remissões aos verbetes da enciclopédia. Cada obra tem a sua página, com a ficha e o sumário; <a href="{link(origem, caminho_cap(D.BIBLIOTECA[0], 1, 1))}">veja a página-modelo de um capítulo</a>.</p>
+<p class="intro">Cada obra vai sair aos poucos, capítulo por capítulo: o texto na tradução de cá, o comentário ao lado de cada parágrafo, e as remissões aos verbetes da enciclopédia. Cada obra tem a sua página, com a ficha e o sumário; <a href="{link(origem, caminho_cap(D.BIBLIOTECA[0], 1, 1))}">veja a página-modelo de um capítulo</a>. E cada autor tem a sua, numa <a href="{link(origem, 'biblioteca/autores/')}">linha do tempo</a> que vai do século I ao XVII.</p>
 <ul class="estante">{itens}</ul></div></section>'''
     out += inscricao(origem)
     out += rodape(origem)
@@ -1110,15 +1133,16 @@ def pagina_inicio():
     out += f'''<section class="secao"><div class="caixa"><p class="rotulo azul">A enciclopédia</p><h2>Por onde começar</h2>
 <p class="intro">Com quatro coisas se lê qualquer mapa: os planetas, os signos, as casas e os aspectos. Cada verbete explica uma delas, do que se vê no céu ao que ela significa na sua vida.</p>
 <div class="grade">{cards}</div>
-<p class="combinacoes">E as combinações: <a href="{link(origem, 'enciclopedia/planetas-nos-signos/')}">os planetas nos signos</a> e <a href="{link(origem, 'enciclopedia/planetas-nas-casas/')}">os planetas nas casas</a>, 168 verbetes.</p>
+<p class="combinacoes">E as combinações: <a href="{link(origem, 'enciclopedia/planetas-nos-signos/')}">os planetas nos signos</a> e <a href="{link(origem, 'enciclopedia/planetas-nas-casas/')}">os planetas nas casas</a>, 168 verbetes. As palavras técnicas ficam no <a href="{link(origem, 'enciclopedia/glossario/')}">glossário</a>.</p>
 <form class="campo-busca" role="search" action="{link(origem, 'busca/')}" method="get" style="margin-top:34px"><label for="q-inicio" class="rotulo azul">Ou procure direto</label>
 <div><input id="q-inicio" name="q" type="search" placeholder="Ex.: Vênus na Casa VII, Saturno em Libra, exílio"><button class="botao primario" type="submit">Buscar</button></div></form>
 </div></section>'''
     out += secao_verbos(origem)
-    estante = ''.join(f'<li><a href="{link(origem, caminho_obra(b))}"><b>{esc(b["titulo"])}</b></a><span class="selo">Tradução prevista</span><span>{esc(b["autor"])} · {esc(b["epoca"])}</span></li>' for b in D.BIBLIOTECA[:4])
+    estante = ''.join(f'<li><a href="{link(origem, caminho_obra(b))}"><b>{esc(b["titulo"])}</b></a><span class="selo">Tradução prevista</span><span><a href="{link(origem, caminho_autor(b["autor_slug"]))}">{esc(b["autor"])}</a> · {esc(b["epoca"])}</span></li>' for b in D.BIBLIOTECA[:4])
+    au = lambda sl, nome: f'<a href="{link(origem, caminho_autor(sl))}">{nome}</a>'
     out += f'''<section class="secao"><div class="caixa" style="display:flex;flex-wrap:wrap;gap:48px">
 <div style="flex:1 1 300px"><p class="rotulo azul">Biblioteca</p><h2>Os clássicos, lidos na fonte</h2>
-<p class="intro">Ptolomeu, Manílio, Vétio Valente, Fírmico Materno: os tratados que fundaram a astrologia, em tradução própria e com comentário. Só obras em domínio público.</p>
+<p class="intro">{au('ptolomeu', 'Ptolomeu')}, {au('manilio', 'Manílio')}, {au('vetio-valente', 'Vétio Valente')}, {au('firmico-materno', 'Fírmico Materno')}: os tratados que fundaram a astrologia, em tradução própria e com comentário. Só obras em domínio público.</p>
 <a class="botao contorno" href="{link(origem, 'biblioteca/')}">Ver a estante</a></div>
 <ul class="estante" style="flex:2 1 480px">{estante}</ul></div></section>'''
     cartas = ''.join(f'<li><a class="cartao" href="{link(origem, "cartas/")}"><span class="rotulo">Carta nº {c["n"]}</span><h3>{esc(c["titulo"])}</h3><p><q>{esc(c["trecho"])}</q></p></a></li>' for c in list(reversed(D.CARTAS))[:3])
@@ -1208,7 +1232,7 @@ def pagina_obra(b):
             corpo = '<p class="nota-livro">O sumário entra com a tradução.</p>'
         blocos += f'<div class="livro" id="livro-{l["n"]}"><h3>{nome_livro}{tit}</h3>{corpo}</div>'
     n_caps = contar_caps(b)
-    ficha = [('Autor', esc(b['autor'])), ('Época', esc(b['epoca'])), ('Língua original', esc(b['lingua']).capitalize()),
+    ficha = [('Autor', f'<a href="{link(origem, caminho_autor(b["autor_slug"]))}">{esc(b["autor"])}</a>'), ('Época', esc(b['epoca'])), ('Língua original', esc(b['lingua']).capitalize()),
              ('Livros', str(len(b['livros']))), ('Capítulos', str(n_caps) if n_caps else 'a definir'), ('Estado', 'Tradução prevista')]
     ficha_html = ''.join(f'<div><dt>{a}</dt><dd>{v}</dd></div>' for a, v in ficha)
     intro = (em_preparo_txt('Lugar da introdução do tradutor: quem foi o autor, o que a obra é, de que edição sai a tradução e como ler o comentário.'))
@@ -1216,6 +1240,8 @@ def pagina_obra(b):
 <article><h2 id="a-obra">A obra</h2>{intro}
 <h2 id="sumario">Sumário</h2><div class="sumario-obra">{blocos}</div></article>
 <aside><div><p class="rotulo azul">Ficha</p><dl class="quadro">{ficha_html}</dl></div>
+<div><p class="rotulo azul">Por onde seguir</p><ul class="lista-links"><li><a href="{link(origem, caminho_autor(b['autor_slug']))}">Quem foi {esc(AUTOR_D[b['autor_slug']]['curto'])}</a></li>
+<li><a href="{link(origem, 'biblioteca/autores/')}">Os autores, na linha do tempo</a></li></ul></div>
 <a class="chamada" href="{link(origem, 'biblioteca/')}"><b>A estante inteira</b><span>As obras que vão entrar na biblioteca, em tradução própria e com comentário.</span></a></aside></div>
 '''
     out += inscricao(origem)
@@ -1301,6 +1327,452 @@ def pagina_capitulo(b, livro, cap, modelo=False):
     out += rodape(origem)
     escrever(origem, out)
 
+# ---------------------------------------------------------------- glossário
+import unicodedata
+TERMO = {t['slug']: t for t in D.GLOSSARIO}
+AUTOR_D = {a['slug']: a for a in D.AUTORES}
+
+def caminho_termo(slug): return f'enciclopedia/glossario/{slug}/'
+def caminho_autor(slug): return f'biblioteca/autores/{slug}/'
+
+def plano(txt):
+    """markdown mínimo -> texto puro (para title, meta e busca)"""
+    t = re.sub(r'\[(.+?)\]\((.+?)\)', r'\1', txt or '')
+    return t.replace('**', '').replace('*', '')
+
+def chave(txt):
+    """ordem alfabética sem acento"""
+    return ''.join(c for c in unicodedata.normalize('NFD', txt.lower()) if unicodedata.category(c) != 'Mn')
+
+def termo_escrito(slug):
+    return bool(meta_de('glossario', slug)[0].get('resumo'))
+
+def definicao(slug):
+    return plano(meta_de('glossario', slug)[0].get('resumo', ''))
+
+# formas do termo no texto (em minúsculas) -> termo; nome do autor no texto -> autor
+FORMAS = {}
+for _t in D.GLOSSARIO:
+    for _f in [_t['termo']] + _t['tambem']:
+        FORMAS.setdefault(_f.lower(), _t['slug'])
+NOMES_AUTOR = {}
+for _a in D.AUTORES:
+    for _f in [_a['nome'], _a['curto']] + _a['nomes']:
+        NOMES_AUTOR.setdefault(_f, _a['slug'])
+
+def tl(origem, slug, texto):
+    """texto com link para o termo do glossário, se o termo estiver escrito; a definição vai no title"""
+    if slug in TERMO and termo_escrito(slug):
+        return f'<a class="termo" href="{link(origem, caminho_termo(slug))}" title="{esc(definicao(slug))}">{texto}</a>'
+    return texto
+
+COND_TERMO = {'D': 'domicilio', 'E': 'exaltacao', 'X': 'exilio', 'Q': 'queda'}
+
+def condicao_html(origem, p, c):
+    """a condição de um planeta num signo, com cada nome ligado ao glossário"""
+    if not c:
+        return tl(origem, 'peregrino', adj(p, 'Peregrino', 'Peregrina'))
+    return ' e '.join(tl(origem, COND_TERMO[x], NOMES_COND[x] if k == 0 else NOMES_COND[x].lower()) for k, x in enumerate(c))
+
+POS_TERMO = {'Angular': 'angular', 'Sucedente': 'sucedente', 'Cadente': 'cadente'}
+ELEM_TERMO = {'Fogo': 'fogo', 'Terra': 'terra', 'Ar': 'ar', 'Água': 'agua'}
+MODO_TERMO = {'Cardinal': 'cardinal', 'Fixo': 'fixo', 'Mutável': 'mutavel'}
+NAT_TERMO = {'Luminar': 'luminares', 'Benéfica menor': 'beneficos', 'Benéfico maior': 'beneficos',
+             'Maléfico menor': 'maleficos', 'Maléfico maior': 'maleficos'}
+
+# ---- onde um termo (ou um autor) aparece: os textos escritos do portal
+_CORPUS = []
+def corpus():
+    if _CORPUS:
+        return _CORPUS
+    casas = [dict(slug=f'casa-{c["n"]}') for c in D.CASAS]
+    for tipo, itens in (('planetas', D.PLANETAS), ('signos', D.SIGNOS), ('casas', casas), ('aspectos', D.ASPECTOS)):
+        for it in itens:
+            m, c = meta_de(tipo, it['slug'])
+            if c:
+                _CORPUS.append((caminho_verbete(tipo, it['slug']), m.get('titulo', it['slug']), c))
+    for p in D.PLANETAS:
+        for s in D.SIGNOS:
+            c = meta_de('planetas-nos-signos', slug_ps(p, s))[1]
+            if c:
+                _CORPUS.append((caminho_ps(p, s), nome_ps(p, s), c))
+    for p in D.PLANETAS:
+        for n in range(1, 13):
+            c = meta_de('planetas-nas-casas', slug_pc(p, n))[1]
+            if c:
+                _CORPUS.append((caminho_pc(p, n), nome_pc(p, n), c))
+    for ct in D.CARTAS:
+        arq = os.path.join(AQUI, 'conteudo', 'cartas', f'{ct["n"]}.md')
+        if ct.get('inteira') and os.path.exists(arq):
+            _CORPUS.append((f'cartas/{ct["n"]}-{ct["slug"]}/', f'Carta nº {ct["n"]}: {ct["titulo"]}', open(arq, encoding='utf-8').read()))
+    for b in D.BIBLIOTECA:
+        for l in b['livros']:
+            caps = l.get('capitulos')
+            for k in range(1, (len(caps) if isinstance(caps, list) else (caps or 1)) + 1):
+                if cap_existe(b, l['n'], k):
+                    _CORPUS.append((caminho_cap(b, l['n'], k), f'{b["titulo"]}, Livro {D.ROMANOS[l["n"] - 1]}, capítulo {k}',
+                                    open(arquivo_cap(b, l['n'], k), encoding='utf-8').read()))
+    return _CORPUS
+
+LETRA = r'[0-9A-Za-zÀ-ÖØ-öø-ÿ]'
+
+def _rx(formas, caixa=False):
+    alt = '|'.join(re.escape(f) for f in sorted(set(formas), key=len, reverse=True))
+    return re.compile(rf'(?<!{LETRA})(?:{alt})(?!{LETRA})', 0 if caixa else re.I)
+
+def _trecho(plano_txt, rx):
+    """a frase em que a forma aparece, com ela em negrito; cortada se for longa"""
+    for frase in re.split(r'(?<=[.!?])\s+', plano_txt):
+        m = rx.search(frase)
+        if not m:
+            continue
+        a, b = m.start(), m.end()
+        ini, fim = 0, len(frase)
+        if len(frase) > 240:
+            ini, fim = max(0, a - 110), min(len(frase), b + 110)
+        pedaco = esc(frase[ini:a]) + '<b>' + esc(frase[a:b]) + '</b>' + esc(frase[b:fim])
+        return ('… ' if ini else '') + pedaco + (' …' if fim < len(frase) else '')
+    return None
+
+def ocorrencias(formas, so_negrito=False, caixa=False, fora=()):
+    """[(destino, título, trecho)] dos textos escritos em que a forma aparece"""
+    achados = []
+    formas_min = {f.lower() for f in formas}
+    for destino, titulo, bruto in corpus():
+        if destino in fora:
+            continue
+        texto = plano(re.sub(r'^## .*$', '', bruto, flags=re.M))
+        texto = ' '.join(texto.split())
+        if so_negrito:
+            negr = [m.group(1) for m in re.finditer(r'\*\*(.+?)\*\*', bruto) if m.group(1).lower() in formas_min]
+            if not negr:
+                continue
+            tr = _trecho(texto, _rx(negr, caixa=True))
+        else:
+            tr = _trecho(texto, _rx(formas, caixa=caixa))
+        if tr:
+            achados.append((destino, titulo, tr))
+    return achados
+
+def lista_ocorrencias(origem, achados, limite=24):
+    if not achados:
+        return ''
+    itens = ''.join(f'<li><a href="{link(origem, d)}">{esc(t)}</a><p>{tr}</p></li>' for d, t, tr in achados[:limite])
+    resto = f'<p class="nota-livro">E em mais {len(achados) - limite} textos.</p>' if len(achados) > limite else ''
+    return f'<ul class="concordancia">{itens}</ul>{resto}'
+
+def formas_do_termo(t):
+    return [t['termo']] + t['tambem'] + D.SINONIMOS.get(t['slug'], [])
+
+# ---- o que no portal serve de exemplo de cada termo (gerado dos dados)
+def _verb(tipo, slug): return caminho_verbete(tipo, slug)
+def _num(txt): return f'<span class="numeral" aria-hidden="true">{txt}</span>'
+
+def _casas(ns, etiqueta=lambda n: D.CASAS[n - 1]['campo']):
+    return [(_verb('casas', f'casa-{n}'), numeral(n), f'Casa {D.ROMANOS[n - 1]}', etiqueta(n), False) for n in ns]
+
+def _signos(ss, etiqueta):
+    return [(_verb('signos', s['slug']), G(s['glifo']), s['nome'], etiqueta(s), False) for s in ss]
+
+def _planetas(ps, etiqueta):
+    return [(_verb('planetas', p['slug']), G(p['glifo']), p['nome'], etiqueta(p), False) for p in ps]
+
+def _com_cond(letra):
+    out = []
+    for p in D.PLANETAS:
+        for i, s in enumerate(D.SIGNOS):
+            c = condicoes(p, i)
+            if (letra is None and not c) or (letra in c):
+                out.append((caminho_ps(p, s), G(p['glifo']), nome_ps(p, s), nome_condicao(p, c).lower(), False))
+    return out
+
+def _termos(slugs, detalhe):
+    return [(caminho_termo(s), TERMO[s]['termo'], esc(detalhe(s))) for s in slugs]
+
+def _signos_de(campo, valor):
+    return [s for s in D.SIGNOS if s[campo] == valor]
+
+def _nomes(ss):
+    return lista_nomes([s['nome'] for s in ss])
+
+def exemplos(slug, origem):
+    """lista de blocos: ('grade', título, itens) ou ('lista', título, linhas)"""
+    P = {p['slug']: p for p in D.PLANETAS}
+    conta = lambda letra: len(_com_cond(letra))
+    if slug == 'planeta':
+        return [('grade', 'Os sete planetas', _planetas(D.PLANETAS, lambda p: p['verbo']))]
+    if slug == 'signo':
+        return [('grade', 'Os doze signos', _signos(D.SIGNOS, lambda s: f'{s["elemento"].lower()} {s["modo"].lower()}'))]
+    if slug in ('casa', 'camada'):
+        return [('grade', 'As doze casas', _casas(range(1, 13)))]
+    if slug == 'aspecto':
+        return [('grade', 'Os cinco aspectos', [(_verb('aspectos', a['slug']), G(a['glifo']), a['nome'], a['graus'], False) for a in D.ASPECTOS])]
+    if slug == 'mapa-natal':
+        return [('grade', 'As quatro partes do mapa', [('enciclopedia/planetas/', _num(7), 'Os planetas', 'as forças', False),
+                 ('enciclopedia/signos/', _num(12), 'Os signos', 'os modos', False), ('enciclopedia/casas/', _num(12), 'As casas', 'os campos da vida', False),
+                 ('enciclopedia/aspectos/', _num(5), 'Os aspectos', 'as relações', False)])]
+    if slug == 'angulo':
+        return [('lista', 'Os quatro ângulos', _termos(['ascendente', 'fundo-do-ceu', 'descendente', 'meio-do-ceu'],
+                 lambda s: {'ascendente': 'começa a Casa I', 'fundo-do-ceu': 'começa a Casa IV', 'descendente': 'começa a Casa VII', 'meio-do-ceu': 'começa a Casa X'}[s]))]
+    if slug in ('ascendente', 'fundo-do-ceu', 'descendente', 'meio-do-ceu'):
+        n = {'ascendente': 1, 'fundo-do-ceu': 4, 'descendente': 7, 'meio-do-ceu': 10}[slug]
+        return [('grade', 'A casa que começa aqui', _casas([n]))]
+    if slug == 'luminares':
+        return [('grade', 'As duas luzes', _planetas([P['sol'], P['lua']], lambda p: f'alegria na Casa {D.ROMANOS[p["casa_alegria"] - 1]}'))]
+    if slug == 'beneficos':
+        return [('grade', 'Os dois benéficos', _planetas([P['jupiter'], P['venus']], lambda p: p['natureza'].lower()))]
+    if slug == 'maleficos':
+        return [('grade', 'Os dois maléficos', _planetas([P['saturno'], P['marte']], lambda p: p['natureza'].lower()))]
+    if slug == 'seita':
+        return [('grade', 'Os sete planetas pela hora', _planetas(D.PLANETAS, lambda p: p['seita'].lower()))]
+    if slug == 'idades':
+        return [('grade', 'As sete idades', _planetas(D.PLANETAS, lambda p: p['idade'].lower()))]
+    if slug == 'natureza':
+        return [('grade', 'A natureza de cada força', _planetas(D.PLANETAS, lambda p: p['faculdade'].lower()))]
+    if slug in ('dignidade', 'condicao'):
+        return [('lista', 'As condições, nos 84 cruzamentos', _termos(['domicilio', 'exaltacao', 'exilio', 'queda', 'peregrino'],
+                 lambda s: f'{conta({"domicilio": "D", "exaltacao": "E", "exilio": "X", "queda": "Q", "peregrino": None}[s])} combinações'))]
+    if slug in ('domicilio', 'exaltacao', 'exilio', 'queda', 'peregrino'):
+        letra = {'domicilio': 'D', 'exaltacao': 'E', 'exilio': 'X', 'queda': 'Q', 'peregrino': None}[slug]
+        tit = {'domicilio': 'Os planetas em casa', 'exaltacao': 'Os planetas exaltados', 'exilio': 'Os planetas em exílio',
+               'queda': 'Os planetas em queda', 'peregrino': 'Os planetas peregrinos'}[slug]
+        return [('grade', tit, _com_cond(letra))]
+    if slug == 'regente':
+        return [('grade', 'O senhor de cada signo', _signos(D.SIGNOS, lambda s: PLANETA[s['regente']]['nome']))]
+    if slug == 'alegria':
+        return [('grade', 'A alegria de cada planeta', [(caminho_pc(p, p['casa_alegria']), G(p['glifo']), nome_pc(p, p['casa_alegria']), 'alegria', False) for p in D.PLANETAS])]
+    if slug in ('angular', 'sucedente', 'cadente'):
+        ns = {'angular': (1, 4, 7, 10), 'sucedente': (2, 5, 8, 11), 'cadente': (3, 6, 9, 12)}[slug]
+        return [('grade', f'As casas {TERMO[slug]["termo"].lower()}s' if slug != 'angular' else 'As casas angulares', _casas(ns))]
+    if slug == 'signo-afim':
+        return [('grade', 'Cada casa e o seu signo', _casas(range(1, 13), lambda n: D.SIGNOS[n - 1]['nome']))]
+    if slug == 'casas-de-sintese':
+        return [('grade', 'As três sínteses', _casas((4, 8, 12), lambda n: {4: 'síntese pessoal', 8: 'síntese social', 12: 'síntese transcendental'}[n]))]
+    if slug == 'elemento':
+        return [('lista', 'Os quatro elementos', _termos(['fogo', 'terra', 'ar', 'agua'], lambda s: _nomes(_signos_de('elemento', TERMO[s]['termo']))))]
+    if slug in ELEM_TERMO.values():
+        nome = TERMO[slug]['termo']
+        return [('grade', f'Os signos de {nome.lower()}', _signos(_signos_de('elemento', nome), lambda s: s['modo'].lower()))]
+    if slug == 'modo':
+        return [('lista', 'Os três modos', _termos(['cardinal', 'fixo', 'mutavel'], lambda s: _nomes(_signos_de('modo', TERMO[s]['termo']))))]
+    if slug in MODO_TERMO.values():
+        nome = TERMO[slug]['termo']
+        return [('grade', f'Os signos {"cardinais" if slug == "cardinal" else "fixos" if slug == "fixo" else "mutáveis"}',
+                 _signos(_signos_de('modo', nome), lambda s: s['estacao'].lower()))]
+    if slug == 'qualidades':
+        return [('lista', 'As quatro qualidades', _termos(['quente', 'frio', 'seco', 'umido'],
+                 lambda s: {'quente': 'o fogo e o ar', 'frio': 'a terra e a água', 'seco': 'o fogo e a terra', 'umido': 'o ar e a água'}[s]))]
+    if slug in ('quente', 'frio', 'seco', 'umido'):
+        els = {'quente': ['fogo', 'ar'], 'frio': ['terra', 'agua'], 'seco': ['fogo', 'terra'], 'umido': ['ar', 'agua']}[slug]
+        return [('lista', 'Os elementos', _termos(els, lambda s: _nomes(_signos_de('elemento', TERMO[s]['termo']))))]
+    if slug == 'faculdade':
+        fac = ['senso-comum', 'cogitativa', 'apetite-concupiscivel', 'vontade', 'apetite-irascivel', 'intelecto-agente', 'intelecto-paciente']
+        return [('lista', 'As sete faculdades', [(caminho_termo(s), TERMO[s]['termo'], f'a faculdade de <a href="{link(origem, caminho_verbete("planetas", p["slug"]))}">{esc(p["nome"])}</a>')
+                 for s, p in zip(fac, D.PLANETAS)])]
+    fac_planeta = {'senso-comum': 'lua', 'cogitativa': 'mercurio', 'apetite-concupiscivel': 'venus', 'vontade': 'sol',
+                   'apetite-irascivel': 'marte', 'intelecto-agente': 'jupiter', 'intelecto-paciente': 'saturno'}
+    if slug in fac_planeta:
+        return [('grade', 'O planeta', _planetas([P[fac_planeta[slug]]], lambda p: p['verbo']))]
+    return []
+
+def blocos_exemplos(origem, slug):
+    out = ''
+    for tipo, titulo, itens in exemplos(slug, origem):
+        if tipo == 'grade':
+            out += grade_mini(origem, titulo, itens, rotulo='No portal')
+        else:
+            linhas = ''
+            for destino, nome, detalhe in itens:
+                linhas += f'<li><a href="{link(origem, destino)}">{esc(nome)}</a><span>{detalhe}</span></li>'
+            out += f'<div class="bloco-mini"><p class="rotulo azul">No portal</p><h2>{titulo}</h2><ul class="lista-termos">{linhas}</ul></div>'
+    return out
+
+def termos_em_ordem():
+    return sorted(D.GLOSSARIO, key=lambda t: chave(t['termo']))
+
+def pagina_termo(t, ordem):
+    slug = t['slug']
+    origem = caminho_termo(slug)
+    meta, corpo = meta_de('glossario', slug)
+    escrito = termo_escrito(slug)
+    if not escrito:
+        ESQUELETOS.add(origem)
+    defin = meta.get('resumo', '')
+    desc = plano(defin) or f'{t["termo"]}: termo da astrologia tradicional, no glossário da Via Simbólica.'
+    passos = [('enciclopedia/', 'Enciclopédia'), ('enciclopedia/glossario/', 'Glossário'), (origem, t['termo'])]
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'DefinedTerm', 'name': t['termo'], 'description': desc, 'url': DOMINIO + '/' + origem, 'inLanguage': 'pt-BR',
+         'inDefinedTermSet': {'@type': 'DefinedTermSet', 'name': 'Glossário de astrologia tradicional', 'url': DOMINIO + '/enciclopedia/glossario/'}},
+        ld_trilha(passos)]}
+    out = cabeca(origem, f'{t["termo"]} · Glossário de astrologia tradicional · Via Simbólica', desc, ld, indexar=escrito) + topo(origem)
+    out += trilha(origem, passos)
+    sin = D.SINONIMOS.get(slug, [])
+    tambem = f'<p class="tambem">Também se diz: {", ".join(f"<i>{esc(s)}</i>" for s in sin)}.</p>' if sin else ''
+    def_html = f'<p class="definicao">{inline(defin, origem, ("glossario", slug))}</p>' if escrito else em_preparo_txt('Lugar da definição curta: uma ou duas frases, tiradas do livro ou das aulas.')
+    out += f'''<section class="cab-termo"><div class="caixa">
+<p class="rotulo azul">Glossário · {esc(t["grupo"])}</p><h1>{esc(t["termo"])}</h1>{def_html}{tambem}
+</div></section>'''
+    achados = ocorrencias(formas_do_termo(t), so_negrito=t.get('ambiguo', False))
+    artigo = md(corpo, origem, ('glossario', slug)) if corpo else ''
+    if achados:
+        artigo += f'<h2 id="onde-aparece">Onde o termo aparece</h2>{lista_ocorrencias(origem, achados)}'
+    k = [x['slug'] for x in ordem].index(slug)
+    ant, seg = ordem[k - 1] if k > 0 else None, ordem[k + 1] if k + 1 < len(ordem) else None
+    artigo += ('<nav class="passos" aria-label="Outros termos">'
+               + (f'<a href="{link(origem, caminho_termo(ant["slug"]))}">← {esc(ant["termo"])}</a>' if ant else '<span></span>')
+               + (f'<a href="{link(origem, caminho_termo(seg["slug"]))}">{esc(seg["termo"])} →</a>' if seg else '<span></span>') + '</nav>')
+    quadro = [('Assunto', f'<a href="{link(origem, "enciclopedia/glossario/#" + ancora_assunto(t["grupo"]))}">{esc(t["grupo"])}</a>')]
+    if sin:
+        quadro.append(('Também se diz', esc(', '.join(sin))))
+    quadro.append(('Nos textos', f'{len(achados)} {"texto" if len(achados) == 1 else "textos"}' if achados else 'Ainda em nenhum'))
+    quadro_html = ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in quadro)
+    veja = ''.join(f'<li>{tl(origem, v, esc(TERMO[v]["termo"]))}</li>' for v in t['veja'])
+    aside = f'<div><p class="rotulo azul">Quadro</p><dl class="quadro">{quadro_html}</dl></div>'
+    if veja:
+        aside += f'<div><p class="rotulo azul">Veja também</p><ul class="lista-links">{veja}</ul></div>'
+    if t.get('obra'):
+        b = next(x for x in D.BIBLIOTECA if x['slug'] == t['obra'][0])
+        livro = t['obra'][1]
+        aside += (f'<div><p class="rotulo azul">Na biblioteca</p><ul class="lista-links">'
+                  f'<li><a href="{link(origem, caminho_obra(b) + f"#livro-{livro}")}"><i>{esc(b["titulo"])}</i>, Livro {D.ROMANOS[livro - 1]}</a></li>'
+                  f'<li><a href="{link(origem, caminho_autor(b["autor_slug"]))}">{esc(b["autor"])}</a></li></ul></div>')
+    if PREVIA and meta.get('fonte'):
+        aside += f'<div class="fonte-previa"><p class="rotulo azul">Fonte · só na prévia</p><p>{esc(meta["fonte"])}</p></div>'
+    aside += f'<a class="chamada" href="{link(origem, "enciclopedia/glossario/")}"><b>O glossário inteiro</b><span>As palavras técnicas da astrologia tradicional, de A a Z.</span></a>'
+    out += f'<div class="caixa verbete"><article>{artigo}</article><aside>{aside}</aside></div>'
+    ex = blocos_exemplos(origem, slug)
+    if ex:
+        out += f'<section class="secao branco cruzamentos"><div class="caixa">{ex}</div></section>'
+    out += inscricao(origem)
+    out += rodape(origem)
+    escrever(origem, out)
+
+def ancora_assunto(g):
+    return 'assunto-' + chave(g).replace(' ', '-')
+
+def pagina_glossario():
+    origem = 'enciclopedia/glossario/'
+    passos = [('enciclopedia/', 'Enciclopédia'), (origem, 'Glossário')]
+    ordem = termos_em_ordem()
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'DefinedTermSet', 'name': 'Glossário de astrologia tradicional', 'url': DOMINIO + '/' + origem, 'inLanguage': 'pt-BR', 'publisher': EDITORA,
+         'hasDefinedTerm': [{'@type': 'DefinedTerm', 'name': t['termo'], 'url': DOMINIO + '/' + caminho_termo(t['slug'])} for t in ordem if termo_escrito(t['slug'])]},
+        ld_trilha(passos)]}
+    out = cabeca(origem, 'Glossário de astrologia tradicional: os termos de A a Z · Via Simbólica',
+                 'As palavras técnicas da astrologia tradicional, de A a Z: seita, dignidade, exílio, cúspide, alegria, Ascendente e as outras, cada uma com a definição curta.', ld) + topo(origem)
+    out += trilha(origem, passos)
+    out += capa(origem, 'Enciclopédia · Glossário', 'As palavras do ofício',
+                f'Seita, dignidade, cúspide, alegria: os {len(ordem)} termos técnicos que os verbetes usam, cada um com a definição curta, os termos vizinhos e o lugar em que aparece no portal.',
+                'mulher-escrevendo')
+    letras = {}
+    for t in ordem:
+        letras.setdefault(chave(t['termo'])[0].upper(), []).append(t)
+    barra = ''.join(f'<a href="#letra-{L.lower()}">{L}</a>' if L in letras else f'<span aria-hidden="true">{L}</span>' for L in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ')
+    blocos = ''
+    for L, ts in letras.items():
+        itens = ''
+        for t in ts:
+            if termo_escrito(t['slug']):
+                itens += f'<div><dt><a href="{link(origem, caminho_termo(t["slug"]))}">{esc(t["termo"])}</a></dt><dd>{esc(definicao(t["slug"]))}</dd></div>'
+            else:
+                itens += f'<div class="preparo"><dt><a href="{link(origem, caminho_termo(t["slug"]))}">{esc(t["termo"])}</a><span class="selo">Em preparo</span></dt><dd></dd></div>'
+        blocos += f'<section class="letra" id="letra-{L.lower()}" aria-labelledby="h-letra-{L.lower()}"><h2 id="h-letra-{L.lower()}">{L}</h2><dl>{itens}</dl></section>'
+    out += f'''<section class="secao"><div class="caixa"><p class="rotulo azul">De A a Z</p><h2>Os termos</h2>
+<p class="intro">Nos verbetes, um termo técnico em negrito leva até a sua página aqui. Passe o cursor sobre ele para ver a definição sem sair do texto.</p>
+<nav class="letras" aria-label="Letras do glossário">{barra}</nav>
+<div class="glossario">{blocos}</div></div></section>'''
+    cards = ''
+    for g in D.GRUPOS:
+        ts = [t for t in D.GLOSSARIO if t['grupo'] == g]
+        chips = ''.join(f'<li><a href="{link(origem, caminho_termo(t["slug"]))}">{esc(t["termo"])}</a></li>' for t in ts)
+        cards += f'<div class="assunto" id="{ancora_assunto(g)}"><h3>{esc(g)}</h3><ul class="chips">{chips}</ul></div>'
+    out += f'''<section class="secao branco"><div class="caixa"><p class="rotulo azul">Por assunto</p><h2>Os termos, agrupados</h2>
+<p class="intro">Os mesmos termos, na ordem em que se aprendem: as quatro partes do mapa, os planetas, a condição deles nos signos, os signos, as casas e as faculdades da alma.</p>
+<div class="assuntos">{cards}</div></div></section>'''
+    out += inscricao(origem)
+    out += rodape(origem)
+    escrever(origem, out)
+
+# ---------------------------------------------------------------- autores
+def ancora(titulo):
+    return re.sub(r'[^a-z0-9]+', '-', titulo.lower().translate(str.maketrans('áàâãéêíóôõúüç', 'aaaaeeiooouuc'))).strip('-')
+
+def autores_em_ordem():
+    return sorted(D.AUTORES, key=lambda a: a['ano'])
+
+def obras_do_autor(a):
+    return [b for b in D.BIBLIOTECA if b.get('autor_slug') == a['slug']]
+
+def linha_estante(origem, b):
+    n_caps = contar_caps(b)
+    partes = f'{len(b["livros"])} {"livros" if len(b["livros"]) > 1 else "texto"}' + (f' · {n_caps} capítulos' if n_caps else '')
+    return (f'<li><a href="{link(origem, caminho_obra(b))}"><b>{esc(b["titulo"])}</b></a><span class="selo">Tradução prevista</span>'
+            f'<span>{esc(b["epoca"])} · do {esc(b["lingua"])} · {partes}</span><p>{esc(b["nota"])}</p></li>')
+
+def pagina_autores():
+    origem = 'biblioteca/autores/'
+    passos = [('biblioteca/', 'Biblioteca'), (origem, 'Autores')]
+    ordem = autores_em_ordem()
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', 'name': 'Os autores da biblioteca', 'url': DOMINIO + '/' + origem, 'inLanguage': 'pt-BR', 'publisher': EDITORA},
+        ld_trilha(passos)]}
+    out = cabeca(origem, 'Os autores clássicos da astrologia, em ordem de tempo · Via Simbólica',
+                 'Manílio, Ptolomeu, Vétio Valente, Fírmico Materno, Santo Tomás de Aquino e William Lilly: quem escreveu os clássicos da biblioteca, em ordem de tempo.', ld) + topo(origem)
+    out += trilha(origem, passos)
+    out += capa(origem, 'Biblioteca · Autores', 'Quem escreveu os clássicos',
+                'Do poeta romano do século I ao astrólogo inglês do século XVII: os autores da estante, em ordem de tempo, cada um com a sua página.',
+                'velho-de-perfil')
+    itens = ''
+    for a in ordem:
+        obras = ', '.join(f'<a href="{link(origem, caminho_obra(b))}"><i>{esc(b["titulo"])}</i></a>' for b in obras_do_autor(a))
+        itens += (f'<li><span class="quando">{esc(a["datas"])}</span><div><h3><a href="{link(origem, caminho_autor(a["slug"]))}">{esc(a["nome"])}</a></h3>'
+                  f'<p>{esc(a["resumo"])}</p><p class="obras">Na estante: {obras}</p></div></li>')
+    out += f'''<section class="secao"><div class="caixa"><p class="rotulo azul">A linha do tempo</p><h2>Dezessete séculos de astrologia</h2>
+<p class="intro">Cada autor tem a sua página, com o que ele escreveu, as obras dele que vão entrar na biblioteca e os textos do portal que o citam.</p>
+<ol class="linha-tempo">{itens}</ol></div></section>'''
+    out += inscricao(origem)
+    out += rodape(origem)
+    escrever(origem, out)
+
+def pagina_autor(a, ordem):
+    origem = caminho_autor(a['slug'])
+    meta, corpo = meta_de('autores', a['slug'])
+    if not corpo:
+        ESQUELETOS.add(origem)
+    passos = [('biblioteca/', 'Biblioteca'), ('biblioteca/autores/', 'Autores'), (origem, a['nome'])]
+    obras = obras_do_autor(a)
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'ProfilePage', 'url': DOMINIO + '/' + origem, 'inLanguage': 'pt-BR',
+         'mainEntity': {'@type': 'Person', 'name': a['nome'], 'description': a['resumo'],
+                        'subjectOf': [{'@type': 'Book', 'name': b['titulo'], 'url': DOMINIO + '/' + caminho_obra(b)} for b in obras]}},
+        ld_trilha(passos)]}
+    out = cabeca(origem, f'{a["nome"]}: vida e obra · Biblioteca · Via Simbólica', a['resumo'], ld, indexar=bool(corpo)) + topo(origem)
+    out += trilha(origem, passos)
+    out += capa(origem, 'Biblioteca · Autores', esc(a['nome']), esc(a['resumo']), a.get('figura'))
+    quem = md(corpo, origem, ('autores', a['slug'])) if corpo else em_preparo_txt(
+        'Lugar da biografia: quando e onde viveu, o que escreveu, de que tradição vem e por que a obra dele importa para a astrologia que se faz aqui.')
+    achados = ocorrencias([a['nome'], a['curto']] + a['nomes'], caixa=True, fora=[caminho_obra(b) for b in obras])
+    secs = secoes(corpo) if corpo else ['Quem foi']
+    artigo = quem if corpo else f'<h2 id="quem-foi">Quem foi</h2>{quem}'
+    artigo += f'<h2 id="na-estante">Na estante</h2><ul class="estante">{"".join(linha_estante(origem, b) for b in obras)}</ul>'
+    if achados:
+        artigo += f'<h2 id="onde-e-citado">Onde é citado</h2>{lista_ocorrencias(origem, achados)}'
+    k = [x['slug'] for x in ordem].index(a['slug'])
+    ant, seg = ordem[k - 1] if k > 0 else None, ordem[k + 1] if k + 1 < len(ordem) else None
+    artigo += ('<nav class="passos" aria-label="Outros autores">'
+               + (f'<a href="{link(origem, caminho_autor(ant["slug"]))}">← {esc(ant["nome"])}</a>' if ant else '<span></span>')
+               + (f'<a href="{link(origem, caminho_autor(seg["slug"]))}">{esc(seg["nome"])} →</a>' if seg else '<span></span>') + '</nav>')
+    ficha = [('Nome', esc(a['nome'])), ('Época', esc(a['datas'])), ('Onde viveu', esc(a['lugar'])), ('Escreveu em', esc(a['lingua'])),
+             ('Na estante', f'{len(obras)} {"obra" if len(obras) == 1 else "obras"}'), ('Citado em', f'{len(achados)} {"texto" if len(achados) == 1 else "textos"}' if achados else 'Ainda em nenhum')]
+    ficha_html = ''.join(f'<div><dt>{x}</dt><dd>{y}</dd></div>' for x, y in ficha)
+    out += f'''<div class="caixa verbete"><article>{artigo}</article>
+<aside><div><p class="rotulo azul">Ficha</p><dl class="quadro">{ficha_html}</dl></div>
+<div><p class="rotulo azul">Nesta página</p><ul class="lista-links">{''.join(f'<li><a href="#{ancora(x)}">{esc(x)}</a></li>' for x in secs + ['Na estante'] + (['Onde é citado'] if achados else []))}</ul></div>
+<a class="chamada" href="{link(origem, 'biblioteca/autores/')}"><b>Todos os autores</b><span>Os autores da biblioteca numa linha do tempo, do século I ao XVII.</span></a></aside></div>'''
+    out += inscricao(origem)
+    out += rodape(origem)
+    escrever(origem, out)
+
 # ---------------------------------------------------------------- busca e mapa do portal
 def pagina_busca():
     origem = 'busca/'
@@ -1333,7 +1805,9 @@ def pagina_mapa():
     cruz_escritos = sum(1 for t in ('planetas-nos-signos', 'planetas-nas-casas') if os.path.isdir(os.path.join(AQUI, 'conteudo', t))
                         for f in os.listdir(os.path.join(AQUI, 'conteudo', t)) if f.endswith('.md'))
     estado = (f'<p class="intro">Enciclopédia: {escritos + cruz_escritos} de 204 verbetes escritos; '
-              f'{204 - escritos - cruz_escritos} em esqueleto, com o lugar do texto marcado.</p>') if PREVIA else ''
+              f'{204 - escritos - cruz_escritos} em esqueleto, com o lugar do texto marcado. '
+              f'Glossário: {sum(1 for t in D.GLOSSARIO if termo_escrito(t["slug"]))} de {len(D.GLOSSARIO)} termos definidos. '
+              f'Autores: {sum(1 for a in D.AUTORES if existe("autores", a["slug"]))} de {len(D.AUTORES)} biografias escritas.</p>') if PREVIA else ''
     out += capa(origem, 'Mapa do portal', 'Tudo o que há aqui',
                 'O portal inteiro numa página: a enciclopédia, os cruzamentos, a biblioteca, as cartas e as aulas.', 'mulher-escrevendo')
     def lista(pares):
@@ -1346,11 +1820,14 @@ def pagina_mapa():
     ps = ''.join(f'<div class="linha-cruz"><b>{p["nome"]}</b>' + lista([(caminho_ps(p, s), s['nome'], existe('planetas-nos-signos', slug_ps(p, s))) for s in D.SIGNOS]) + '</div>' for p in D.PLANETAS)
     pc = ''.join(f'<div class="linha-cruz"><b>{p["nome"]}</b>' + lista([(caminho_pc(p, n), f'Casa {D.ROMANOS[n - 1]}', existe('planetas-nas-casas', slug_pc(p, n))) for n in range(1, 13)]) + '</div>' for p in D.PLANETAS)
     bib = lista([('biblioteca/', 'A estante', True)] + [(caminho_obra(b), f'{b["titulo"]}, de {b["autor"]}', False) for b in D.BIBLIOTECA])
+    bib += lista([('biblioteca/autores/', 'Os autores', True)] + [(caminho_autor(a['slug']), a['nome'], existe('autores', a['slug'])) for a in autores_em_ordem()])
+    glos = ''.join(f'<div class="linha-cruz larga"><b>{esc(g)}</b>' + lista([(caminho_termo(t['slug']), t['termo'], termo_escrito(t['slug'])) for t in D.GLOSSARIO if t['grupo'] == g]) + '</div>' for g in D.GRUPOS)
     cartas = lista([('cartas/', 'Todas as cartas', True)] + [(f'cartas/{c["n"]}-{c["slug"]}/', f'Carta nº {c["n"]}: {c["titulo"]}', True) for c in D.CARTAS if c.get('inteira')])
     aulas = lista([('aulas/', 'Todas as aulas', True)] + [(f'aulas/{v["slug"]}/', v['titulo'], True) for v in D.AULAS])
     outras = lista([('', 'Início', True), ('a-casa/', 'A casa: mapas, cursos e a Escola', True), ('sobre/', 'Sobre a Via Simbólica', True), ('busca/', 'Busca', True)])
     out += f'''<section class="secao"><div class="caixa mapa">{estado}
 <div><p class="rotulo azul">Enciclopédia</p><h2><a href="{link(origem, 'enciclopedia/')}">As letras do céu</a></h2>{enc}</div>
+<div><p class="rotulo azul">Glossário</p><h2><a href="{link(origem, 'enciclopedia/glossario/')}">As palavras do ofício</a></h2>{glos}</div>
 <div><p class="rotulo azul">84 cruzamentos</p><h2><a href="{link(origem, 'enciclopedia/planetas-nos-signos/')}">Planetas nos signos</a></h2>{ps}</div>
 <div><p class="rotulo azul">84 cruzamentos</p><h2><a href="{link(origem, 'enciclopedia/planetas-nas-casas/')}">Planetas nas casas</a></h2>{pc}</div>
 <div><p class="rotulo azul">Biblioteca</p><h2><a href="{link(origem, 'biblioteca/')}">Os clássicos</a></h2>{bib}</div>
@@ -1388,6 +1865,9 @@ def main():
             if existe(tipo, it['slug']):
                 pagina_verbete(tipo, it['slug'], nome, itens, globals()[quadro], globals().get('chamada_' + tipo, chamada_mapa))
     pagina_planetas_nos_signos(); pagina_planetas_nas_casas()
+    pagina_glossario()
+    for t in termos_em_ordem():
+        pagina_termo(t, termos_em_ordem())
     for p in D.PLANETAS:
         for s in D.SIGNOS:
             pagina_planeta_signo(p, s)
@@ -1404,6 +1884,9 @@ def main():
     for b in D.BIBLIOTECA:
         pagina_obra(b)
     pagina_capitulo_modelo()
+    pagina_autores()
+    for a in autores_em_ordem():
+        pagina_autor(a, autores_em_ordem())
     pagina_casa(); pagina_sobre(); pagina_busca(); pagina_mapa()
     escrever_indice()
     if not PREVIA:

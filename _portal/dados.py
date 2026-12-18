@@ -145,17 +145,17 @@ TETRA_I = ['Introdução', 'Que o conhecimento pela astronomia é possível, e a
 
 BIBLIOTECA = [
     dict(slug='tetrabiblos', livros=[dict(n=1, titulo='Os fundamentos', capitulos=TETRA_I), dict(n=2, titulo='A astrologia do mundo', capitulos=13), dict(n=3, titulo='O nascimento: o que é inerente', capitulos=14), dict(n=4, titulo='O nascimento: o que vem de fora', capitulos=10)],
-         titulo='Tetrabiblos', autor='Cláudio Ptolomeu', epoca='Século II', lingua='grego',
+         titulo='Tetrabiblos', autor='Cláudio Ptolomeu', autor_slug='ptolomeu', epoca='Século II', lingua='grego',
          nota='O tratado em quatro livros que dá à astrologia a sua forma clássica: os planetas, os signos, as idades do homem.'),
-    dict(slug='astronomica', livros=[dict(n=k) for k in range(1, 6)], titulo='Astronomica', autor='Marco Manílio', epoca='Século I', lingua='latim',
+    dict(slug='astronomica', livros=[dict(n=k) for k in range(1, 6)], titulo='Astronomica', autor='Marco Manílio', autor_slug='manilio', epoca='Século I', lingua='latim',
          nota='O poema latino sobre o céu e os signos, um dos tratados de astrologia mais antigos que chegaram até nós.'),
-    dict(slug='antologia', livros=[dict(n=k) for k in range(1, 10)], titulo='Antologia', autor='Vétio Valente', epoca='Século II', lingua='grego',
+    dict(slug='antologia', livros=[dict(n=k) for k in range(1, 10)], titulo='Antologia', autor='Vétio Valente', autor_slug='vetio-valente', epoca='Século II', lingua='grego',
          nota='Os livros de um astrólogo nascido em Antioquia, com dezenas de mapas de pessoas reais lidos por inteiro.'),
-    dict(slug='mathesis', livros=[dict(n=k) for k in range(1, 9)], titulo='Mathesis', autor='Fírmico Materno', epoca='Século IV', lingua='latim',
+    dict(slug='mathesis', livros=[dict(n=k) for k in range(1, 9)], titulo='Mathesis', autor='Fírmico Materno', autor_slug='firmico-materno', epoca='Século IV', lingua='latim',
          nota='O grande manual latino da Antiguidade tardia, escrito por um romano que depois se converteu.'),
-    dict(slug='sobre-os-juizos-dos-astros', livros=[dict(n=1, titulo='Texto único')], titulo='Sobre os juízos dos astros', autor='Santo Tomás de Aquino', epoca='Século XIII', lingua='latim',
+    dict(slug='sobre-os-juizos-dos-astros', livros=[dict(n=1, titulo='Texto único')], titulo='Sobre os juízos dos astros', autor='Santo Tomás de Aquino', autor_slug='tomas-de-aquino', epoca='Século XIII', lingua='latim',
          nota='A carta breve em que Santo Tomás diz o que é lícito e o que não é no uso da astrologia.'),
-    dict(slug='christian-astrology', livros=[dict(n=1, titulo='O uso das efemérides, os signos e os planetas'), dict(n=2, titulo='As questões horárias'), dict(n=3, titulo='As natividades')], titulo='Christian Astrology', autor='William Lilly', epoca='1647', lingua='inglês',
+    dict(slug='christian-astrology', livros=[dict(n=1, titulo='O uso das efemérides, os signos e os planetas'), dict(n=2, titulo='As questões horárias'), dict(n=3, titulo='As natividades')], titulo='Christian Astrology', autor='William Lilly', autor_slug='william-lilly', epoca='1647', lingua='inglês',
          nota='O primeiro grande manual de astrologia escrito em inglês, referência da astrologia horária até hoje.'),
 ]
 
@@ -167,3 +167,106 @@ PRODUTOS = [
     dict(nome='Escola LiterAstro', frase='Grandes romances, lidos para entender a vida.', link='escola', destaque=False, texto=''),
     dict(nome='Correspondências', frase='Uma carta por dia, no seu e-mail, às 18h. Gratuitas.', link='correspondencias', destaque=False, texto=''),
 ]
+
+# Autores da biblioteca, em ordem cronológica ('ano' só serve para ordenar a linha do tempo).
+# A biografia longa, quando houver, fica em conteudo/autores/<slug>.md; sem ela, a página é esqueleto.
+# 'nomes' são as formas com que o autor aparece no texto dos verbetes (para achar onde é citado).
+AUTORES = [
+    dict(slug='manilio', nome='Marco Manílio', curto='Manílio', datas='Século I', ano=10, lugar='Roma', lingua='latim',
+         nomes=['Manílio'], figura='velho-de-perfil',
+         resumo='Poeta latino do tempo de Augusto e Tibério. A sua Astronomica é um dos tratados de astrologia mais antigos que chegaram até nós.'),
+    dict(slug='ptolomeu', nome='Cláudio Ptolomeu', curto='Ptolomeu', datas='c. 100–c. 170', ano=100, lugar='Alexandria', lingua='grego',
+         nomes=['Ptolomeu'], figura='velho-de-perfil',
+         resumo='Astrônomo e geógrafo de Alexandria. Escreveu o Almagesto, sobre o movimento dos astros, e o Tetrabiblos, sobre o que eles significam.'),
+    dict(slug='vetio-valente', nome='Vétio Valente', curto='Vétio Valente', datas='120–c. 175', ano=120, lugar='Antioquia e Alexandria', lingua='grego',
+         nomes=['Vétio Valente', 'Valente'], figura='velho-de-perfil',
+         resumo='Astrólogo nascido em Antioquia, que ensinou em Alexandria. A sua Antologia traz dezenas de mapas de pessoas reais, lidos por inteiro.'),
+    dict(slug='firmico-materno', nome='Júlio Fírmico Materno', curto='Fírmico Materno', datas='Século IV', ano=335, lugar='Sicília', lingua='latim',
+         nomes=['Fírmico Materno', 'Fírmico'], figura='velho-de-perfil',
+         resumo='Advogado siciliano que escreveu a Mathesis, o grande manual latino de astrologia, e depois, convertido ao cristianismo, um livro contra os cultos pagãos.'),
+    dict(slug='tomas-de-aquino', nome='Santo Tomás de Aquino', curto='Santo Tomás', datas='1225–1274', ano=1225, lugar='Itália e Paris', lingua='latim',
+         nomes=['Santo Tomás', 'Tomás de Aquino'], figura='sao-jeronimo',
+         resumo='Frade dominicano e Doutor da Igreja. Tratou da influência dos astros na Suma Teológica e numa carta breve sobre o que é lícito no uso da astrologia.'),
+    dict(slug='william-lilly', nome='William Lilly', curto='Lilly', datas='1602–1681', ano=1602, lugar='Inglaterra', lingua='inglês',
+         nomes=['William Lilly', 'Lilly'], figura='velho-de-perfil',
+         resumo='Astrólogo inglês do século XVII. O seu Christian Astrology, de 1647, foi o primeiro grande manual de astrologia escrito em inglês.'),
+]
+
+# Glossário: os termos da enciclopédia. A definição e o texto ficam em conteudo/glossario/<slug>.md
+# (sem o arquivo, o termo aparece como esqueleto). 'tambem': outras formas do termo no texto (o negrito
+# que bate com uma delas vira link). 'veja': termos vizinhos. 'ambiguo': palavra comum demais para ser
+# procurada no texto corrido; só conta quando está em negrito. 'obra': (obra, livro) da biblioteca.
+GRUPOS = ['As quatro partes', 'O mapa', 'Os planetas', 'A condição', 'Os signos', 'As casas', 'A alma']
+GLOSSARIO = [
+    # as quatro partes
+    dict(slug='planeta', termo='Planeta', grupo='As quatro partes', tambem=['planetas', 'sete planetas'], veja=['faculdade', 'natureza', 'seita'], ambiguo=True),
+    dict(slug='signo', termo='Signo', grupo='As quatro partes', tambem=['signos', 'doze signos'], veja=['elemento', 'modo', 'regente'], ambiguo=True),
+    dict(slug='casa', termo='Casa', grupo='As quatro partes', tambem=['casas', 'doze casas'], veja=['cuspide', 'regente', 'camada'], ambiguo=True),
+    dict(slug='aspecto', termo='Aspecto', grupo='As quatro partes', tambem=['aspectos', 'cinco aspectos'], veja=['planeta'], ambiguo=True),
+    # o mapa
+    dict(slug='mapa-natal', termo='Mapa natal', grupo='O mapa', tambem=['mapas natais'], veja=['ascendente', 'casa', 'angulo']),
+    dict(slug='angulo', termo='Ângulo', grupo='O mapa', tambem=['ângulos', 'quatro ângulos'], veja=['ascendente', 'fundo-do-ceu', 'descendente', 'meio-do-ceu', 'angular']),
+    dict(slug='ascendente', termo='Ascendente', grupo='O mapa', tambem=['ascendentes'], veja=['angulo', 'descendente', 'regente', 'mapa-natal']),
+    dict(slug='descendente', termo='Descendente', grupo='O mapa', tambem=[], veja=['angulo', 'ascendente']),
+    dict(slug='meio-do-ceu', termo='Meio do Céu', grupo='O mapa', tambem=['meio-do-céu'], veja=['angulo', 'fundo-do-ceu']),
+    dict(slug='fundo-do-ceu', termo='Fundo do Céu', grupo='O mapa', tambem=['fundo-do-céu'], veja=['angulo', 'meio-do-ceu', 'casas-de-sintese']),
+    dict(slug='cuspide', termo='Cúspide', grupo='O mapa', tambem=['cúspides'], veja=['casa', 'regente', 'significador']),
+    # os planetas
+    dict(slug='luminares', termo='Luminares', grupo='Os planetas', tambem=['luminar', 'luminários', 'duas luzes'], veja=['seita', 'alegria']),
+    dict(slug='beneficos', termo='Benéficos', grupo='Os planetas', tambem=['benéfico', 'benéfica', 'grande benéfico', 'benéfico maior', 'benéfica menor'], veja=['maleficos', 'alegria']),
+    dict(slug='maleficos', termo='Maléficos', grupo='Os planetas', tambem=['maléfico', 'maléfica', 'grande maléfico', 'maléfico maior', 'maléfico menor'], veja=['beneficos', 'dignidade']),
+    dict(slug='seita', termo='Seita', grupo='Os planetas', tambem=['diurno', 'diurna', 'noturno', 'noturna', 'forças do dia', 'forças da noite'], veja=['luminares', 'planeta']),
+    dict(slug='idades', termo='Idades do homem', grupo='Os planetas', tambem=['sete idades', 'idades planetárias'], veja=['planeta', 'camada'], obra=('tetrabiblos', 4)),
+    dict(slug='natureza', termo='Natureza', grupo='Os planetas', tambem=[], veja=['modo', 'condicao', 'planeta'], ambiguo=True),
+    # a condição
+    dict(slug='condicao', termo='Condição', grupo='A condição', tambem=[], veja=['natureza', 'modo', 'dignidade'], ambiguo=True),
+    dict(slug='dignidade', termo='Dignidade', grupo='A condição', tambem=['dignidades', 'dignidade essencial', 'dignidades essenciais'], veja=['domicilio', 'exaltacao', 'exilio', 'queda', 'peregrino']),
+    dict(slug='domicilio', termo='Domicílio', grupo='A condição', tambem=['domicílios', 'regência'], veja=['exilio', 'regente', 'dignidade']),
+    dict(slug='exaltacao', termo='Exaltação', grupo='A condição', tambem=['exaltações', 'exaltado', 'exaltada', 'se exalta'], veja=['queda', 'dignidade']),
+    dict(slug='exilio', termo='Exílio', grupo='A condição', tambem=['detrimento', 'em exílio'], veja=['domicilio', 'dignidade']),
+    dict(slug='queda', termo='Queda', grupo='A condição', tambem=['em queda'], veja=['exaltacao', 'dignidade'], ambiguo=True),
+    dict(slug='peregrino', termo='Peregrino', grupo='A condição', tambem=['peregrina', 'peregrinos'], veja=['dignidade', 'condicao']),
+    dict(slug='regente', termo='Regente', grupo='A condição', tambem=['regentes', 'senhor do signo', 'senhora do signo', 'senhor da casa', 'regente da casa', 'senhor do ascendente', 'regente do ascendente'], veja=['domicilio', 'significador', 'cuspide']),
+    dict(slug='significador', termo='Significador', grupo='A condição', tambem=['significadores'], veja=['regente', 'cuspide', 'condicao']),
+    # os signos
+    dict(slug='elemento', termo='Elemento', grupo='Os signos', tambem=['elementos', 'quatro elementos'], veja=['fogo', 'terra', 'ar', 'agua', 'qualidades'], ambiguo=True),
+    dict(slug='fogo', termo='Fogo', grupo='Os signos', tambem=['signos de fogo'], veja=['quente', 'seco', 'elemento'], ambiguo=True),
+    dict(slug='terra', termo='Terra', grupo='Os signos', tambem=['signos de terra'], veja=['frio', 'seco', 'elemento'], ambiguo=True),
+    dict(slug='ar', termo='Ar', grupo='Os signos', tambem=['signos de ar'], veja=['quente', 'umido', 'elemento'], ambiguo=True),
+    dict(slug='agua', termo='Água', grupo='Os signos', tambem=['signos de água'], veja=['frio', 'umido', 'elemento'], ambiguo=True),
+    dict(slug='modo', termo='Modo', grupo='Os signos', tambem=['modos', 'três modos'], veja=['cardinal', 'fixo', 'mutavel', 'natureza'], ambiguo=True),
+    dict(slug='cardinal', termo='Cardinal', grupo='Os signos', tambem=['cardinais'], veja=['fixo', 'mutavel', 'angular']),
+    dict(slug='fixo', termo='Fixo', grupo='Os signos', tambem=['fixa', 'fixos', 'fixas'], veja=['cardinal', 'mutavel'], ambiguo=True),
+    dict(slug='mutavel', termo='Mutável', grupo='Os signos', tambem=['mutáveis'], veja=['cardinal', 'fixo']),
+    dict(slug='qualidades', termo='Qualidades', grupo='Os signos', tambem=['quatro qualidades', 'qualidade'], veja=['quente', 'frio', 'seco', 'umido', 'elemento'], ambiguo=True),
+    dict(slug='quente', termo='Quente', grupo='Os signos', tambem=['quentes', 'quentura'], veja=['frio', 'qualidades'], ambiguo=True),
+    dict(slug='frio', termo='Frio', grupo='Os signos', tambem=['fria', 'frios', 'frias', 'frieza'], veja=['quente', 'qualidades'], ambiguo=True),
+    dict(slug='seco', termo='Seco', grupo='Os signos', tambem=['seca', 'secas', 'secos', 'secura'], veja=['umido', 'qualidades'], ambiguo=True),
+    dict(slug='umido', termo='Úmido', grupo='Os signos', tambem=['úmida', 'úmidas', 'úmidos', 'umidade'], veja=['seco', 'qualidades'], ambiguo=True),
+    dict(slug='temperamento', termo='Temperamento', grupo='Os signos', tambem=['temperamentos', 'colérico', 'sanguíneo', 'melancólico', 'fleumático'], veja=['qualidades', 'elemento']),
+    # as casas
+    dict(slug='angular', termo='Angular', grupo='As casas', tambem=['angulares', 'casa angular', 'casas angulares'], veja=['angulo', 'sucedente', 'cadente']),
+    dict(slug='sucedente', termo='Sucedente', grupo='As casas', tambem=['sucedentes'], veja=['angular', 'cadente']),
+    dict(slug='cadente', termo='Cadente', grupo='As casas', tambem=['cadentes'], veja=['angular', 'sucedente']),
+    dict(slug='alegria', termo='Alegria', grupo='As casas', tambem=['alegrias', 'júbilo'], veja=['luminares', 'beneficos', 'maleficos'], ambiguo=True),
+    dict(slug='signo-afim', termo='Signo afim', grupo='As casas', tambem=['signos afins'], veja=['casa', 'signo']),
+    dict(slug='camada', termo='Camada da personalidade', grupo='As casas', tambem=['camada', 'camadas', 'camadas da personalidade'], veja=['casas-de-sintese', 'idades', 'casa']),
+    dict(slug='casas-de-sintese', termo='Casas de síntese', grupo='As casas', tambem=['casa de síntese', 'síntese pessoal', 'síntese social', 'síntese transcendental'], veja=['camada', 'fundo-do-ceu']),
+    # a alma
+    dict(slug='faculdade', termo='Faculdade', grupo='A alma', tambem=['faculdades', 'potências da alma'], veja=['planeta', 'senso-comum', 'vontade'], ambiguo=True),
+    dict(slug='senso-comum', termo='Senso comum', grupo='A alma', tambem=['sentido comum'], veja=['faculdade', 'cogitativa']),
+    dict(slug='cogitativa', termo='Cogitativa', grupo='A alma', tambem=['estimativa', 'razão particular'], veja=['senso-comum', 'intelecto-agente']),
+    dict(slug='apetite-concupiscivel', termo='Apetite concupiscível', grupo='A alma', tambem=['concupiscível'], veja=['apetite-irascivel', 'vontade']),
+    dict(slug='vontade', termo='Vontade', grupo='A alma', tambem=[], veja=['apetite-irascivel', 'faculdade'], ambiguo=True),
+    dict(slug='apetite-irascivel', termo='Apetite irascível', grupo='A alma', tambem=['irascível'], veja=['apetite-concupiscivel', 'vontade']),
+    dict(slug='intelecto-agente', termo='Intelecto agente', grupo='A alma', tambem=[], veja=['intelecto-paciente', 'cogitativa']),
+    dict(slug='intelecto-paciente', termo='Intelecto paciente', grupo='A alma', tambem=[], veja=['intelecto-agente']),
+]
+
+# Outros nomes do mesmo termo, para a linha "Também se diz" e para a busca (os plurais ficam em 'tambem').
+SINONIMOS = {
+    'domicilio': ['regência'], 'exilio': ['detrimento'], 'alegria': ['júbilo'], 'regente': ['senhor'],
+    'luminares': ['luminários', 'as duas luzes'], 'cogitativa': ['estimativa', 'razão particular'],
+    'senso-comum': ['sentido comum'], 'apetite-concupiscivel': ['concupiscível'], 'apetite-irascivel': ['irascível'],
+    'faculdade': ['potência da alma'], 'idades': ['sete idades'], 'camada': ['estágio da personalidade'],
+}

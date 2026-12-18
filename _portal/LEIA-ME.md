@@ -14,8 +14,10 @@ O portal é gerado por `build.py` a partir de arquivos de texto. Para mudar uma 
 | Planeta em casa | `conteudo/planetas-nas-casas/<planeta>-na-casa-<n>.md` | `/enciclopedia/planetas-nas-casas/lua-na-casa-1/` |
 | Capítulo traduzido | `conteudo/biblioteca/<obra>/livro-<n>/capitulo-<k>.md` | `/biblioteca/<obra>/livro-<n>/capitulo-<k>/` |
 | Carta inteira | `conteudo/cartas/<n>.md` | `/cartas/<n>-<slug>/` |
+| Termo do glossário | `conteudo/glossario/<slug>.md` | `/enciclopedia/glossario/<slug>/` |
+| Autor | `conteudo/autores/<slug>.md` | `/biblioteca/autores/<slug>/` |
 
-O que não é texto corrido fica em `dados.py`: os sete planetas, os doze signos, as casas, os aspectos, as dignidades, as cartas (título e primeira frase), as aulas (vídeos do YouTube), a biblioteca (obras, livros e sumários) e os produtos.
+O que não é texto corrido fica em `dados.py`: os sete planetas, os doze signos, as casas, os aspectos, as dignidades, as cartas (título e primeira frase), as aulas (vídeos do YouTube), a biblioteca (obras, livros e sumários), os autores, a lista do glossário e os produtos.
 
 ## O formato de um verbete
 
@@ -41,6 +43,33 @@ No site de verdade (`python3 build.py site`), as páginas em esqueleto saem com 
 Duas dependências do esqueleto, para não quebrar sem querer:
 - o título da primeira seção de cada signo vira a imagem do signo nos cruzamentos ("no modo do fogo que começa");
 - o `resumo` de cada planeta, signo e casa vira o primeiro parágrafo dos cruzamentos.
+
+## O glossário
+
+A lista dos termos fica em `dados.py` (`GLOSSARIO`, agrupada por `GRUPOS`); cada termo tem o nome, o assunto, as outras formas que toma no texto (`tambem`: plural, feminino), os termos vizinhos (`veja`) e, se for o caso, a obra da biblioteca que trata dele (`obra`). Os outros nomes que aparecem na linha "Também se diz" ficam em `SINONIMOS`.
+
+O texto de cada termo fica em `conteudo/glossario/<slug>.md`:
+
+```
+resumo: A definição curta, uma ou duas frases. Aparece no alto da página, no índice de A a Z, na busca e no Google.
+fonte: De onde saiu a definição (livro e capítulo, aula e minuto). Só aparece na prévia.
+---
+Texto mais longo, se houver. Pode ficar vazio.
+```
+
+Sem o arquivo, o termo existe como esqueleto (lugar da definição marcado, fora do Google e da busca do site).
+
+O que o gerador faz sozinho:
+- **Negrito vira link.** Um nome em negrito procura, nesta ordem: um verbete escrito (planeta, signo, casa, aspecto), um termo do glossário (pelo nome ou por uma das formas em `tambem`), um autor da biblioteca. O link para o glossário leva a definição no `title`: passando o cursor, lê-se sem sair do texto.
+- **Os quadros** dos verbetes e dos cruzamentos ligam os rótulos (Seita, Alegria, Domicílio...) e os valores (Exílio, Cardinal, Angular...) ao glossário.
+- **"Onde o termo aparece"**: o gerador procura o termo nos textos escritos e mostra a frase de cada um. Palavras comuns demais (fogo, queda, alegria, vontade...) estão marcadas `ambiguo=True` e só contam quando estão em negrito; por isso, ao definir um desses termos num verbete, ponha-o em negrito.
+- **"No portal"**: a lista do que serve de exemplo do termo sai dos dados (os planetas em exílio, as casas angulares, os signos de fogo). Fica em `exemplos()` no `build.py`.
+
+Três definições estão marcadas [CONFERIR] porque não têm fonte no livro nem nas aulas: peregrino, sucedente e cadente. O nome "signo afim" também é do portal.
+
+## Os autores
+
+A lista fica em `dados.py` (`AUTORES`, com datas, lugar, língua, o resumo de uma frase, a figura e as formas do nome no texto); cada obra da biblioteca aponta o seu autor em `autor_slug`. A biografia, quando houver, vai em `conteudo/autores/<slug>.md` (uma linha `titulo:`, a linha `---` e o texto, como no modelo `_modelos/autor.md`). Sem ela, a página do autor é esqueleto. "Onde é citado" sai sozinho, procurando o nome do autor nos textos escritos.
 
 ## As figuras
 
