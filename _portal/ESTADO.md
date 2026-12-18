@@ -1,0 +1,74 @@
+# Portal Via Simbólica · estado do trabalho (18/12/2026)
+
+Pedido do Guiga: transformar o site principal num portal-acervo gratuito (enciclopédia, biblioteca de clássicos
+em tradução própria, cartas, aulas, "a casa" com os produtos). Prévia primeiro; nada vai ao ar sem ele aprovar.
+Ele faz a curadoria depois. Meta: os 204 verbetes, em várias sessões; os 36 de base estão escritos.
+
+## Onde está
+- Prévia (artefato privado): https://claude.ai/artifact/PfCD13FSnFQVuvy6GtjGMc (slug b77e3864-6aeb-4794-a3af-8d1862bc6327)
+  A pasta fonte/ do artefato guarda o gerador e os textos (build.py.txt, dados.py.txt, conteudo/), para retomar noutra sessão.
+- Esboço anterior (canvas): https://claude.ai/artifact/1yg7YHiRrBAY2Ltz4ytUej
+- Gerador: build.py (modos `previa` e `site`), dados em dados.py, textos em conteudo/<tipo>/<slug>.md
+  (cabeçalho "chave: valor", linha ---, markdown simples). Nome em negrito vira link para o verbete escrito.
+- Repositório: gnosebaiana/viasimbolica (branch local `portal`, nada enviado; subir só com o sim dele).
+- Formulário: mesmo Apps Script da página /correspondencias (planilha Contatos do site, produto "Correspondências").
+
+## Feito (36 verbetes de base)
+- 7 planetas, 12 signos, 12 casas, 5 aspectos. Índices com a roda do ano e a tabela das dignidades.
+- Cartas (nº 5 inteira; as outras, só o começo), 10 aulas do YouTube, biblioteca (6 clássicos, tradução prevista),
+  a casa (produtos), sobre.
+
+## Fontes usadas
+- Livro A Psicologia das 12 Casas, versão alto: Caps. III, IV, V, VI, VII (voz aprovada).
+- 12 Casas, Aula VIII (Casa IV): síntese pessoal, casas de síntese IV/VIII/XII, Saturno na IV.
+- Astrologia em 4 Atos: 03-09 planetas, 10-16 signos, 17-22 casas (21 = 6 e 12; 22 = 5 e 11), 23-27 aspectos.
+- Respostas de caixinha (Saturno: frustra-se na VII, vai bem na IX).
+- Cuidado mantido: as aulas de signos leem trechos de um manual publicado; os verbetes usam só as glosas dele
+  e o livro, sem a frase do manual.
+
+## Figuras novas (recortadas nesta sessão, de obras do acervo; pôr no catálogo da skill se ele aprovar)
+- mae-com-bebe: Maerten de Vos, retrato de Antonius Anselmus e família (a mãe com o bebê). Câncer.
+- pai-com-filho: a mesma obra (o pai com o filho). Casa IV.
+- rei-cambises: Gerard David, O Julgamento de Cambises, painel da prisão (o rei). Leão.
+
+## Fica de fora de propósito (questões em aberto do livro)
+- Signo → faculdade (Cap. IV, 5 de 12 [CONFERIR]); camadas × idades de Ptolomeu; Locke/Hoppe; Reich/Lowen;
+  virtudes e vícios por planeta.
+
+## Estrutura (18/12, à noite: o Guiga pediu esqueleto primeiro, conteúdo depois; "tudo vai mudar")
+- 204 verbetes de pé: 36 escritos + 168 cruzamentos em esqueleto (planetas-nos-signos/, planetas-nas-casas/),
+  gerados dos dados (natureza, modo, condição/posição + lugar do texto). Arquivo .md substitui o esqueleto.
+- Índices 7x12 (tabela das dignidades e tabela das casas), grades de navegação em todo planeta, signo e casa.
+- Busca (busca/indice.json + portal.js), mapa do portal (/mapa-do-site/), busca também no início.
+- Biblioteca: página de cada obra (ficha + sumário por livro; Tetrabiblos I com os 24 capítulos) e
+  página-modelo de leitura (texto | comentário por parágrafo | notas). Capítulo real: conteudo/biblioteca/<obra>/livro-N/capitulo-K.md.
+- Guia: notas/COMO-ESCREVER.md e conteudo/_modelos/.
+- No site real, esqueletos saem com noindex e fora do sitemap e da busca.
+- Encaixe no repositório: só o index.html conflita (o portal vira a página inicial); o resto é acréscimo.
+  /cartas/ convive com /correspondencias e /epistolario (as duas antigas, ambas "Correspondências").
+
+## Glossário e autores (18/12, noite)
+- Glossário: 56 termos em 7 assuntos (dados.py GLOSSARIO/GRUPOS/SINONIMOS), todos com definição curta e fonte
+  (conteudo/glossario/). Índice de A a Z e por assunto em /enciclopedia/glossario/; página de cada termo com
+  "Onde o termo aparece" (frases dos verbetes) e "No portal" (exemplos gerados dos dados).
+- Negrito que bate com um termo vira link com a definição no title; quadros ligam rótulos e valores ao glossário.
+- [CONFERIR] peregrino, sucedente, cadente (sem fonte nas aulas); "signo afim" é nome do portal.
+- Autores: 6 (dados.py AUTORES; autor_slug em cada obra). Linha do tempo em /biblioteca/autores/ e página de cada
+  autor (ficha, obras, "Onde é citado"). Biografias em esqueleto (conteudo/autores/ vazio).
+- Enciclopédia, início, estante, obra, mapa do portal e rodapé ligados às duas partes novas. 301 páginas.
+
+## Publicação (18/12, noite)
+- O Guiga aprovou o esquema de endereços e pediu para subir e publicar: quer fazer as alterações vendo o site no ar.
+- Cartas: /epistolario sai (redireciona para /correspondencias/, pelo vercel.json); as cartas do portal moram em
+  /correspondencias/ (a página antiga, no roxo, foi refeita no desenho do portal com o mesmo texto: Por que cartas,
+  Como funciona, Quem escreve, formulário com a nota sobre os dados). /cartas também redireciona.
+- Imagem de compartilhamento do portal (assets/portal/compartilhar.jpg, colagem com a sibila) e logotipo (logo.png).
+- Daqui em diante a fonte de verdade é o repositório (pasta _portal, fora do deploy pelo .vercelignore); a prévia
+  privada fica parada.
+
+## A fazer (sessões seguintes)
+- Escrever os 168 cruzamentos (quando ele quiser conteúdo).
+- Biografias dos 6 autores (conteudo/autores/<slug>.md); conferir as 3 definições marcadas no glossário.
+- Produção: python3 build.py site, imagem de compartilhamento (compartilhar.jpg), vercel.json se preciso.
+- Decisões a pedir: publicar cartas inteiras? vídeo "Se você é PRETO" e Terceira Via 1-4 (fora); subir branch;
+  página /correspondencias ainda no roxo antigo; apagar o esboço antigo; mover a prévia para uma pasta.

@@ -169,7 +169,7 @@ def cabeca(origem, titulo, descricao, ld=None, imagem='assets/portal/compartilha
 
 def topo(origem):
     faixa = '<div class="previa">Prévia do novo portal · ainda não publicada · os produtos abrem o site atual</div>' if PREVIA else ''
-    itens = [('enciclopedia/', 'Enciclopédia'), ('biblioteca/', 'Biblioteca'), ('cartas/', 'Cartas'), ('aulas/', 'Aulas'), ('a-casa/', 'A casa')]
+    itens = [('enciclopedia/', 'Enciclopédia'), ('biblioteca/', 'Biblioteca'), (CARTAS, 'Cartas'), ('aulas/', 'Aulas'), ('a-casa/', 'A casa')]
     nav = ''.join(f'<a href="{link(origem, d)}"{ativo(origem, d)}>{n}</a>' for d, n in itens)
     lupa = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
     nav += f'<a class="lupa" href="{link(origem, "busca/")}"{ativo(origem, "busca/")}>{lupa}<span>Busca</span></a>'
@@ -185,7 +185,7 @@ def rodape(origem):
     itens = [('enciclopedia/', 'Enciclopédia'), ('enciclopedia/planetas/', 'Os sete planetas'), ('enciclopedia/signos/', 'Os doze signos'),
              ('enciclopedia/casas/', 'As doze casas'), ('enciclopedia/aspectos/', 'Os cinco aspectos'), ('enciclopedia/glossario/', 'Glossário'), ('biblioteca/', 'Biblioteca'), ('biblioteca/autores/', 'Autores'),
              ('enciclopedia/planetas-nos-signos/', 'Planetas nos signos'), ('enciclopedia/planetas-nas-casas/', 'Planetas nas casas'),
-             ('cartas/', 'Cartas'), ('aulas/', 'Aulas'), ('a-casa/', 'A casa'), ('sobre/', 'Sobre a Via Simbólica'),
+             (CARTAS, 'Correspondências'), ('aulas/', 'Aulas'), ('a-casa/', 'A casa'), ('sobre/', 'Sobre a Via Simbólica'),
              ('busca/', 'Busca'), ('mapa-do-site/', 'Mapa do portal')]
     nav = ''.join(f'<a href="{link(origem, d)}">{n}</a>' for d, n in itens)
     return f'''</main>
@@ -233,7 +233,7 @@ def inscricao(origem, titulo='Uma carta por dia, no seu e-mail', texto=None, bot
     cls = 'ouro' if botao_ouro else 'claro'
     return f'''<section class="secao noite" aria-labelledby="inscricao-titulo"><div class="caixa inscricao" id="inscricao">
 <div><p class="rotulo">Correspondências</p><h2 id="inscricao-titulo">{titulo}</h2><p class="intro">{texto}</p>
-<p><a href="{link(origem, 'cartas/')}">Ver as cartas já enviadas</a></p></div>
+{'' if origem == CARTAS else f'<p><a href="{link(origem, CARTAS)}">Ver as cartas já enviadas</a></p>'}</div>
 <div>
 <form novalidate data-previa="{'1' if PREVIA else '0'}">
 <label>Seu nome<input id="insc-nome" name="nome" type="text" autocomplete="name" required minlength="2" maxlength="80"></label>
@@ -242,10 +242,12 @@ def inscricao(origem, titulo='Uma carta por dia, no seu e-mail', texto=None, bot
 <label class="isca" aria-hidden="true">Não preencha<input name="site" type="text" tabindex="-1" autocomplete="off"></label>
 <p class="erro" role="alert"></p>
 <button class="botao {cls}" type="submit">Quero receber as cartas</button>
+<p class="nota-form">Gratuito. Uso o seu e-mail para mandar as cartas e, de vez em quando, contar de um serviço da Via Simbólica. Para sair, responda a qualquer carta com a palavra “sair”.</p>
 </form>
 <div class="feito" role="status"><h3>Inscrição recebida</h3>
 <p>Pronto, <span data-nome></span>. As cartas vão para <span data-email></span>, com o remetente Via Simbólica. A sua primeira chega em até um dia.</p>
 <p>Se não a encontrar, procure na aba Promoções ou no spam e marque o remetente como contato; assim as seguintes chegam direto na caixa de entrada.</p>
+{''.join(f'<p>Enquanto isso, se quiser, <a href="{link(origem, caminho_carta(c))}">leia a carta nº {c["n"]}</a>.</p>' for c in D.CARTAS if c.get('inteira'))}
 {'<p><small>Esta é a prévia: nenhum dado foi enviado.</small></p>' if PREVIA else ''}</div>
 </div></div></section>
 '''
@@ -867,7 +869,7 @@ def pagina_planetas():
 <p>Ptolomeu, no <em>Tetrabiblos</em>, distribui as idades do homem pelos sete planetas, na mesma ordem. O bebê só tem Lua: recebe, e mais nada. A criança aprende o nome das coisas: Mercúrio. O adolescente descobre do que gosta: Vênus. O jovem quer ser alguém, quer ter um centro: o Sol. O homem feito sai ao mundo e se gasta pelo que quer: Marte. Mais tarde, goza do fruto do que fez: Júpiter. E o velho se contrai e guarda: Saturno. Nenhuma idade morre: a Lua do bebê continua no velho.</p>
 </article>
 <aside><div><p class="rotulo azul">O espelho das casas</p><dl class="quadro">{linhas}</dl></div>
-<a class="chamada" href="{link(origem, 'cartas/5-sete-planetas-sete-faculdades/')}"><b>Leia a carta nº 5</b><span>Sete planetas, sete faculdades: a carta em que esta escada foi apresentada aos leitores das Correspondências.</span></a>
+<a class="chamada" href="{link(origem, CARTAS + '5-sete-planetas-sete-faculdades/')}"><b>Leia a carta nº 5</b><span>Sete planetas, sete faculdades: a carta em que esta escada foi apresentada aos leitores das Correspondências.</span></a>
 </aside></div></section>'''
     out += inscricao(origem)
     out += rodape(origem)
@@ -934,46 +936,90 @@ def pagina_aspectos():
     escrever(origem, out)
 
 # ---------------------------------------------------------------- cartas
+CARTAS = 'correspondencias/'   # o endereço das cartas: /correspondencias (o antigo /epistolario redireciona para cá)
+def caminho_carta(c): return f'{CARTAS}{c["n"]}-{c["slug"]}/'
+
+def link_produto(origem, p):
+    """os produtos ficam nas páginas atuais do site; as Correspondências agora são do portal"""
+    return link(origem, CARTAS) if p['link'] == 'correspondencias' else link_existente(origem, p['link'])
+
 def pagina_cartas():
-    origem = 'cartas/'
-    passos = [(origem, 'Cartas')]
+    origem = CARTAS
+    passos = [(origem, 'Correspondências')]
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', 'name': 'Correspondências', 'url': DOMINIO + '/' + origem, 'inLanguage': 'pt-BR', 'author': AUTOR, 'publisher': EDITORA},
         ld_trilha(passos)]}
-    out = cabeca(origem, 'Correspondências: as cartas de Guilherme Santana · Via Simbólica',
-                 'Uma carta por dia, no seu e-mail, às 18h, sobre astrologia, literatura e a vida. As cartas já enviadas, e como recebê-las.', ld) + topo(origem)
+    out = cabeca(origem, 'Correspondências: uma carta de astrologia por dia, no seu e-mail · Via Simbólica',
+                 'Uma carta de astrologia por dia, no seu e-mail, às 18h, escrita por Guilherme Santana. Gratuitas. As cartas já enviadas e como recebê-las.',
+                 ld, imagem='correspondencias/img/compartilhar.jpg') + topo(origem)
     out += trilha(origem, passos)
-    out += capa(origem, 'Correspondências', 'As cartas',
-                'Todos os dias, às 18h, uma carta no e-mail de cada leitor. Quem chega começa pela primeira: quando termina de ler, responde, e recebe a seguinte, uma a uma, até alcançar a carta do dia.',
-                'mulher-escrevendo', acoes=f'<a class="botao ouro" href="#inscricao">Quero receber</a>')
+    inteira = next((c for c in D.CARTAS if c.get('inteira')), None)
+    acoes = '<a class="botao ouro" href="#inscricao">Quero receber</a>'
+    if inteira:
+        acoes += f'<a class="botao contorno" href="{link(origem, caminho_carta(inteira))}">Leia uma carta</a>'
+    out += capa(origem, 'Cartas de astrologia · gratuitas', 'Correspondências',
+                'Uma carta de astrologia por dia, no seu e-mail, às 18h. O céu, os símbolos e o que eles dizem do homem, escritos por Guilherme Santana, astrólogo da Via Simbólica.',
+                'mulher-escrevendo', acoes=acoes)
+    chamada = ''
+    if inteira:
+        chamada = (f'<a class="chamada" href="{link(origem, caminho_carta(inteira))}"><span class="rotulo" style="color:var(--azul-claro)">Leia uma carta inteira</span>'
+                   f'<b>Carta nº {inteira["n"]} · {esc(inteira["titulo"])}</b><span>{esc(inteira["trecho"])}</span></a>')
+    out += f"""<div class="caixa verbete" id="convite"><article>
+<h2 id="por-que-cartas">Por que cartas</h2>
+<p>Escrevo cartas há anos, com a mesma naturalidade com que outros mandam mensagens. Desde 15 de novembro de 2026, elas são públicas: uma por dia, por e-mail, para quem se inscrever.</p>
+<p>Escolhi a carta, e não o ensaio, porque quero uma correspondência de verdade com você. No centro está a astrologia; em volta dela, o que a astrologia ilumina: a alma, a literatura, a filosofia, a fé. Uma carta expõe um conceito com calma, outra conta uma história, outra responde à pergunta de um leitor.</p>
+<p>As cartas podem ser respondidas. Sugira temas, faça perguntas, discorde. Não é obrigatório: ler sem responder é tão livre quanto responder. Quando muitas perguntas pedem a mesma resposta, escrevo uma glosa, uma carta que responde a vários leitores de uma vez.</p>
+<p>Faço um pedido só. Inscreva-se se tiver a disposição de ler todos os dias. São dez, quinze minutos, com o café, no almoço ou antes de dormir. Se um e-mail por dia lhe parece muito, provavelmente é, e não há problema nenhum nisso.</p>
+<p>As cartas chegam todos os dias, às 18h.</p>
+<p class="assinatura">Espero você,<br>Guilherme</p>
+</article>
+<aside>{chamada}
+<div><p class="rotulo azul">Por onde seguir</p><ul class="lista-links"><li><a href="#como">Como funciona</a></li><li><a href="#as-cartas">As cartas até aqui</a></li><li><a href="#autor">Quem escreve</a></li><li><a href="#inscricao">Receber as cartas</a></li></ul></div>
+</aside></div>"""
+    como = [('Quando', 'Todos os dias, às 18h, no e-mail que você deixar aqui.'),
+            ('Quanto custa', 'Nada. As cartas são gratuitas.'),
+            ('Responder', 'Quando quiser, respondendo ao próprio e-mail. As respostas viram conversa ou glosa; o seu nome só aparece numa glosa se você autorizar.'),
+            ('O caderno do mês', 'No fim de cada mês, reúno as cartas num caderno em PDF e o envio a quem está inscrito.'),
+            ('Sair', 'A qualquer momento: responda a qualquer carta com a palavra “sair”, e você sai da lista.'),
+            ('Seus dados', 'Uso o seu nome e o seu e-mail para mandar as cartas e, de vez em quando, para contar no fim delas de um serviço da Via Simbólica. Não passo os seus dados para ninguém.')]
+    cards = ''.join(f'<div class="cartao"><h3>{esc(t)}</h3><p>{esc(x)}</p></div>' for t, x in como)
+    out += f"""<section class="secao branco" id="como"><div class="caixa"><p class="rotulo azul">Como funciona</p><h2>O que chega, e quando</h2>
+<div class="grade">{cards}</div></div></section>"""
     itens = ''
     for c in D.CARTAS:
         dentro = f'<span class="rotulo">Carta nº {c["n"]}</span><h3>{esc(c["titulo"])}</h3><p><q>{esc(c["trecho"])}</q></p>'
         if c.get('inteira'):
-            itens += f'<li><a class="cartao" href="{link(origem, f"cartas/{c["n"]}-{c["slug"]}/")}">{dentro}<span class="mais">Ler a carta inteira</span></a></li>'
+            itens += f'<li><a class="cartao" href="{link(origem, caminho_carta(c))}">{dentro}<span class="mais">Ler a carta inteira</span></a></li>'
         else:
             itens += f'<li><div class="cartao">{dentro}<span class="selo">Chega por e-mail</span></div></li>'
-    out += f'''<section class="secao"><div class="caixa"><p class="rotulo azul">Até aqui</p><h2>As cartas já enviadas</h2>
+    out += f"""<section class="secao" id="as-cartas"><div class="caixa"><p class="rotulo azul">Até aqui</p><h2>As cartas já enviadas</h2>
 <p class="intro">Cada carta é escrita como se fosse só para quem a recebe, e chega inteira por e-mail. Aqui fica o começo de cada uma; a nº 5 está aberta para quem quiser conhecê-las.</p>
-<ol class="cartas">{itens}</ol></div></section>'''
-    out += inscricao(origem, botao_ouro=False)
+<ol class="cartas">{itens}</ol></div></section>"""
+    out += f"""<section class="secao branco" id="autor"><div class="caixa quem-escreve">
+<img src="{link(origem, 'assets/guilherme/guilherme-frente.jpg')}" alt="Guilherme Santana" loading="lazy">
+<div><p class="rotulo azul">Quem escreve</p><h2>Guilherme Santana</h2>
+<p>Sou astrólogo e conduzo a Via Simbólica. Estudo e ensino a astrologia tradicional: os sete planetas, as doze casas, o temperamento. Leio mapas de nascimento e os entrego em livro, com o nome de quem nasceu na capa.</p>
+<p>As cartas são o lugar em que penso em voz alta. Se, lendo, você quiser ver o seu próprio céu lido desse jeito, o caminho é o Mapa Natal.</p>
+<p><a class="botao contorno" href="{link_existente(origem, 'mapa-natal')}">Conhecer o Mapa Natal</a></p></div>
+</div></section>"""
+    out += inscricao(origem, titulo='Receber as cartas', texto='Deixe o seu nome e o e-mail em que a carta deve chegar. As cartas são gratuitas e chegam todos os dias, às 18h.', botao_ouro=True)
     out += rodape(origem)
     escrever(origem, out)
 
 def pagina_carta_inteira(c):
-    origem = f'cartas/{c["n"]}-{c["slug"]}/'
-    passos = [('cartas/', 'Cartas'), (origem, f'Carta nº {c["n"]}')]
+    origem = caminho_carta(c)
+    passos = [(CARTAS, 'Correspondências'), (origem, f'Carta nº {c["n"]}')]
     with open(os.path.join(AQUI, 'conteudo', 'cartas', f'{c["n"]}.md'), encoding='utf-8') as f:
         corpo = f.read()
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'Article', 'headline': f'Carta nº {c["n"]} · {c["titulo"]}', 'inLanguage': 'pt-BR', 'author': AUTOR, 'publisher': EDITORA,
          'mainEntityOfPage': DOMINIO + '/' + origem, 'isPartOf': {'@type': 'CreativeWorkSeries', 'name': 'Correspondências'}},
         ld_trilha(passos)]}
-    out = cabeca(origem, f'{c["titulo"]} · Carta nº {c["n"]} · Via Simbólica', c['trecho'], ld, tipo='article') + topo(origem)
+    out = cabeca(origem, f'{c["titulo"]} · Carta nº {c["n"]} · Via Simbólica', c['trecho'], ld, imagem='correspondencias/img/compartilhar.jpg', tipo='article') + topo(origem)
     out += trilha(origem, passos)
     out += capa(origem, f'Correspondências · Carta nº {c["n"]}', esc(c['titulo']), '', 'mulher-escrevendo')
     out += f'''<div class="caixa verbete"><article>{md(corpo, origem)}
-<nav class="passos" aria-label="Cartas"><a href="{link(origem, 'cartas/')}">← Todas as cartas</a><a href="#inscricao">Receber as próximas →</a></nav></article>
+<nav class="passos" aria-label="Cartas"><a href="{link(origem, CARTAS)}">← Todas as cartas</a><a href="#inscricao">Receber as próximas →</a></nav></article>
 <aside><div><p class="rotulo azul">Para continuar</p><ul class="lista-links">
 <li><a href="{link(origem, 'enciclopedia/planetas/')}">Os sete planetas</a></li>{''.join(f'<li><a href="{link(origem, caminho_verbete("planetas", p["slug"]))}">{p["titulo"]}</a></li>' for p in D.PLANETAS)}
 </ul></div></aside></div>'''
@@ -1075,7 +1121,7 @@ def pagina_casa():
                 'O estudo, aqui, é aberto. Quem quiser o próprio céu lido, ou estudar com ordem, encontra os trabalhos da Via Simbólica.', 'casal-de-velhos')
     principal = next(p for p in D.PRODUTOS if p['destaque'])
     outros = [p for p in D.PRODUTOS if not p['destaque']]
-    cards = ''.join(f'<a class="cartao" href="{link_existente(origem, p["link"])}"><h3>{esc(p["nome"])}</h3><p>{esc(p["frase"])}</p><span class="mais">Conhecer</span></a>' for p in outros)
+    cards = ''.join(f'<a class="cartao" href="{link_produto(origem, p)}"><h3>{esc(p["nome"])}</h3><p>{esc(p["frase"])}</p><span class="mais">Conhecer</span></a>' for p in outros)
     out += f'''<section class="secao"><div class="caixa"><p class="rotulo azul">O trabalho principal</p>
 <a class="chamada" href="{link_existente(origem, principal['link'])}" style="padding:40px;gap:14px"><span class="rotulo" style="color:var(--azul-claro)">{esc(principal['nome'])}</span><b style="font-size:clamp(28px,3.4vw,40px)">{esc(principal['frase'])}</b><span style="font-size:17px;max-width:40em">{esc(principal['texto'])}</span><span class="botao claro" style="align-self:flex-start;margin-top:8px">Quero o meu mapa</span></a>
 </div></section>
@@ -1107,7 +1153,7 @@ def pagina_sobre():
 </article>
 <aside><img src="{link(origem, 'assets/guilherme/guilherme-frente.jpg')}" alt="Guilherme Santana" style="width:100%;height:auto;border-radius:8px" loading="lazy">
 <div><p class="rotulo azul">Por onde seguir</p><ul class="lista-links">
-<li><a href="{link(origem, 'enciclopedia/')}">A enciclopédia</a></li><li><a href="{link(origem, 'cartas/')}">As cartas</a></li>
+<li><a href="{link(origem, 'enciclopedia/')}">A enciclopédia</a></li><li><a href="{link(origem, CARTAS)}">As cartas</a></li>
 <li><a href="{link(origem, 'aulas/apresentacao-da-via-simbolica/')}">O vídeo de apresentação</a></li><li><a href="{YOUTUBE_CANAL}">O canal no YouTube</a></li></ul></div></aside></div>'''
     out += inscricao(origem)
     out += rodape(origem)
@@ -1145,7 +1191,7 @@ def pagina_inicio():
 <p class="intro">{au('ptolomeu', 'Ptolomeu')}, {au('manilio', 'Manílio')}, {au('vetio-valente', 'Vétio Valente')}, {au('firmico-materno', 'Fírmico Materno')}: os tratados que fundaram a astrologia, em tradução própria e com comentário. Só obras em domínio público.</p>
 <a class="botao contorno" href="{link(origem, 'biblioteca/')}">Ver a estante</a></div>
 <ul class="estante" style="flex:2 1 480px">{estante}</ul></div></section>'''
-    cartas = ''.join(f'<li><a class="cartao" href="{link(origem, "cartas/")}"><span class="rotulo">Carta nº {c["n"]}</span><h3>{esc(c["titulo"])}</h3><p><q>{esc(c["trecho"])}</q></p></a></li>' for c in list(reversed(D.CARTAS))[:3])
+    cartas = ''.join(f'<li><a class="cartao" href="{link(origem, CARTAS)}"><span class="rotulo">Carta nº {c["n"]}</span><h3>{esc(c["titulo"])}</h3><p><q>{esc(c["trecho"])}</q></p></a></li>' for c in list(reversed(D.CARTAS))[:3])
     out += f'''<section class="secao noite"><div class="caixa"><p class="rotulo">Correspondências</p><h2>As cartas mais recentes</h2>
 <p class="intro">Uma carta por dia, às 18h, no e-mail de cada leitor. Escritas como se fossem só para você, e você pode responder a cada uma.</p>
 <ol class="cartas">{cartas}</ol></div></section>'''
@@ -1153,7 +1199,7 @@ def pagina_inicio():
     out += f'''<section class="secao"><div class="caixa"><p class="rotulo azul">Aulas e vídeos</p><h2>Para assistir</h2>
 <p class="intro">Os vídeos do canal, cada um ligado aos verbetes do seu assunto.</p><div class="grade">{aulas}</div>
 <p style="margin-top:28px"><a class="botao contorno" href="{link(origem, 'aulas/')}">Todas as aulas</a></p></div></section>'''
-    prods = ''.join(f'<a class="cartao" href="{link_existente(origem, p["link"])}"><h3>{esc(p["nome"])}</h3><p>{esc(p["frase"])}</p><span class="mais">Conhecer</span></a>' for p in D.PRODUTOS)
+    prods = ''.join(f'<a class="cartao" href="{link_produto(origem, p)}"><h3>{esc(p["nome"])}</h3><p>{esc(p["frase"])}</p><span class="mais">Conhecer</span></a>' for p in D.PRODUTOS)
     out += f'''<section class="secao branco"><div class="caixa"><p class="rotulo azul">A casa</p><h2>Para ir além do portal</h2>
 <p class="intro">O estudo, aqui, é aberto. Quem quiser o próprio céu lido, ou estudar com ordem, encontra os trabalhos da Via Simbólica.</p>
 <div class="grade">{prods}</div></div></section>'''
@@ -1168,6 +1214,8 @@ def copiar_estaticos():
     shutil.copy(os.path.join(AQUI, 'estatico', 'portal.css'), os.path.join(base, 'portal', 'portal.css'))
     shutil.copy(os.path.join(AQUI, 'estatico', 'portal.js'), os.path.join(base, 'portal', 'portal.js'))
     shutil.copy(os.path.join(AQUI, 'estatico', 'favicon.svg'), os.path.join(base, 'portal', 'favicon.svg'))
+    shutil.copy(os.path.join(AQUI, 'estatico', 'compartilhar.jpg'), os.path.join(base, 'portal', 'compartilhar.jpg'))
+    shutil.copy(os.path.join(AQUI, 'estatico', 'logo.png'), os.path.join(base, 'portal', 'logo.png'))
     for f in os.listdir(os.path.join(AQUI, 'estatico', 'figuras')):
         shutil.copy(os.path.join(AQUI, 'estatico', 'figuras', f), os.path.join(base, 'portal', 'figuras', f))
     os.makedirs(os.path.join(base, 'marcas'), exist_ok=True)
@@ -1404,7 +1452,7 @@ def corpus():
     for ct in D.CARTAS:
         arq = os.path.join(AQUI, 'conteudo', 'cartas', f'{ct["n"]}.md')
         if ct.get('inteira') and os.path.exists(arq):
-            _CORPUS.append((f'cartas/{ct["n"]}-{ct["slug"]}/', f'Carta nº {ct["n"]}: {ct["titulo"]}', open(arq, encoding='utf-8').read()))
+            _CORPUS.append((caminho_carta(ct), f'Carta nº {ct["n"]}: {ct["titulo"]}', open(arq, encoding='utf-8').read()))
     for b in D.BIBLIOTECA:
         for l in b['livros']:
             caps = l.get('capitulos')
@@ -1822,7 +1870,7 @@ def pagina_mapa():
     bib = lista([('biblioteca/', 'A estante', True)] + [(caminho_obra(b), f'{b["titulo"]}, de {b["autor"]}', False) for b in D.BIBLIOTECA])
     bib += lista([('biblioteca/autores/', 'Os autores', True)] + [(caminho_autor(a['slug']), a['nome'], existe('autores', a['slug'])) for a in autores_em_ordem()])
     glos = ''.join(f'<div class="linha-cruz larga"><b>{esc(g)}</b>' + lista([(caminho_termo(t['slug']), t['termo'], termo_escrito(t['slug'])) for t in D.GLOSSARIO if t['grupo'] == g]) + '</div>' for g in D.GRUPOS)
-    cartas = lista([('cartas/', 'Todas as cartas', True)] + [(f'cartas/{c["n"]}-{c["slug"]}/', f'Carta nº {c["n"]}: {c["titulo"]}', True) for c in D.CARTAS if c.get('inteira')])
+    cartas = lista([(CARTAS, 'Correspondências: todas as cartas', True)] + [(caminho_carta(c), f'Carta nº {c["n"]}: {c["titulo"]}', True) for c in D.CARTAS if c.get('inteira')])
     aulas = lista([('aulas/', 'Todas as aulas', True)] + [(f'aulas/{v["slug"]}/', v['titulo'], True) for v in D.AULAS])
     outras = lista([('', 'Início', True), ('a-casa/', 'A casa: mapas, cursos e a Escola', True), ('sobre/', 'Sobre a Via Simbólica', True), ('busca/', 'Busca', True)])
     out += f'''<section class="secao"><div class="caixa mapa">{estado}
@@ -1831,7 +1879,7 @@ def pagina_mapa():
 <div><p class="rotulo azul">84 cruzamentos</p><h2><a href="{link(origem, 'enciclopedia/planetas-nos-signos/')}">Planetas nos signos</a></h2>{ps}</div>
 <div><p class="rotulo azul">84 cruzamentos</p><h2><a href="{link(origem, 'enciclopedia/planetas-nas-casas/')}">Planetas nas casas</a></h2>{pc}</div>
 <div><p class="rotulo azul">Biblioteca</p><h2><a href="{link(origem, 'biblioteca/')}">Os clássicos</a></h2>{bib}</div>
-<div><p class="rotulo azul">Correspondências</p><h2><a href="{link(origem, 'cartas/')}">As cartas</a></h2>{cartas}</div>
+<div><p class="rotulo azul">Correspondências</p><h2><a href="{link(origem, CARTAS)}">As cartas</a></h2>{cartas}</div>
 <div><p class="rotulo azul">Aulas e vídeos</p><h2><a href="{link(origem, 'aulas/')}">As aulas</a></h2>{aulas}</div>
 <div><p class="rotulo azul">E mais</p><h2>O resto do portal</h2>{outras}</div>
 </div></section>'''
@@ -1841,7 +1889,7 @@ def pagina_mapa():
 def mapa_do_site():
     urls = ''.join(f'<url><loc>{DOMINIO}/{p}</loc><lastmod>{HOJE}</lastmod></url>' for p in PAGINAS
                    if p not in ESQUELETOS and (p.endswith('/') or p == ''))
-    for p in ('mapa-natal', 'sinastria', 'mapa-infantil', 'correspondencias', 'escola'):
+    for p in ('mapa-natal', 'sinastria', 'mapa-infantil', 'escola'):
         urls += f'<url><loc>{DOMINIO}/{p}</loc></url>'
     with open(os.path.join(SAIDA, 'sitemap.xml'), 'w', encoding='utf-8') as f:
         f.write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')

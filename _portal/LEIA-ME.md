@@ -13,7 +13,7 @@ O portal é gerado por `build.py` a partir de arquivos de texto. Para mudar uma 
 | Planeta em signo | `conteudo/planetas-nos-signos/<planeta>-em-<signo>.md` | `/enciclopedia/planetas-nos-signos/lua-em-aries/` |
 | Planeta em casa | `conteudo/planetas-nas-casas/<planeta>-na-casa-<n>.md` | `/enciclopedia/planetas-nas-casas/lua-na-casa-1/` |
 | Capítulo traduzido | `conteudo/biblioteca/<obra>/livro-<n>/capitulo-<k>.md` | `/biblioteca/<obra>/livro-<n>/capitulo-<k>/` |
-| Carta inteira | `conteudo/cartas/<n>.md` | `/cartas/<n>-<slug>/` |
+| Carta inteira | `conteudo/cartas/<n>.md` | `/correspondencias/<n>-<slug>/` |
 | Termo do glossário | `conteudo/glossario/<slug>.md` | `/enciclopedia/glossario/<slug>/` |
 | Autor | `conteudo/autores/<slug>.md` | `/biblioteca/autores/<slug>/` |
 
