@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /aula/
+Disallow: /literastro/teste-de-fontes/
+
+Sitemap: https://www.viasimbolica.com.br/sitemap.xml
