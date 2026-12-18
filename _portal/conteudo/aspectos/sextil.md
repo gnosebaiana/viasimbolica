@@ -1,0 +1,19 @@
+titulo: Sextil
+resumo: O sextil é o aspecto de sessenta graus, da natureza de Vênus: dois planetas que se atraem, se agradam e cooperam. Benéfico, mas fraco.
+figura: rosto-do-amor-verdadeiro
+---
+## Sessenta graus
+
+O sextil é o aspecto que dois planetas fazem quando estão a sessenta graus um do outro, isto é, a dois signos de distância. Os signos em sextil são de elementos que se combinam: fogo com ar, terra com água. E o sextil é da natureza de **Vênus**.
+
+## A natureza de Vênus
+
+Vênus é a força que atrai. Dois planetas em sextil se relacionam como duas coisas que se atraem uma pela outra: de modo agradável, amigável, cooperativo, voltado para o relacionamento. É a boa disposição em relação ao outro, a cooperação, e até a paixão, o enamoramento.
+
+Mas o sextil é o mais fraco dos aspectos benéficos. Ele dá o encontro, e o encontro é agradável; mas ainda é preciso fazer coisas para que as coisas deem certo. Se fosse um trígono, a coisa meio que daria certo mesmo que você não fizesse nada.
+
+## O sextil no mapa
+
+Quando dois planetas do seu mapa estão em sextil, as forças que eles significam se relacionam nesse tom venusino: atraem-se, combinam, cooperam. A condição de cada planeta, no seu signo e na sua casa, continua dizendo com que força cada um entra nessa relação.
+
+A atração está dada. O trabalho fica por sua conta.
