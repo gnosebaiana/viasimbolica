@@ -1,80 +1,372 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Via Simbólica · Astrologia tradicional explicada: planetas, signos, casas e aspectos</title>
-
-<meta name="description" content="Portal gratuito de astrologia tradicional: os planetas, os signos, as casas e os aspectos explicados um a um, os clássicos em tradução própria, as cartas e as aulas de Guilherme Santana.">
-<link rel="canonical" href="https://www.viasimbolica.com.br/">
-<meta name="theme-color" content="#f6f3ee">
-<meta property="og:site_name" content="Via Simbólica">
-<meta property="og:title" content="Via Simbólica · Astrologia tradicional explicada: planetas, signos, casas e aspectos">
-<meta property="og:description" content="Portal gratuito de astrologia tradicional: os planetas, os signos, as casas e os aspectos explicados um a um, os clássicos em tradução própria, as cartas e as aulas de Guilherme Santana.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Via Simb&oacute;lica</title>
+<meta name="description" content="Astrologia tradicional com Guilherme Santana: o seu mapa de nascimento lido e entregue em livro, a sinastria do casal, o mapa da criança e as Correspondências, cartas diárias gratuitas.">
+<meta property="og:title" content="Via Simbólica">
+<meta property="og:description" content="Astrologia tradicional com Guilherme Santana. O seu céu de nascimento, num livro com o seu nome.">
+<meta property="og:image" content="https://viasimbolica.com.br/mapa-natal/img/4cae09b5e66b781ab2814cafdaf20caa.jpg">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:url" content="https://www.viasimbolica.com.br/">
-<meta property="og:image" content="https://www.viasimbolica.com.br/assets/portal/compartilhar.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/portal/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/assets/fontes/Chillax-Variable.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fontes/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/portal/portal.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Via Simbólica", "url": "https://www.viasimbolica.com.br/", "inLanguage": "pt-BR", "publisher": {"@type": "Organization", "name": "Via Simbólica", "url": "https://www.viasimbolica.com.br/", "logo": "https://www.viasimbolica.com.br/assets/portal/logo.png", "sameAs": ["https://www.instagram.com/viasimbolica/", "https://www.youtube.com/@aviasimbolica"]}}, {"@type": "Organization", "name": "Via Simbólica", "url": "https://www.viasimbolica.com.br/", "logo": "https://www.viasimbolica.com.br/assets/portal/logo.png", "sameAs": ["https://www.instagram.com/viasimbolica/", "https://www.youtube.com/@aviasimbolica"]}]}</script>
+<link rel="preload" href="/assets/fontes/Chillax-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fontes/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
+
+<!--
+  VIA SIMBOLICA - PAGINA PRINCIPAL (refeita em 24/11/2026 conforme o retrato
+  "Ecossistema Via Simbolica hoje": a vitrine e o mapa em livro e o acompanhamento;
+  as Correspondencias sao a porta gratuita. Cursos, Horaria, Mini Mapas e a
+  LiterAstro sairam da vitrine e voltam por fases.)
+  1. MAPA EM LIVRO: Mapa Natal, Sinastria e Mapa Natal Infantil apontam para as
+     paginas de venda (/mapa-natal, /sinastria, /mapa-infantil).
+  2. ACOMPANHAMENTO: abre o formulario de contato (vsContato, em
+     /assets/vs-contato.js): grava nome e telefone na planilha, dispara o pixel e
+     leva ao WhatsApp do Guilherme com a mensagem pronta. Nome provisorio.
+  3. CORRESPONDENCIAS: card de noite que leva a /correspondencias.
+  4. OBRAS: a pintura de cada card esta no style="--img:url('...')".
+  5. BLACK NOVEMBER: card temporario no topo (CSS .card-black), leva a /black/venda.html.
+     Tirar depois que a Black fechar.
+-->
+
+<style>
+  /* Paleta e tipografia do sistema de design Via Simbolica (fundos fixados em 22/11/2026). */
+  @font-face{font-family:"Chillax Variable";src:url("/assets/fontes/Chillax-Variable.woff2") format("woff2");font-weight:200 700;font-style:normal;font-display:swap}
+  @font-face{font-family:"Satoshi";src:url("/assets/fontes/Satoshi-Variable.woff2") format("woff2");font-weight:300 900;font-style:normal;font-display:swap}
+
+  :root {
+    --fundo: #f6f3ee;       /* papel */
+    --papel: #ffffff;
+    --tinta: #2e2e2e;
+    --tinta-suave: #5e5e5e;
+    --linha: #d5d0c8;
+    --roxo: #664fa1;
+    --roxo-claro: #b9a9e0;
+    --claro: #f2f2f2;       /* tinta sobre roxo, sobre noite e sobre o veu */
+    --sol: #faf559;
+    --noite: #1a152a;
+    --veu: #1a152a99;       /* a noite a 60%, sobre as pinturas */
+    --display: "Chillax Variable", Chillax, ui-sans-serif, system-ui, sans-serif;
+    --texto: Satoshi, ui-sans-serif, system-ui, sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--fundo);
+    font-family: var(--texto);
+    color: var(--tinta);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .coluna {
+    max-width: 830px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* ===== Assinatura ===== */
+  header {
+    text-align: center;
+    padding: 58px 0 42px;
+  }
+
+  .logotipo { line-height: 0; }
+  .logotipo img { width: clamp(180px, 34vw, 232px); height: auto; display: block; margin: 0 auto; }
+
+  /* ===== Cards ===== */
+  .card {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 384px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 26px;
+    text-decoration: none;
+    background-color: var(--noite);
+    background-image: linear-gradient(var(--veu), var(--veu)), var(--img);
+    background-size: cover;
+    background-position: var(--pos, center);
+    transition: transform 0.25s ease;
+  }
+
+  .card:hover { transform: translateY(-3px); }
+
+  .card:focus-visible, .rede:focus-visible {
+    outline: 2px solid var(--roxo);
+    outline-offset: 2px;
+  }
+
+  .conteudo {
+    width: 56%;
+    margin-left: auto;
+    padding: 0 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 11px;
+  }
+
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: 0.18em;
+    text-indent: 0.18em;
+    text-transform: uppercase;
+    color: var(--roxo-claro);
+  }
+
+  .card h2 {
+    font-family: var(--display);
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.005em;
+    color: var(--claro);
+    max-width: 340px;
+  }
+
+  .card p {
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--claro);
+    max-width: 300px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    height: 44px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-indent: 0.12em;
+    text-transform: uppercase;
+    color: var(--claro);
+    background: var(--roxo);
+    border-radius: 9999px;
+    padding: 0 32px;
+    margin-top: 9px;
+  }
+
+
+  /* ===== Black November (card do topo; tirar depois de novembro) ===== */
+  .card-black {
+    display: grid;
+    grid-template-columns: 44% 1fr;
+    background: var(--noite);
+    background-image: none;
+    border: 1px solid #413c53;
+  }
+  .card-black .iluminura {
+    height: 100%;
+    background: var(--noite) url('/black/img/novembro.webp') 50% 12% / cover no-repeat;
+  }
+  .card-black .conteudo { width: auto; margin: 0; }
+  .card-black .eyebrow { color: var(--sol); }
+  .card-black h2 { font-size: 34px; line-height: 1.15; letter-spacing: -0.01em; }
+  .card-black p { color: #b8b8b8; }
+  .card-black p b { color: var(--sol); font-weight: 700; }
+  .card-black .btn { background: var(--sol); color: var(--tinta); }
+  .card-black:focus-visible { outline-color: var(--roxo); }
+
+  /* ===== Redes ===== */
+  .redes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-top: 36px;
+  }
+
+  .rede {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: var(--papel);
+    border: 1px solid var(--linha);
+    border-radius: 8px;
+    padding: 24px 10px;
+    text-decoration: none;
+    transition: transform 0.25s ease;
+  }
+
+  .rede:hover { transform: translateY(-3px); }
+
+  .rede .acao {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: 0.18em;
+    text-indent: 0.18em;
+    text-transform: uppercase;
+    color: var(--tinta-suave);
+  }
+
+  .rede .nome {
+    font-family: var(--display);
+    font-size: 19px;
+    font-weight: 500;
+    color: var(--tinta);
+  }
+
+  /* ===== Fechamento ===== */
+  .divisor {
+    border: none;
+    height: 1px;
+    background: var(--linha);
+    margin: 46px 0 36px;
+  }
+
+  .assinatura-final {
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--tinta-suave);
+    text-align: center;
+    padding-bottom: 56px;
+  }
+
+
+  /* ===== Apresentacao e secoes (24/11/2026) ===== */
+  .apresenta { text-align: center; max-width: 560px; margin: -8px auto 44px; }
+  .apresenta .rotulo-casa { font-size: 12px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--roxo); }
+  .apresenta p.frase { font-family: var(--display); font-weight: 500; font-size: clamp(24px, 4vw, 30px); line-height: 1.25; letter-spacing: -0.005em; margin-top: 12px; }
+  .secao { font-size: 12px; font-weight: 500; line-height: 1.2; letter-spacing: 0.18em; text-transform: uppercase; color: var(--tinta-suave); margin: 48px 0 18px; }
+  .secao:first-of-type { margin-top: 0; }
+  .card-cartas .btn { background: var(--claro); color: var(--noite); }
+  .card-cartas .eyebrow { color: var(--roxo-claro); }
+  .redes { grid-template-columns: repeat(2, 1fr); }
+
+  /* ===== Celular ===== */
+  @media (max-width: 640px) {
+    .conteudo {
+      width: 100%;
+      padding: 0 26px;
+    }
+    .card-black { grid-template-columns: 1fr; height: auto; }
+    .card-black .iluminura { height: 190px; background-position: 50% 8%; }
+    .card-black .conteudo { padding: 30px 26px 36px; }
+    .card-black h2 { font-size: 29px; }
+    .card h2 { font-size: 27px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card, .rede { transition: none; }
+    .card:hover, .rede:hover { transform: none; }
+  }
+</style>
+<!-- Formulario de contato dos cards de servico (o mesmo das paginas de venda) -->
+<link rel="stylesheet" href="/assets/vs-contato.css">
+<style>
+dialog.vs-contato{margin:auto} /* o * { margin: 0 } desta pagina tirava a janela do centro */
+</style>
+<script src="/assets/vs-contato.js" defer></script>
 </head>
 <body>
-<a class="isca" href="#conteudo">Pular para o conteúdo</a>
-<header class="topo"><div class="caixa">
-<a class="marca" href="/" aria-label="Via Simbólica, página inicial"><img src="/assets/marcas/principal-azul.svg" alt="Via Simbólica" width="122" height="74"></a>
-<nav aria-label="Seções do portal"><a href="/enciclopedia/">Enciclopédia</a><a href="/biblioteca/">Biblioteca</a><a href="/correspondencias/">Cartas</a><a href="/aulas/">Aulas</a><a href="/a-casa/">A casa</a><a class="lupa" href="/busca/"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Busca</span></a></nav>
-</div></header>
-<main id="conteudo">
-<section class="capa"><div class="caixa">
-<div class="texto"><p class="rotulo">Portal gratuito de astrologia tradicional</p><h1>O céu é a primeira página do livro do mundo</h1><p class="linha-fina">Aqui você aprende a lê-la. Os planetas, os signos, as casas e os aspectos explicados um a um; os clássicos em tradução própria; as cartas e as aulas da semana. Tudo aberto, de graça.</p><div class="acoes"><a class="botao ouro" href="/enciclopedia/">Começar pela enciclopédia</a><a class="botao contorno" href="#inscricao">Receber as cartas</a></div></div>
-<div class="figura"><img src="/assets/portal/figuras/sibila-eritreia.webp" alt="" loading="eager" decoding="async"></div></div></section>
-<section class="secao"><div class="caixa"><p class="rotulo azul">A enciclopédia</p><h2>Por onde começar</h2>
-<p class="intro">Com quatro coisas se lê qualquer mapa: os planetas, os signos, as casas e os aspectos. Cada verbete explica uma delas, do que se vê no céu ao que ela significa na sua vida.</p>
-<div class="grade"><a class="cartao" href="/enciclopedia/planetas/"><span class="num">7</span><h3>Planetas</h3><p>As sete forças que movem o homem, cada uma com o seu verbo.</p><span class="mais">Abrir</span></a><a class="cartao" href="/enciclopedia/signos/"><span class="num">12</span><h3>Signos</h3><p>As doze maneiras de uma força ser, tiradas das estações do ano.</p><span class="mais">Abrir</span></a><a class="cartao" href="/enciclopedia/casas/"><span class="num">12</span><h3>Casas</h3><p>Os doze campos da vida em que tudo acontece.</p><span class="mais">Abrir</span></a><a class="cartao" href="/enciclopedia/aspectos/"><span class="num">5</span><h3>Aspectos</h3><p>As cinco relações entre os planetas.</p><span class="mais">Abrir</span></a></div>
-<p class="combinacoes">E as combinações: <a href="/enciclopedia/planetas-nos-signos/">os planetas nos signos</a> e <a href="/enciclopedia/planetas-nas-casas/">os planetas nas casas</a>, 168 verbetes. As palavras técnicas ficam no <a href="/enciclopedia/glossario/">glossário</a>.</p>
-<form class="campo-busca" role="search" action="/busca/" method="get" style="margin-top:34px"><label for="q-inicio" class="rotulo azul">Ou procure direto</label>
-<div><input id="q-inicio" name="q" type="search" placeholder="Ex.: Vênus na Casa VII, Saturno em Libra, exílio"><button class="botao primario" type="submit">Buscar</button></div></form>
-</div></section><section class="secao branco"><div class="caixa"><p class="rotulo azul">A escada dos planetas</p><h2>Sete forças, sete verbos</h2>
-<p class="intro">A Lua recebe, Mercúrio liga, Vênus une, o Sol ordena, Marte corta, Júpiter expande, Saturno limita. Quem aprende a escada dos planetas aprende, sem perceber, a ordem das faculdades do homem.</p>
-<div class="verbos"><a href="/enciclopedia/planetas/lua/"><span class="glifo" aria-hidden="true">☽︎</span><b>Lua</b><i>recebe</i></a><a href="/enciclopedia/planetas/mercurio/"><span class="glifo" aria-hidden="true">☿︎</span><b>Mercúrio</b><i>liga</i></a><a href="/enciclopedia/planetas/venus/"><span class="glifo" aria-hidden="true">♀︎</span><b>Vênus</b><i>une</i></a><a href="/enciclopedia/planetas/sol/"><span class="glifo" aria-hidden="true">☉︎</span><b>Sol</b><i>ordena</i></a><a href="/enciclopedia/planetas/marte/"><span class="glifo" aria-hidden="true">♂︎</span><b>Marte</b><i>corta</i></a><a href="/enciclopedia/planetas/jupiter/"><span class="glifo" aria-hidden="true">♃︎</span><b>Júpiter</b><i>expande</i></a><a href="/enciclopedia/planetas/saturno/"><span class="glifo" aria-hidden="true">♄︎</span><b>Saturno</b><i>limita</i></a></div></div></section><section class="secao"><div class="caixa" style="display:flex;flex-wrap:wrap;gap:48px">
-<div style="flex:1 1 300px"><p class="rotulo azul">Biblioteca</p><h2>Os clássicos, lidos na fonte</h2>
-<p class="intro"><a href="/biblioteca/autores/ptolomeu/">Ptolomeu</a>, <a href="/biblioteca/autores/manilio/">Manílio</a>, <a href="/biblioteca/autores/vetio-valente/">Vétio Valente</a>, <a href="/biblioteca/autores/firmico-materno/">Fírmico Materno</a>: os tratados que fundaram a astrologia, em tradução própria e com comentário. Só obras em domínio público.</p>
-<a class="botao contorno" href="/biblioteca/">Ver a estante</a></div>
-<ul class="estante" style="flex:2 1 480px"><li><a href="/biblioteca/tetrabiblos/"><b>Tetrabiblos</b></a><span class="selo">Tradução prevista</span><span><a href="/biblioteca/autores/ptolomeu/">Cláudio Ptolomeu</a> · Século II</span></li><li><a href="/biblioteca/astronomica/"><b>Astronomica</b></a><span class="selo">Tradução prevista</span><span><a href="/biblioteca/autores/manilio/">Marco Manílio</a> · Século I</span></li><li><a href="/biblioteca/antologia/"><b>Antologia</b></a><span class="selo">Tradução prevista</span><span><a href="/biblioteca/autores/vetio-valente/">Vétio Valente</a> · Século II</span></li><li><a href="/biblioteca/mathesis/"><b>Mathesis</b></a><span class="selo">Tradução prevista</span><span><a href="/biblioteca/autores/firmico-materno/">Fírmico Materno</a> · Século IV</span></li></ul></div></section><section class="secao noite"><div class="caixa"><p class="rotulo">Correspondências</p><h2>As cartas mais recentes</h2>
-<p class="intro">Uma carta por dia, às 18h, no e-mail de cada leitor. Escritas como se fossem só para você, e você pode responder a cada uma.</p>
-<ol class="cartas"><li><a class="cartao" href="/correspondencias/"><span class="rotulo">Carta nº 7</span><h3>Quem é você?</h3><p><q>Ouço com frequência, nas consultas, alguém dizer que tem um problema de autoestima.</q></p></a></li><li><a class="cartao" href="/correspondencias/"><span class="rotulo">Carta nº 6</span><h3>Sol, Ascendente e Propensão Natural</h3><p><q>Há no homem aquilo com que ele nasce e aquilo que ele alcança.</q></p></a></li><li><a class="cartao" href="/correspondencias/"><span class="rotulo">Carta nº 5</span><h3>Sete planetas, sete faculdades</h3><p><q>Quero mostrar por que é importante falar de astrologia mesmo a quem nunca pensou em ter o seu mapa lido.</q></p></a></li></ol></div></section><section class="secao"><div class="caixa"><p class="rotulo azul">Aulas e vídeos</p><h2>Para assistir</h2>
-<p class="intro">Os vídeos do canal, cada um ligado aos verbetes do seu assunto.</p><div class="grade"><a class="cartao" href="/aulas/o-ascendente/"><div class="miniatura"><img src="https://i.ytimg.com/vi/hcsidI84nvY/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#f2f2f2" stroke-width="2"/><path d="M26 20 L46 32 L26 44 Z" fill="#f2f2f2"/></svg></div><span class="rotulo">Vídeo · 11 min</span><h3>Entenda o significado do Ascendente na astrologia tradicional em 11 minutos</h3></a><a class="cartao" href="/aulas/conheca-o-seu-mapa-natal/"><div class="miniatura"><img src="https://i.ytimg.com/vi/rRLTjiowoLQ/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#f2f2f2" stroke-width="2"/><path d="M26 20 L46 32 L26 44 Z" fill="#f2f2f2"/></svg></div><span class="rotulo">Vídeo · 18 min</span><h3>Conheça o seu mapa natal e deixe de ser essa piada de mau gosto</h3></a><a class="cartao" href="/aulas/saturno-em-leao/"><div class="miniatura"><img src="https://i.ytimg.com/vi/wKYzRjfu95M/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#f2f2f2" stroke-width="2"/><path d="M26 20 L46 32 L26 44 Z" fill="#f2f2f2"/></svg></div><span class="rotulo">Vídeo · 18 min</span><h3>Saturno em Leão: o que pensar? Como lidar? (Exemplo da Casa IV)</h3></a></div>
-<p style="margin-top:28px"><a class="botao contorno" href="/aulas/">Todas as aulas</a></p></div></section><section class="secao branco"><div class="caixa"><p class="rotulo azul">A casa</p><h2>Para ir além do portal</h2>
-<p class="intro">O estudo, aqui, é aberto. Quem quiser o próprio céu lido, ou estudar com ordem, encontra os trabalhos da Via Simbólica.</p>
-<div class="grade"><a class="cartao" href="/mapa-natal"><h3>Mapa Natal</h3><p>O céu do seu nascimento, num livro com o seu nome.</p><span class="mais">Conhecer</span></a><a class="cartao" href="/sinastria"><h3>Sinastria</h3><p>O céu de vocês dois, num livro só.</p><span class="mais">Conhecer</span></a><a class="cartao" href="/mapa-infantil"><h3>Mapa Natal Infantil</h3><p>O céu do seu filho, num livro escrito para você.</p><span class="mais">Conhecer</span></a><a class="cartao" href="/escola"><h3>Escola LiterAstro</h3><p>Grandes romances, lidos para entender a vida.</p><span class="mais">Conhecer</span></a><a class="cartao" href="/correspondencias/"><h3>Correspondências</h3><p>Uma carta por dia, no seu e-mail, às 18h. Gratuitas.</p><span class="mais">Conhecer</span></a></div></div></section><section class="secao noite" aria-labelledby="inscricao-titulo"><div class="caixa inscricao" id="inscricao">
-<div><p class="rotulo">Correspondências</p><h2 id="inscricao-titulo">Uma carta por dia, no seu e-mail</h2><p class="intro">As Correspondências são cartas que Guilherme Santana escreve todos os dias, às 18h, sobre astrologia, literatura e a vida. São gratuitas, e você pode responder a cada uma: elas são escritas como se fossem só para você.</p>
-<p><a href="/correspondencias/">Ver as cartas já enviadas</a></p></div>
-<div>
-<form novalidate data-previa="0">
-<label>Seu nome<input id="insc-nome" name="nome" type="text" autocomplete="name" required minlength="2" maxlength="80"></label>
-<label>Seu e-mail<input id="insc-email" name="email" type="email" inputmode="email" autocomplete="email" required maxlength="120" placeholder="voce@exemplo.com"></label>
-<label class="promessa"><input id="insc-promessa" name="promessa" type="checkbox"> Tenho a disposição de ler as cartas todos os dias.</label>
-<label class="isca" aria-hidden="true">Não preencha<input name="site" type="text" tabindex="-1" autocomplete="off"></label>
-<p class="erro" role="alert"></p>
-<button class="botao claro" type="submit">Quero receber as cartas</button>
-<p class="nota-form">Gratuito. Uso o seu e-mail para mandar as cartas e, de vez em quando, contar de um serviço da Via Simbólica. Para sair, responda a qualquer carta com a palavra “sair”.</p>
-</form>
-<div class="feito" role="status"><h3>Inscrição recebida</h3>
-<p>Pronto, <span data-nome></span>. As cartas vão para <span data-email></span>, com o remetente Via Simbólica. A sua primeira chega em até um dia.</p>
-<p>Se não a encontrar, procure na aba Promoções ou no spam e marque o remetente como contato; assim as seguintes chegam direto na caixa de entrada.</p>
-<p>Enquanto isso, se quiser, <a href="/correspondencias/5-sete-planetas-sete-faculdades/">leia a carta nº 5</a>.</p>
-</div>
-</div></div></section>
-</main>
-<footer class="rodape"><div class="caixa">
-<div><img src="/assets/marcas/assinatura-claro.svg" alt="Via Simbólica" width="158" height="96">
-<p>A Via Simbólica é uma pesquisa sobre o simbolismo, a astrologia e a literatura, conduzida por Guilherme Santana. Este portal reúne o que ela produz, aberto a quem quiser aprender.</p></div>
-<nav aria-label="Mapa do portal"><a href="/enciclopedia/">Enciclopédia</a><a href="/enciclopedia/planetas/">Os sete planetas</a><a href="/enciclopedia/signos/">Os doze signos</a><a href="/enciclopedia/casas/">As doze casas</a><a href="/enciclopedia/aspectos/">Os cinco aspectos</a><a href="/enciclopedia/glossario/">Glossário</a><a href="/biblioteca/">Biblioteca</a><a href="/biblioteca/autores/">Autores</a><a href="/enciclopedia/planetas-nos-signos/">Planetas nos signos</a><a href="/enciclopedia/planetas-nas-casas/">Planetas nas casas</a><a href="/correspondencias/">Correspondências</a><a href="/aulas/">Aulas</a><a href="/a-casa/">A casa</a><a href="/sobre/">Sobre a Via Simbólica</a><a href="/busca/">Busca</a><a href="/mapa-do-site/">Mapa do portal</a><a href="https://www.youtube.com/@aviasimbolica">YouTube</a><a href="https://www.instagram.com/viasimbolica/">Instagram</a></nav>
-</div></footer>
-<script src="/assets/portal/portal.js" defer></script>
+<div class="coluna">
 
+  <header>
+    <h1 class="logotipo"><img src="/assets/marcas/assinatura-tinta.svg" alt="via simb&oacute;lica" width="232" height="141"></h1>
+  </header>
+
+  <div class="apresenta">
+    <p class="rotulo-casa">Astrologia tradicional</p>
+    <p class="frase">O seu céu de nascimento, lido com cuidado e entregue num livro com o seu nome.</p>
+  </div>
+
+  <main>
+
+    <!-- BLACK NOVEMBER: card temporario no topo. Leva direto as ofertas
+         (/black/venda.html) e some sozinho depois de 2/12/2026, 23h59. -->
+    <a class="card card-black" id="card-black" href="/black/venda.html">
+      <div class="iluminura" aria-hidden="true"></div>
+      <div class="conteudo">
+        <span class="eyebrow">Black November &middot; &uacute;ltimo dia</span>
+        <h2>A Black fecha hoje.</h2>
+        <p>O Mapa Natal sai de R$ 697 por <b>R$ 397</b>, e mais oito condi&ccedil;&otilde;es, at&eacute; <b style="white-space:nowrap">hoje, 2 de dezembro, &agrave;s 23h59</b>.</p>
+        <span class="btn">Ver as ofertas</span>
+      </div>
+    </a>
+
+    <h2 class="secao">O mapa em livro</h2>
+
+    <a class="card" href="/mapa-natal" style="--img:url('https://commons.wikimedia.org/wiki/Special:FilePath/Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=1600'); --pos: 50% 30%">
+      <div class="conteudo">
+        <span class="eyebrow">Para você</span>
+        <h2>Mapa Natal</h2>
+        <p>A leitura completa do seu céu de nascimento: o temperamento, a motivação primária e as doze áreas da sua vida.</p>
+        <span class="btn">Conhecer</span>
+      </div>
+    </a>
+
+    <a class="card" href="/sinastria" style="--img:url('https://commons.wikimedia.org/wiki/Special:FilePath/Caspar_David_Friedrich_-_Auf_dem_Segler.jpg?width=1600'); --pos: 50% 55%">
+      <div class="conteudo">
+        <span class="eyebrow">Para dois</span>
+        <h2>Sinastria</h2>
+        <p>Dois mapas sobrepostos para entender o que cada um dá, pede e desperta no outro.</p>
+        <span class="btn">Conhecer</span>
+      </div>
+    </a>
+
+    <a class="card" href="/mapa-infantil" style="--img:url('/mapa-infantil/img/natividade.webp'); --pos: 50% 40%">
+      <div class="conteudo">
+        <span class="eyebrow">Para a família</span>
+        <h2>Mapa Natal Infantil</h2>
+        <p>O céu de nascimento da criança lido para os pais: a natureza que ela traz e onde vai precisar de mais amparo.</p>
+        <span class="btn">Conhecer</span>
+      </div>
+    </a>
+
+    <h2 class="secao">Encontros</h2>
+
+    <a class="card" href="https://wa.me/557192469207" onclick="return vsContato('Acompanhamento', this.querySelector('.btn'))" style="--img:url('https://commons.wikimedia.org/wiki/Special:FilePath/Advice_to_a_Young_Artist_by_Honor%C3%A9_Daumier_c1865-68.jpg?width=1600')">
+      <div class="conteudo">
+        <span class="eyebrow">Poucas vagas</span>
+        <h2>Acompanhamento</h2>
+        <p>Encontros individuais e semanais para ler a própria vida com o mapa ao lado.</p>
+        <span class="btn">Perguntar por vaga</span>
+      </div>
+    </a>
+
+    <h2 class="secao">De graça, todos os dias</h2>
+
+    <a class="card card-cartas" href="/correspondencias?origem=home" style="--img:url('/correspondencias/img/jeronimo-mesa.webp'); --pos: 30% 50%">
+      <div class="conteudo">
+        <span class="eyebrow">Cartas diárias</span>
+        <h2>Correspondências</h2>
+        <p>Uma carta de astrologia por dia, no seu e-mail, às 18h.</p>
+        <span class="btn">Ler e receber</span>
+      </div>
+    </a>
+
+    <div class="redes">
+      <a class="rede yt" href="https://www.youtube.com/@aviasimbolica" target="_blank" rel="noopener">
+        <span class="acao">Assista</span>
+        <span class="nome">YouTube</span>
+      </a>
+      <a class="rede ig" href="https://www.instagram.com/viasimbolica/" target="_blank" rel="noopener">
+        <span class="acao">Siga</span>
+        <span class="nome">Instagram</span>
+      </a>
+    </div>
+
+    <hr class="divisor">
+
+    <p class="assinatura-final">Encante-se com o mundo pela Via Simbólica</p>
+
+  </main>
+
+</div>
+
+<script>
+if(Date.now()>Date.parse("2026-12-02T23:59:59-03:00")){
+  var cb=document.getElementById("card-black");
+  if(cb)cb.style.display="none";
+}
+</script>
 </body>
 </html>

@@ -1,26 +1,5 @@
 {
-  "redirects": [
-    {
-      "source": "/epistolario",
-      "destination": "/correspondencias/",
-      "permanent": true
-    },
-    {
-      "source": "/epistolario/:path*",
-      "destination": "/correspondencias/",
-      "permanent": true
-    },
-    {
-      "source": "/cartas",
-      "destination": "/correspondencias/",
-      "permanent": true
-    },
-    {
-      "source": "/cartas/:path*",
-      "destination": "/correspondencias/:path*",
-      "permanent": true
-    }
-  ],
+  "redirects": [],
   "headers": [
     {
       "source": "/aula/(.*)",
