@@ -29,3 +29,17 @@ Na ordem das idades, depois da abundância de Júpiter entra-se num tempo em que
 Saturno está em casa em **Capricórnio** e em **Aquário**, os signos do inverno, de frente para as casas da Lua e do Sol. Exalta-se em **Libra**, fica em exílio em **Câncer** e em **Leão** e em queda em **Áries**. É uma força do dia e alegra-se na **Casa XII**.
 
 No seu mapa, Saturno mostra onde a vida tende a pedir paciência, estrutura e tempo, e onde as coisas, quando vêm, vêm para durar. Onde ele está, você encontra resistência; o que você constrói contra ela é obra sua.
+
+## A última esfera
+
+Saturno — regente de [Aquário](enciclopedia/signos/aquario/) — rege a última esfera planetária, exatamente a oposta à da Lua (Saturno é oposto à Lua como Júpiter é oposto a Mercúrio e Marte a Vênus — não é assim a oposição de Capricórnio e Aquário a Câncer, de Sagitário e Peixes a Gêmeos e Virgem?). E desse fato tiram-se de imediato três notas. Primeira: sendo a última esfera, a de Saturno é também a mais lenta — Saturno anda na eclíptica em 28 anos o que a Lua anda em 28 dias —, e portanto Saturno rege tudo o que é lento, demorado, laborioso, cansativo. Segunda: sendo a mais distante, é a mais escura e opaca — Saturno rege influências sutis, menos visíveis; é mais um influenciador que um ator. Terceira: regendo a última esfera, rege o último estágio — o mais difícil, o mais longínquo, o que menos pessoas ocupam.
+
+## O saturnino
+
+O homem saturnino está voltado para bens de longo prazo, que vêm naturalmente devagar. O tipo saturnino, quando dissonante, desdobra-se em dois: o ávido e o desapegado — e pode-se associar a avidez a [Capricórnio](enciclopedia/signos/capricornio/) e o desapego a [Aquário](enciclopedia/signos/aquario/).
+
+## Diante do que não muda
+
+Existe uma objeção conhecida à oração: se Deus já sabe o que vai acontecer, por que rezar? Se a tia se cura ou não do câncer depende da vontade de Deus, que diferença faz uma Ave-Maria a mais? Teria uma oração humana o poder de alterar a vontade divina? Repare-se: essa disposição só surge diante de uma coisa de Saturno — o que é assim e não há como mudar. Diante das coisas imutáveis, uma postura possível é a revolta, o enlouquecimento, a negação radical da realidade que leva a todo tipo de maldade. Outra é a aceitação dócil e benigna do real — a postura de quem diz “seja feita a vossa vontade, e não a minha”.
+
+Ver também o Derramador, em [Aquário](enciclopedia/signos/aquario/).

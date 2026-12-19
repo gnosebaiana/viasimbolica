@@ -31,3 +31,11 @@ Ptolomeu, que distribui as idades do homem pelos sete planetas, dá à Lua os qu
 A Lua está em casa em **Câncer**, o signo que abre o verão no hemisfério norte, quando se começa a recolher os primeiros frutos. Exalta-se em **Touro**, fica em exílio em **Capricórnio** e em queda em **Escorpião**. É uma força da noite, e a casa em que se alegra é a **Casa III**.
 
 No seu mapa, a Lua mostra como as coisas chegam até você. A Lua em Áries recebe de maneira rápida, às vezes violenta: cai alguma coisa ao lado e a pessoa já virou, num movimento meio espasmódico. A Lua em Touro recebe pelo lado mais plácido e material, e afere bem o peso, a textura, a beleza imediata. Em Capricórnio, a Lua é como uma mãe que acabou de ter um filho e de quem se exige a rigidez de um soldado: o bebê não obedece a esses ritmos, e ela se cansa. Em todos os casos a Lua se reporta à presença sensível das coisas, não ao seu conceito. O signo dá o tom; o que você faz com ele é obra da sua liberdade.
+
+## A esfera mais próxima
+
+Na imagem da cosmologia antiga, a Terra está ao centro — nós, o nosso corpo —, e a esfera mais próxima é a lunar: a Lua é o planeta mais próximo da Terra. As coisas são, em suma, duas: o mundo físico (a Terra) e as impressões imediatas que temos dele (a Lua).
+
+## As emoções
+
+Você já percebeu que as emoções não estão dentro de nós — nós é que estamos dentro delas? Em certo sentido elas estão em nós, porque nós as sentimos; mas estar emocionado é estar dentro da emoção — tanto que, vendo um amigo sofrer, dizemos: “relaxa, você vai sair dessa”. Ter a [Lua em Capricórnio](enciclopedia/planetas-nos-signos/lua-em-capricornio/) é estar sempre fora e acima das emoções.

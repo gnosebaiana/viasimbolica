@@ -29,3 +29,11 @@ Na ordem das idades, depois do adolescente que namora vem o jovem que percebe: n
 O Sol está em casa em **Leão**, o auge do verão, quando a natureza dá frutos. Exalta-se em **Áries**, fica em exílio em **Aquário** e em queda em **Libra**. É a principal das forças do dia e alegra-se na **Casa IX**.
 
 Quando alguém diz que é capricorniano, quer dizer que nasceu com o Sol em Capricórnio. E por que não se diz escorpiano quem tem Vênus em Escorpião? Porque Vênus não é o centro: o centro é o Sol. Há no homem aquilo com que ele nasce e aquilo que ele alcança; no mapa natal, a propensão natural é indicada pelo Ascendente, e a vontade, pelo Sol. O Sol mostra o modo do seu querer, aquilo a que você ordena a vida. O signo lhe dá a forma; a decisão continua sendo sua.
+
+## O Sol que não cessa
+
+O Sol se levanta todos os dias e traz consigo o dia — a luz e o calor. Com a luz, habilita-nos a visão, permitindo-nos diferenciar os objetos, de modo que podemos fazer deles reto julgamento. Com o calor, possibilita que a vida aconteça — porque viver é continuar queimando. Todos os dias o Sol nasce, culmina, cai e morre, e será assim até o último dia: ele continuará nos dando a possibilidade de enxergar e de viver. Não há nada, absolutamente nada, que possamos fazer para retribuir o bem que o Sol nos faz — mas ele não se importa com isso.
+
+## O Sol e o ascendente
+
+O Sol é o símbolo daquilo que já nasce com você e que você tende a fazer naturalmente, e é isso que tem de transbordar de você para os outros; e você vai ser tanto mais capaz de realizar isso na sua vida quanto mais livre for a sua vontade em direção a esses impulsos mais altos. Dito de outro modo: o que se espera numa personalidade harmônica é que o nativo, que quando criança e adolescente é “escravo” do ascendente, passe a se parecer, conforme envelhece, mais e mais com as qualidades do próprio signo solar.

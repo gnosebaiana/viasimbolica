@@ -23,3 +23,15 @@ A Casa X é a casa natural de Capricórnio, o décimo signo. E Capricórnio é, 
 O signo da cúspide dá o tom do ofício e da vida pública; o senhor da X, onde estiver, mostra onde eles se materializam, e a sua dignidade mostra a força deles; os planetas dentro da casa agem sobre a carreira e a honra. O senhor de outra casa posto na X leva aquele assunto para a vida pública, e o senhor da X posto noutra casa leva o ofício para lá.
 
 O céu mostra a inclinação. O lugar que você ocupa no mundo se faz com atos.
+
+## A casa do Rei
+
+No esquema duodenário dos signos, [Capricórnio](enciclopedia/signos/capricornio/) aparece como o Rei — os valores da casa X: a máxima posição ocupada pelo homem que está no topo, acima de todos.
+
+## Um exemplo literário
+
+A casa X é toda a vida de Aleksei Aleksandrovitch, de Anna Kariênina, cuja vida pública e carreira (casa X) são tão proeminentes que o são em detrimento da vida familiar (casa IV), deixando esquecidos esposa e filho. E, quando se vê na contingência de investigar ou interrogar ou contrariar a esposa, fá-lo como o faria se interpelasse um cliente, um juiz, um contador etc.
+
+## Exemplos
+
+Um Meio do Céu em [Câncer](enciclopedia/signos/cancer/) é um bom testemunho para terapeuta.

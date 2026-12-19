@@ -21,3 +21,9 @@ O signo da cúspide dá o tom dos prazeres, das obras e dos filhos; o senhor da 
 A Casa V se entende pela sua oposta, a **Casa XI**. As duas falam da criação, mas a V é a vontade e a realização para si mesmo, os seus prazeres, os seus filhos; a XI é a criação submetida a algo maior, ao grupo, aos amigos, à história.
 
 A casa dá a inclinação a gerar. O que se gera, e para quê, cabe a você.
+
+## No esquema duodenário
+
+No esquema duodenário dos signos, [Leão](enciclopedia/signos/leao/) aparece como muitas crianças reunidas numa noite estrelada — os valores da casa V: a festividade, a fertilidade, a geração de abundância no mundo; e não há obra maior que gerar uma vida.
+
+[Aquário](enciclopedia/signos/aquario/) simboliza o deslocamento do ser, da vontade do Eu — Leão, casa V — para o Grupo, o Grande Rio — Aquário, casa XI.

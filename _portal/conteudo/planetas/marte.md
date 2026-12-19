@@ -29,3 +29,11 @@ Na ordem das idades, não basta ao jovem ter um ideal. É preciso batalhar por e
 Marte está em casa em **Áries**, o começo da primavera, quando a neve derrete e tudo convida à ação, e em **Escorpião**. Exalta-se em **Capricórnio**, fica em exílio em **Libra** e em **Touro** e em queda em **Câncer**. É uma força da noite, o menor dos dois maléficos, e alegra-se na **Casa VI**.
 
 Por que Marte se exalta em Capricórnio? Porque um guerreiro com a roupa de Capricórnio, que é a disciplina, o trabalho paciente de quem almeja o topo, fica muito bem: é a imagem do soldado do exército, que se submete todos os dias ao mesmo treinamento. Marte é sempre guerreiro, em qualquer signo. Em Áries, é enérgico, rápido, assertivo. Em Câncer, recolhe-se, defensivo, e anda para trás quando devia avançar. Em Libra, age com delicadeza, e mesmo quando devia esbravejar preocupa-se com o que vão dizer. O signo não muda a força; dá forma ao seu ser. E a quem ela serve, isso o mapa não decide.
+
+## O pior de Marte
+
+O pior de Marte é a raiva em estado puro: o ódio até a cegueira, o morticínio, a maldade fermentada, a perturbação da alma, o grito dos condenados. [Marte em Câncer](enciclopedia/planetas-nos-signos/marte-em-cancer/) é, junto com [Marte em Libra](enciclopedia/planetas-nos-signos/marte-em-libra/), o pior Marte possível.
+
+## A agressividade feminina
+
+Na mulher, a marcialidade tem forma própria: se Marte rege a agressividade, [Escorpião](enciclopedia/signos/escorpiao/) rege a agressividade feminina. O homem que quer destruir marcha até o alvo e o enfrenta de frente ([Áries](enciclopedia/signos/aries/)); a mulher, sem meios de combate frontal, monta a cama — arma o ardil, atrai a vítima —, como Judite, que encanta Holofernes, espera-o embriagar-se e o decapita adormecido.

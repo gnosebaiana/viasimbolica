@@ -1,5 +1,5 @@
 fonte: Leitura provisória pelo método (natureza, modo, condição), a partir dos verbetes e do livro.
 ---
-Com o **Sol em Leão**, o rei está no seu trono. Leão é o signo fixo do Fogo, o meio do verão, o Sol do meio-dia sobre o fruto maduro: a **vontade** encontra aqui o seu modo próprio, governar, dar a luz, ser o centro em torno do qual as coisas se ordenam. Você tende a ter dignidade, generosidade e gosto pela grandeza.
+Da natureza do Sol decorre a resposta à velha questão da humildade leonina. A pequenez, a simplicidade hodierna, a singeleza dos homens comuns não será uma opção para o leonino — e ele cedo se dá conta disso. Que não se perca, portanto, um segundo sequer na tentativa de “tornar-se mais humilde”: deve-se ser, como o Sol, uma fonte de luz e calor que não cessa de queimar — e que não requer quaisquer reconhecimentos. Isso é tudo.
 
-Em **domicílio**, o Sol é forte, e o mesmo brilho que ilumina pode cegar: o orgulho, a necessidade de ser reconhecido, a dificuldade de ceder o centro. O rei é bom quando a luz que tem serve para que os outros vejam, e não só para ser visto.
+Nos Corleone, de O Poderoso Chefão, Michael herda o trono exatamente porque é, como o pai, um leonino bem dignificado — mas, se Vito é como [Júpiter em Leão](enciclopedia/planetas-nos-signos/jupiter-em-leao/), Michael é como o Sol em Leão.

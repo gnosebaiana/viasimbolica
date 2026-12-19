@@ -1,27 +1,24 @@
 titulo: Áries
 resumo: Áries é o fogo que começa: a primavera que irrompe, o broto que rompe a terra, a ação que se projeta para a frente. O primeiro dos doze signos.
 figura: andarilho
+imagem: O fogo que começa
 ---
-## O fogo que começa
+## O início
 
-O fogo é a imagem da ação: o que sai de si, altera a forma do outro, abre caminho, realiza. Quando esse fogo é **cardinal**, isto é, quando está no começo, indo para a frente, avançando, conquistando, tem-se Áries: a ação que começa e se projeta para a frente, e que por isso é também a agressão. Áries é o primeiro dos doze signos, o ponto zero da roda do ano.
+Áries significa o início, a explosão de energia, a batalha, o confronto, a divisão. É o primeiro signo porque é o signo da primavera que irrompe — e a relação entre [Peixes](enciclopedia/signos/peixes/) e Áries pode ser entendida como a relação entre a quaresma e a Páscoa: a Páscoa é a manifestação de uma força vital que afirma um valor, a vida. Áries é o signo do Cordeiro, do Sol que ressuscita, do calor abrasivo que de repente preenche o abismo do coração — a afirmação depois da espera.
 
-## A cena do ano
+## O signo hipermacho
 
-No hemisfério norte, que é a convenção da tradição, o inverno congela a terra e prende o homem dentro de casa por muito tempo. Quem mora lá costuma dizer que a primavera chega quase de um dia para o outro: num dia é inverno, no outro o Sol expulsa as trevas. É a abertura dos primeiros brotos. A terra foi irrigada no inverno, mas não havia sol que fizesse brotar coisa alguma; esperava-se o tempo oportuno, e ele chega. É um fogo juvenil que chega e começa: o brotar, o irromper, o explodir. No próprio sinal de Áries pode-se ler um broto rompendo a terra, embora a figura costume ser lida como os chifres do carneiro. E não à toa a Páscoa se celebra quase sempre com o Sol no signo do Cordeiro.
+O homem é uma força realizadora, uma força-motriz que, pelo seu poder de fogo, transforma potência em ato e dá forma às coisas. Essa potência realizadora é simbolizada por Áries — o signo hipermacho —, enquanto o feminino é a condensação dessa explosão vital: o par Marte–Vênus, Áries–Touro, é o par hipermacho–hiperfêmea, o masculino e o feminino em estado puro. Da tríplice superioridade do fogo, Áries carrega a do lutador: a que se impõe de frente, pelo que pode destruir — é a diferença entre encarar o Mike Tyson, que pode explodir e quebrar a sua cara, e encarar o Putin, que é perigoso sem mover um dedo; aquela é a ameaça ariana, esta é a solar.
 
-## Todo começo é uma briga
+## O tipo ariano
 
-Repare que tudo o que começa precisa começar brigando. Como começa a sua vida? Você precisa romper, sair, e depois sobreviver a um estágio em que só conta a força. Uma empresa que nasce é igual: é preciso batalhar para que ela dê frutos. Essa batalha do começo é de Áries.
+O tipo ariano é a marcialidade que se desdobra num impulso na direção de um único ponto: um salto para a frente com o máximo da energia. Tudo nele é sobre ser a cabeça — e Áries rege a cabeça, como rege as armas e os objetos cortantes, que são de Marte: o seu modo natural de resolver um problema é marchar até ele, enfrentá-lo e, se preciso, cortá-lo. No Brasil de hoje, ninguém encarna esse tipo com mais exatidão que o Tallis Gomes: a liderança como identidade, a empresa como corpo de que ele é a cabeça, a guerra declarada em vez da guerra sofrida.
 
-Por isso a pessoa de Áries põe a força inteira no momento, como se a vida estivesse sempre começando. Abre um negócio, pesquisa, compra, vende, estrutura, e quer mudar tudo todos os dias. Até que a empresa atinge o equilíbrio e passa a dar lucro, e agora seria só revisar o que já foi feito; e a coisa perde a graça para ela, que quer abrir outra. E é por isso, também, que tanta gente de Áries recebe um conselho como um desafio: você diz "por que você não faz assim?", e ouve "quem é você para dizer o que eu posso fazer?".
+## Vênus em Áries
 
-As imagens de Áries são o relâmpago, a corrida de cem metros, o guerreiro, o carneiro, o choque: tudo o que sai de si de uma vez.
+É na mulher que o signo dá o seu retrato mais nítido. **[Vênus em Áries](enciclopedia/planetas-nos-signos/venus-em-aries/)** associa os valores do amor aos valores da violência: é a mulher que entende o amor pelo poder de fogo, pela perturbação, pelo movimento, pela ação livre e direta — a que diz que, para gostar de um homem, ele precisa ser mais homem do que ela. É o tipo da mulher brava, explosiva, por vezes da Maria-macho; são também os amores à primeira vista, as paixões arrebatadoras, os impulsos amorosos. No fundo, trata-se de uma incapacidade de receber, de deixar-se fecundar, de guardar em si o que vem de fora: é a mulher cheia de vontades que, para realizá-las, não sabe causar no outro a disposição que o faria agir por ela, mas tem sempre o ímpeto de ir e fazer por si mesma. É a “mulher forte e independente” de que tanto se fala — independente não pela força de vontade e pela qualidade de ser autocentrada (**[Vênus em Leão](enciclopedia/planetas-nos-signos/venus-em-leao/)**), nem pela objetividade e racionalização (**[Vênus em Virgem](enciclopedia/planetas-nos-signos/venus-em-virgem/)**), nem pelo sistema de crenças (**[Vênus em Aquário](enciclopedia/planetas-nos-signos/venus-em-aquario/)**), mas por uma força de combater, brigar, disputar, reivindicar, exigir, impor, conquistar.
 
-## Áries no mapa
+## O Marte sem governo
 
-O senhor de Áries é **Marte**, e Áries é a face de Marte voltada para fora; Escorpião, o outro signo de Marte, é a mesma força voltada para dentro. Em Áries o **Sol** se exalta, e **Saturno**, o mais lento dos planetas, cai; **Vênus**, que concilia, fica em exílio.
-
-Um planeta em Áries age como Áries age: de frente, na hora. Marte em Áries combate de maneira imediata, como uma explosão, e é forte.
-
-No Ascendente, Áries dá um espírito de começar e de iniciar as coisas, de batalhar e de conquistar por si: é o poder pessoal, que quer provar a sua força de si para si. Uma casa que começa em Áries apresenta o seu assunto nesse tom de começo e de disputa; na Casa III, a da palavra, provavelmente se fala com frontalidade, depressa, com tendência a discutir. É o modo da força, não a sentença sobre o que você fará com ela.
+E há o Marte sem governo, que é preciso conhecer para evitar. O pior de Marte é a raiva em estado puro: o ódio até a cegueira, o morticínio, a maldade fermentada, a perturbação da alma, o grito dos condenados. O ariano que não dá à sua força uma causa termina servido por ela — e a mesma explosão que abria a primavera passa a abrir apenas feridas. A diferença entre um e outro destino não está na força, que é a mesma: está naquilo a que ela serve.

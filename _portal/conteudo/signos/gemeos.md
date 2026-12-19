@@ -1,27 +1,32 @@
 titulo: Gêmeos
 resumo: Gêmeos é o ar que vai e volta: o fim da primavera, as folhas que se multiplicam, o pássaro que leva e traz sementes. O signo da troca e da conversa.
 figura: gaiteiro
+imagem: O ar que vai e volta
 ---
-## O ar que vai e volta
+## A idade da razão
 
-O ar é a imagem do que se expande e se adapta, e por isso liga e relaciona: a sociabilidade, a troca, a circulação são típicas dele. A troca no ar, que ora começa, ora fixa, ora começa de novo, é o ar **mutável**, e o seu signo é Gêmeos. Junte o elemento da ligação a esse ir e voltar e você tem a conversa: Gêmeos é a troca de palavras e de pensamentos.
+Existe uma analogia perfeita entre o desenvolvimento de uma personalidade humana e a progressão pelos signos do zodíaco. Na vida humana, nós nascemos (Áries), desenvolvemos os nossos primeiros desejos (Touro) e, logo depois, entramos na idade da razão. É quando adquirimos a linguagem e aprendemos a representar as coisas por meio de palavras — quando você descobre que, para mostrar um carro, não precisa mais pegar na mão do seu pai e apontar: basta dizer “carro”. É quando se quer pegar tudo com as mãos — Gêmeos rege os braços — e também aquele período da infância em que se fazem mil perguntas: por que o céu é azul? quem colocou a água dentro do coco? a vovó também vai morrer? Gêmeos simboliza tudo isso.
 
 ## A cena do ano
 
 Gêmeos é o último mês da primavera no hemisfério norte. A planta que irrompeu em Áries e se firmou em Touro agora se espalha: as folhas se multiplicam, o pólen passa de flor em flor, e os pássaros, com o seu ímpeto sanguíneo, vão e vêm levando e trazendo sementes. Primeiro o brotar, que é o fogo; depois o assentar, que é a terra; depois o multiplicar, levar e comunicar, que é o ar.
 
-## O primeiro signo humano
+## O pica-pau
 
-Dos doze signos, tomados na ordem, Gêmeos é o primeiro signo humano. Áries é o carneiro; Touro, o touro; Gêmeos são dois homens. E a figura tem razão de ser, porque o que nos distingue dos outros animais é a linguagem.
+Uma figura geminiana típica é o pica-pau. Ele vive aprontando, tem uma lábia que o permite sair de qualquer situação e consegue se disfarçar, assumir outras formas com facilidade. O seu modo de ser chato é estar em todo lugar ao mesmo tempo, nunca calar a boca, distrair-se a cada coisa nova que vê, tagarelar ad aeternum. Outra imagem exata é a do pássaro que não se demora: pousa de galho em galho, deixa ninho e frutos ao redor de cada árvore — e tão de repente voa para outra.
 
-Na astrologia médica, Gêmeos rege os braços, os ombros e os pulmões: é o signo de quem fala, gesticula, articula. O seu sinal são dois traços lado a lado, e a sua figura são os gêmeos do mito, Castor e Pólux, um mortal e o outro imortal. Gêmeos é Mercúrio voltado para fora. O mesmo sujeito ágil, de inteligência rápida e de destreza com as palavras, se é extrovertido, é de Gêmeos; se é introvertido, é de Virgem.
+## Um fato sobre mil coisas
 
-A imagem de Gêmeos é a brisa que passa por cima de todas as coisas: a curiosidade que toca tudo e não se aprofunda em nada. Daí a fama de esperto, mas raso, que fala e esquece, que promete e não cumpre. Ora é ativo, ora é passivo; e não é instável no humor, mas muda de ideia o tempo todo.
+O geminiano se define pela extensividade, não pela intensividade. Não quer saber mil fatos sobre uma coisa: quer saber um fato sobre mil coisas diferentes. Prefere ter muitos amigos a ser muito amigo de poucas pessoas. Vive da próxima novidade, do próximo fato interessante, da próxima notícia — a palavra-chave, quando se trata de Gêmeos, é a novidade. Quem quiser conquistar um geminiano deve fomentar a sua curiosidade: saber conversar sobre muitas coisas, ser rápido, estar num assunto e depois noutro, discutir uma coisa, falar de outra, voltar à primeira, pedir uma pizza e dizer que resolvem aquilo depois do jogo — ter pelo mundo o interesse e o fascínio de uma criança, e uma alegria profunda, uma tal aleluia que se funde com o mais escuro humano da dor.
 
-As imagens de Gêmeos são o bobo da corte, que diverte o rei e gira em torno dele; o papagaio, que fala; a pizza, que vem sob muitas formas; a fofoca; os macacos pequenos, que estão em toda parte; os irmãos gêmeos e os pares em geral.
+## O preço das qualidades
+
+Os defeitos do tipo são o preço das suas qualidades. O geminiano é o relativista por excelência: consegue argumentos infinitos mesmo quando sabe que está errado — diante de uma verdade óbvia, dirá “mas isso é relativo, veja por esse lado”. E tem uma especial habilidade de sair das pressões pela discursividade: pressione demais alguém de Gêmeos e o provável é que a saída natural dele seja mentir — ou dizer exatamente o que você quer ouvir, pois o geminiano tem um tino natural para saber o que precisa ser dito em cada situação.
 
 ## Gêmeos no mapa
 
-O senhor de Gêmeos é **Mercúrio**. **Júpiter** fica aqui em exílio: é o padre fofoqueiro, que, em vez de se ocupar das coisas superiores, se ocupa das pequenas, das rasteiras, das cotidianas. E **Marte** em Gêmeos combate pela palavra, pelo argumento, pela resposta; quando briga, tende a xingar, a inventar um apelido, a dizer uma coisa ruim.
+**[Mercúrio em Gêmeos](enciclopedia/planetas-nos-signos/mercurio-em-gemeos/)** é uma das melhores posições possíveis para Mercúrio, que é o símbolo da razão humana, da capacidade de construir os processos pelos quais se chega ao conhecimento. Aqui essa capacidade está muito bem dignificada: a atenção e a inteligência movem-se pelos objetos com rapidez e curiosidade, num jogo de coleção de figurinhas. Um bom símbolo para a posição é o advogado, que precisa olhar a mesma situação por muitos prismas, analisar ângulos, buscar detalhes, interpelar acusações, achar brechas: a extrema mobilidade e vivacidade da inteligência, o talento de dizer todas as coisas, a fala e a escrita bem desenvolvidas.
 
-No Ascendente, o que se vê muito acentuado em Gêmeos é a discursividade: a fala, a organização do pensamento, a troca de informações. Uma casa que começa em Gêmeos apresenta o seu assunto nesse tom de troca, e na Casa III, a da palavra, quem tem Gêmeos na cúspide tende a falar muito, e de maneira descontinuada. O que você faz com essa palavra é obra da liberdade.
+Já o **[Sol em Gêmeos na casa 7](enciclopedia/planetas-nos-signos/sol-em-gemeos/)** pede que se desenvolva a linguagem no mais alto grau e que se a ponha a serviço de um arranjo social, de uma parceria ou de parcerias em que se está sempre numa altercação bilateral: ora compreende-se, ora é-se compreendido; ora influencia-se, ora é-se influenciado. É dominar a dança da vida social pelo domínio da palavra — dizer a coisa certa, na hora certa, à pessoa certa, incorporando, para cada um, a persona adequada ao trato.
+
+E a **[casa 4 em Gêmeos](enciclopedia/casas/casa-4/)** dá um ambiente familiar móbil, instável, com possíveis muitas mudanças ao longo da vida: uma vida familiar baseada no diálogo, na troca, na fala — as ideias vindas da família, e uma forte ligação entre a casa natal e a educação básica.

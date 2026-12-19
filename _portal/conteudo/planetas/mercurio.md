@@ -31,3 +31,7 @@ Na ordem das idades, Mercúrio vem depois do bebê. A criança aprende a falar, 
 Mercúrio está em casa em **Gêmeos** e em **Virgem**, os dois signos vizinhos das casas da Lua e do Sol. Exalta-se em **Virgem**, fica em exílio em **Sagitário** e em **Peixes** e em queda em **Peixes**. Quanto à seita, acompanha a hora em que estiver: é diurno quando nasce antes do Sol, noturno quando se põe depois dele. Alegra-se na **Casa I**.
 
 No seu mapa, Mercúrio mostra como você liga as coisas: como compara, raciocina, fala, negocia. O signo diz o modo dessa ligação; a casa, o campo da vida em que ela mais trabalha. É uma tendência, e a fala, como todo o resto, se educa.
+
+## A razão humana
+
+Mercúrio é o símbolo da razão humana, da capacidade de construir os processos pelos quais se chega ao conhecimento, e está bem nos três signos de ar: [Gêmeos](enciclopedia/planetas-nos-signos/mercurio-em-gemeos/) (o melhor dos três), [Libra](enciclopedia/planetas-nos-signos/mercurio-em-libra/) e [Aquário](enciclopedia/planetas-nos-signos/mercurio-em-aquario/). Mercúrio, que rege [Gêmeos](enciclopedia/signos/gemeos/) de dia, rege [Virgem](enciclopedia/signos/virgem/) à noite; e a faceta noturna de Mercúrio é exatamente Virgem.

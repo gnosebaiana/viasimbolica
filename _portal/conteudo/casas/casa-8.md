@@ -21,3 +21,11 @@ A Casa VIII é a casa natural de Escorpião, o meio do outono, quando a natureza
 Com as Casas VI e XII, a VIII está entre as casas tradicionalmente difíceis do céu. O signo da cúspide dá o tom das crises e do dinheiro alheio; o seu senhor, onde estiver, mostra onde eles se materializam; os planetas dentro da casa agem sobre essas matérias. Júpiter na Casa VIII, por exemplo, tende a mostrar ganhos pelo casamento, ou por meio de quem o sustenta.
 
 Ninguém escolhe as crises por que passa. O que sai delas depende também de quem as atravessa.
+
+## A reação no momento de tensão
+
+A ação da [casa 2](enciclopedia/casas/casa-2/) é a disposição diante da situação dada, assentada, tangível — abrir a conta bancária e decidir quanto gastar na viagem. A ação da casa 8 é o contrário: a reação no momento de tensão. Você está deitado no sofá e — bum! — um barulho no quintal: alguém pulou o muro. Aqui não se age provando o gosto dos desdobramentos; age-se espasmodicamente, como pica o escorpião e dá o bote a cobra, que encara o homem esperando o primeiro movimento. [Saturno na casa 8](enciclopedia/planetas-nas-casas/saturno-na-casa-8/) é o travamento exatamente desse poder de rebote: na hora do bote, congela-se.
+
+## Um exemplo literário
+
+A casa VIII é oposta à II, e a situação de casa VIII é o oposto da de casa II: é a ação potencial diante de uma situação que está para acontecer, o vulcão desativado prestes à erupção, a cobra armada e tensa, pronta para dar o bote. É, por exemplo, o Aleksei Aleksandrovitch, de Anna Kariênina, depois de ter voltado do jantar na casa da Betsy e ter percebido que a conversa da Anna com o Vrônski havia escandalizado os presentes: andando tenso pela casa e ensaiando um discurso de reprovação, esforçando-se para antever e aplacar as possíveis objeções — e também os mesmos planos caindo por terra diante da própria Anna que, hirta, desmonta-os todos de um só golpe.

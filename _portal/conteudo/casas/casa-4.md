@@ -23,3 +23,7 @@ O signo da cúspide dá o tom da vida em família e da relação com as própria
 A Casa IV se entende pela sua oposta, a **Casa X**. A IV é a vida escondida, privada; a X é a vida pública, o modo como o mundo o vê. Sair da IV para a X é sair do ponto mais baixo para o mais alto.
 
 De onde você vem não se escolhe. O que você faz com isso é obra da liberdade.
+
+## Exemplos
+
+A casa 4 em [Gêmeos](enciclopedia/signos/gemeos/) dá um ambiente familiar móbil, instável, com possíveis muitas mudanças ao longo da vida: uma vida familiar baseada no diálogo, na troca, na fala — as ideias vindas da família, e uma forte ligação entre a casa natal e a educação básica.

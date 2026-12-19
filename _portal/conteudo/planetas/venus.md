@@ -29,3 +29,15 @@ Na ordem das idades, depois da criança que quer saber o nome das coisas vem o a
 Vênus está em casa em **Touro**, o meio da primavera, e em **Libra**, o começo do outono, quando a vida se volta para dentro. Exalta-se em **Peixes**, fica em exílio em **Áries** e em **Escorpião** e em queda em **Virgem**. É uma força da noite, a menor das duas benéficas, e alegra-se na **Casa V**.
 
 No seu mapa, Vênus mostra o que atrai você e o modo como você se une às coisas e às pessoas. Mas quem tem Vênus muito forte e a vontade fraca terá um desejo muito forte e nenhuma capacidade de ordená-lo, nem quando ele lhe arruína as finanças. Por isso Vênus se lê junto do **Sol**, que governa os desejos. O mapa mostra a inclinação; o governo dela é seu.
+
+## O amor
+
+Vênus é sobre isto: dar-se ao outro num ato amoroso de autoabnegação em que você diminui enquanto o outro cresce. Uma das características fundamentais do amor verdadeiro é ser sereno ([Touro](enciclopedia/planetas-nos-signos/venus-em-touro/)) e equilibrado ([Libra](enciclopedia/planetas-nos-signos/venus-em-libra/)).
+
+## O feminino
+
+Vênus é o planeta que simboliza a mulher. A feminilidade é um aspecto civilizacional fundamental, e a mulher é um tipo muito distinto de gente. O homem é qualquer coisa como uma fonte de superabundância, um centro gravitacional desde o qual as obras devem irromper, alguém que realiza nas próprias obras a sua máxima perfeição possível. Um homem excelente faz coisas excelentes. A mulher é um espelho. A qualidade fundamental da feminilidade é refletir as perfeições masculinas, ser-lhes o perfeito reflexo. Então, se o homem precisa ser forte para produzir os bens no mundo, a mulher precisa ser a imagem da fortaleza; se o homem precisa agir com prudência, a mulher deve ser a imagem da prudência etc. As mulheres agem no mundo justamente por essa capacidade de incorporar em si mesmas as perfeições, e a aparência feminina não é senão um reflexo disso.
+
+## A beleza
+
+Existe algo mais importante que a beleza na natureza feminina? O problema dessa pergunta é o que se entende por beleza. No ternário unidade, bondade, verdade, a beleza é a unidade, isto é, a qualidade da coesão entre as partes. Essa coesão é “emprestada” por uma força extrínseca, que informa o ser e o molda, emprestando-lhe alguma perfeição. Se há alguma coisa mais importante que a beleza na mulher? Sim: todas as coisas, porque são exatamente essas coisas que serão a força de coesão que lhe dará a unidade — que é a beleza, em última instância. Se há alguma coisa mais importante que a beleza na mulher? Não, porque adquirir essa qualidade de coesão é a finalidade de toda mulher — de todo homem também, mas mais das mulheres, porque as mulheres cultivam nelas mesmas as suas perfeições, enquanto a perfeição do homem é a perfeição das suas obras.

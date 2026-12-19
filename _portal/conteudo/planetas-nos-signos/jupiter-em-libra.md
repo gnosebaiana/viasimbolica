@@ -1,5 +1,3 @@
 fonte: Leitura provisória pelo método (natureza, modo, condição), a partir dos verbetes e do livro.
 ---
-Com **Júpiter em Libra**, a inteligência das coisas altas busca a justiça. Libra é o signo cardinal do Ar, o equinócio de outono, a balança: compreender, aqui, tende a ser ponderar, e a generosidade se mostra nas relações, na cortesia, na arte de conciliar.
-
-Sob **Vênus**, há benevolência, senso de equidade, gosto pela harmonia. O risco é a indecisão e a complacência de quem quer agradar a todos. A justiça dá a cada um o que é seu, e às vezes isso desagrada.
+Júpiter em Libra tem no Brasil a sua imagem perfeita: o Lula. Figura pouco escorpiana, ao contrário do que sugerem o seu Sol e o seu Mercúrio — o que nele domina é o representante, o amante: não tem vocação para mandar, mas para assumir a forma do que o partido precisa, e tem a incrível habilidade de transitar em todos os ambientes, convencionando com todo tipo de gente sem pisar no calo de ninguém. Alguém sabe citar um inimigo declarado seu? É um diplomata de primeira linha, um negociador nato — essa é a sua maior virtude, e a explicação de todo o seu sucesso político. Aí estão o dom e o limite de Libra num só exemplo: a forma que agrada a todos é uma potência — e é também, quando falta o peso próprio, o seu risco.

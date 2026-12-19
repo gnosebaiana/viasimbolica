@@ -25,3 +25,7 @@ Lê-se a Casa I por três elementos. O signo do Ascendente dá o tom da natureza
 A Casa I se entende também pela sua oposta, a **Casa VII**. Uma começa onde o Sol nasce; a outra, onde ele se põe. Os dois pontos estão sobre a mesma linha, o horizonte, e o eu se recorta contra aquilo que ele não é.
 
 Ninguém escolhe o signo que sobe no horizonte no instante em que nasce. Mas a natureza não é a biografia. Quem nasceu com Marte no Ascendente terá a vida inteira uma força que o empurra para o combate, e pode ser um briguento de bar ou um soldado, um cirurgião que corta para curar ou um pai que defende os seus. A Casa I diz com que natureza você chegou. O resto é obra da liberdade.
+
+## O ascendente e a fisionomia
+
+O ascendente — o horizonte leste ou casa I — é o que, no nosso mapa natal, simboliza, entre outras coisas, o nosso corpo, a nossa fisionomia. Isso significa dizer o seguinte: pode-se adivinhar o ascendente das pessoas por conhecer o simbolismo do ascendente. Um modo de fazer isto é saber que animais correspondem aos signos (quem tem ascendente em Áries parece um bode; quem tem ascendente em Touro tem cara de vaca; quem tem em Gêmeos, cara de macaco; e assim por diante).

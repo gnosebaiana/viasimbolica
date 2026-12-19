@@ -1,27 +1,24 @@
 titulo: Touro
 resumo: Touro é a terra que se fixa: o meio da primavera, as flores, o pasto, o prazer de fruir o que já se tem. O signo da beleza que se toca.
 figura: carregando-tortas
+imagem: A terra que se fixa
 ---
-## A terra que se fixa
+## A terra arada
 
-A terra é a imagem do sustentar: do materializar, do dar corpo, do fixar e guardar. A terra **fixa** é Touro. Quem é de Touro não busca a terra: quer fixá-la, quer simplesmente fruir e gozar daquilo que já tem, integrar o mundo a si mesmo, gastar, consumir terra.
+Para pensar em Touro, pense em terra. Mas que tipo de terra? A terra arada, hiperfértil, pronta para ser fecundada com sementes que serão gestadas dentro de si. Touro é esse receber, esse deixar-se fecundar, esse abrir-se diante de algo que penetra e inocula uma semente — o repouso, o assentamento, o jardim, a receptividade. Se Áries é a explosão vital masculina, Touro é a sua condensação feminina: a hiperfêmea do par Áries–Touro. O feminino não é uma força, mas um continente que convida ao repouso — e a mulher perfeita é o perfeito jardim: plácida, viçosa, de formas planturosas e perfeitamente imóvel.
 
-## A cena do ano
+## O mundo domado
 
-Touro é o meio da primavera no hemisfério norte. Os brotos que Áries fez irromper pela força assumem uma forma, materializam-se, fixam-se nas flores; os botões se abrem; a vida se assenta. É a época de muitas flores, de muitas cores, de beleza para admirar. Olhe um pasto no meio da primavera: tudo verde, tudo florido, tudo cheiroso. O Sol aquece, mas não queima; os pássaros cantam, as crianças brincam. Já não há o silêncio do inverno, e ainda não há o barulho do trabalho do verão.
+Não por acaso, Touro é o domicílio de Vênus, o planeta que simboliza a mulher, e a exaltação da Lua, a mulher enquanto esposa. E há aqui um simbolismo que conversa com toda a vida amorosa: a mulher tem a qualidade de ser alguém a quem o mundo é hostil. Mulheres gostam de esmeraldas, mas quase nunca são capazes de vestir a roupa de mineiro, empunhar a picareta, descer ao garimpo, extrair a pedra e trabalhá-la até que vire joia. Quando o homem dá o anel com a pedra cravada, está dizendo: você não precisa sujar as mãos — eu desço lá e pego a pedra por você. É por isso que as músicas prometem ir buscar a lua lá no céu, se ela pedir: é o gesto do mundo domado, depositado no jardim.
 
-Daí a relação de Touro com o perfume, e daí o bicho do signo: a vaca parada no pasto, comendo.
+## O gosto
 
-## O prazer de fruir
+O tipo taurino conhece o mundo pelo gosto, e aí está a sua saúde. Se você dá um chocolate a uma mulher de Touro, ela fica feliz pelo chocolate: quanto mais gostosa a experiência, maior a satisfação com a situação e com o marido que a proporcionou. Ela vai comer o chocolate — e, se você perguntar depois se ela achou que você estava de cara fechada, responderá: “que cara, amor?”. Barriga cheia, mulher feliz. Digo e repito: vão nas taurinas. (O contraste com a canceriana, que não fica feliz pelo chocolate, mas por receber o chocolate, está no verbete de [Câncer](enciclopedia/signos/cancer/).)
 
-Touro e Libra são os dois signos de Vênus, a força que atrai e concilia. Touro é Vênus voltada para dentro; Libra, voltada para fora. Pense na arquitetura: o prédio construído e belo, a estátua pronta, são de Touro; o projeto, a ideia da construção, são de Libra. Diante de um quadro, quem é de Touro quer vê-lo de perto, estar dentro da experiência; quem é de Libra quer entender como ele foi feito.
+## A carne
 
-É também por isso que se diz que Touro gosta de comer. Diante da comida, gosta da textura, da sensação de mordê-la, de mastigá-la, de engoli-la. Relaciona-se com a coisa material, com o peso, com o viço. Tudo isso é atração e conciliação, como em Vênus.
+A natureza do signo aparece na própria carne. A beleza taurina tem sempre a ver com um viço: uma beleza maciça, de formas planturosas, abauladas, de carne quase sempre macia — dá as mais belas mulheres. No ascendente, a aparência é muito suave, doce, macia: bochechas carnudas, olhos redondos e por vezes virados para cima, maçãs do rosto redondas, definidas sem saliência, como se ficassem abaixo do nariz. Muitos dos ícones femininos da Disney têm ascendente em Touro: é a aparência de princesinha.
 
-As imagens de Touro são a poltrona, a comida gostosa e bonita, a estátua, o público do teatro, o ato de comer.
+## Vênus em Touro
 
-## Touro no mapa
-
-O senhor de Touro é **Vênus**. A **Lua** se exalta aqui: há uma beleza terrena, lunar, e essa beleza é Touro. **Marte** fica em exílio: em Touro, a combatividade é lenta, mas firme, e volta-se para defender os bens materiais.
-
-No Ascendente, Touro tende para as coisas, para os bens. Enquanto Áries funda a sua força em si mesmo, Touro finca a sua nos bens, na matéria que tem à disposição. Uma casa que começa em Touro apresenta o seu assunto nesse tom de posse e de fruição; na Casa III, a da palavra, Touro dá uma fala mais lenta, de poucas palavras. Nada disso é sentença.
+**[Vênus em Touro](enciclopedia/planetas-nos-signos/venus-em-touro/)**, o posicionamento que define o signo, é a atratividade na e pela planturosidade das formas — o atrair-se pela coisa gostosa, vistosa, cheirosa, agradável, desejável. É a qualidade de desejar tudo o que é bom; o seu amadurecimento, que é desejar só as coisas boas, pertence a [Libra](enciclopedia/signos/libra/). O risco taurino é o reverso do dom: o desfrute que vira consumo raso, o querer comer, adquirir, aproveitar — a boca como medida de todas as coisas. Esse é um dos polos de um eixo que atravessa o zodíaco, o eixo oral–anal, Touro–Escorpião — e a outra ponta, a da fermentação, está em [Escorpião](enciclopedia/signos/escorpiao/).

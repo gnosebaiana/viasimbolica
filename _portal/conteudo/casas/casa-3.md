@@ -23,3 +23,7 @@ O tom da fala é indicado pelo signo da cúspide. Com Áries, fala-se com fronta
 A Casa III se entende pela sua oposta, a **Casa IX**. A III é a palavra do perto: a conversa, o recado, a viagem curta. A IX é a casa do longe: a lei, a fé, o estudo superior.
 
 Nada disso é sentença. Há quem tenha uma Casa III difícil e se torne, com trabalho, um bom escritor; há quem tenha todas as facilidades e passe a vida falando sem dizer nada.
+
+## A rotina e os caminhos curtos
+
+A casa III é a casa da rotina, dos contatos imediatos, das pequenas viagens que você faz nos seus dias (o caminho para o trabalho, o caminho para a faculdade, o caminho até a academia etc.). Então ela significa as pequenas coisas de que você precisa para a manutenção da sua vida prática: o molejo, o jogo de cintura que você precisa ter para lidar com as situações do dia a dia (o carro quebrou, e agora? desligo o registro da água e resolvo eu mesmo? chamo logo um encanador? etc.).

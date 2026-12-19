@@ -438,7 +438,10 @@ def meta_de(tipo, slug):
     return _META[(tipo, slug)]
 
 def imagem_signo(s):
-    sec = secoes(meta_de('signos', s['slug'])[1])
+    meta, corpo = meta_de('signos', s['slug'])
+    if meta.get('imagem'):
+        return meta['imagem']
+    sec = secoes(corpo)
     return sec[0] if sec else f'{s["elemento"]} {s["modo"].lower()}'
 
 def idx_signo(s):
@@ -784,6 +787,14 @@ def roda_svg(origem):
     centro = f'<circle cx="{cx}" cy="{cy}" r="{r1 - 1}" fill="#17274f"/><text x="{cx}" y="{cy - 4}" text-anchor="middle" font-family="Chillax, sans-serif" font-size="19" fill="#f2f2f2">a roda</text><text x="{cx}" y="{cy + 20}" text-anchor="middle" font-family="Chillax, sans-serif" font-size="19" fill="#f2f2f2">do ano</text>'
     return f'<svg viewBox="0 0 520 520" role="img" aria-label="A roda do ano: os doze signos e as quatro estações">{"".join(estacoes)}{"".join(partes)}{centro}</svg>'
 
+def texto_indice(nome):
+    """Texto corrido das páginas de índice: conteudo/indices/<nome>.md (vazio se não houver)."""
+    caminho = os.path.join(AQUI, 'conteudo', 'indices', nome + '.md')
+    return ler_md(caminho)[1] if os.path.exists(caminho) else ''
+
+def secao_texto(origem, corpo):
+    return f'<section class="secao"><div class="caixa verbete" style="padding-block:0"><article>{md(corpo, origem)}</article></div></section>' if corpo else ''
+
 def pagina_enciclopedia():
     origem = 'enciclopedia/'
     passos = [(origem, 'Enciclopédia')]
@@ -795,6 +806,7 @@ def pagina_enciclopedia():
     out += capa(origem, 'Enciclopédia', 'As letras do céu',
                 'Sete planetas, doze signos, doze casas, cinco aspectos. Com eles se lê qualquer mapa. Cada verbete explica uma coisa só, do que se vê no céu ao que ela significa na sua vida.',
                 'mulher-lendo')
+    out += secao_texto(origem, texto_indice('enciclopedia'))
     blocos = [
         ('planetas', 'Os sete planetas', '7', 'As forças que movem o homem, da Lua a Saturno, cada uma com o seu verbo.'),
         ('signos', 'Os doze signos', '12', 'As doze maneiras que uma força tem de ser, tiradas das estações do ano.'),
@@ -887,10 +899,12 @@ def pagina_signos():
                 'O signo não muda a força, mas dá forma ao seu ser. Os doze signos são as doze maneiras de uma força agir, e cada uma é tirada de um momento do ano.',
                 'mulheres-com-ancinhos')
     cards = ''.join(cartao_item(origem, 'signos', s, s['nome'], f'{s["elemento"]} {s["modo"].lower()} · {s["estacao"].lower()} · regido por {PLANETA[s["regente"]]["titulo"].replace("O ", "o ").replace("A ", "a ")}', s['glifo']) for s in D.SIGNOS)
+    momentos = md(texto_indice('signos-doze-momentos'), origem).replace('<p>', '<p class="intro">')
+    aviso = secao_texto(origem, texto_indice('signos-um-aviso'))
     out += f'''<section class="secao"><div class="caixa roda"><div><p class="rotulo azul">A roda do ano</p><h2>Doze momentos do ano</h2>
-<p class="intro">Cada signo é um momento das estações, na convenção do hemisfério norte, onde a astrologia nasceu: Áries abre a primavera, Câncer o verão, Libra o outono, Capricórnio o inverno. Cada estação tem três signos: o que começa, o que mantém, o que adapta.</p></div>
+<p class="intro">Cada signo é um momento das estações, na convenção do hemisfério norte, onde a astrologia nasceu: Áries abre a primavera, Câncer o verão, Libra o outono, Capricórnio o inverno. Cada estação tem três signos: o que começa, o que mantém, o que adapta.</p>{momentos}</div>
 {roda_svg(origem)}</div></section>
-<section class="secao"><div class="caixa"><p class="rotulo azul">Os doze</p><h2>Signo por signo</h2><div class="grade">{cards}</div></div></section>'''
+{aviso}<section class="secao"><div class="caixa"><p class="rotulo azul">Os doze</p><h2>Signo por signo</h2><div class="grade">{cards}</div></div></section>'''
     out += inscricao(origem)
     out += rodape(origem)
     escrever(origem, out)

@@ -1,5 +1,5 @@
 fonte: Leitura provisória pelo método (natureza, modo, condição), a partir dos verbetes e do livro.
 ---
-Com **Júpiter em Sagitário**, a inteligência das coisas altas está no seu signo. Sagitário é o signo mutável do Fogo, o fim do outono, o que a morte não toca, a flecha que sobe: o **intelecto agente** encontra aqui o seu movimento próprio, a síntese, a finalidade, a fé. Você tende a pensar grande, a ensinar, a viajar e a confiar no sentido das coisas.
+No eixo de Júpiter, que rege Sagitário, está a sua metade masculina: se a face feminina de Júpiter é Peixes, a misericórdia, a masculina é Sagitário, a justiça — a manifestação mais nobre num homem é ser perfeitamente justo, como numa mulher é ser perfeitamente misericordiosa.
 
-Em **domicílio**, Júpiter é generoso, otimista, sábio. O excesso é a pregação e a promessa maior do que a obra. A flecha mais alta ainda precisa cair em algum lugar, e o lugar é o da vida que se vive.
+Júpiter em Sagitário na [casa 12](enciclopedia/casas/casa-12/) leva a liberdade ao seu caso-limite: a vontade de permanecer livre de tudo, de viver uma vida sem limites — entendendo-se por “limite” qualquer coisa que implique um compromisso, um “você disse que faria, agora terá de fazer”. É o desejo de ser livre até da necessidade de decidir: não basta poder escolher — é preciso poder escolher se escolhe. Há quem ache o máximo viver assim, como os que resolvem mudar de país do nada; para o temperamento oposto, isso é a morte.

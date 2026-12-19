@@ -1,25 +1,24 @@
 titulo: Virgem
 resumo: Virgem é a terra que se aperfeiçoa: o fim do verão, a ceifa, o tempo de separar, contar e guardar o que se produziu. O signo da medida.
 figura: velho-fiando
+imagem: A terra que se aperfeiçoa
 ---
-## A terra que se aperfeiçoa
+## A contagem dos grãos
 
-A terra é a imagem do sustentar: do materializar, do dar corpo, do fixar e guardar. A terra **mutável** é Virgem: mudar a terra, adaptá-la, aperfeiçoá-la.
+Virgem é o signo do momento do ano em que acontece a contagem dos grãos — coisas pequenininhas e numerosas, que exigem atenção e exatidão na contagem. É o fim do verão: a colheita feita, o celeiro a encher, o inverno no horizonte — e a inteligência posta a serviço de separar, medir e conservar. Mercúrio, que rege Gêmeos de dia, rege Virgem à noite; e a faceta noturna de Mercúrio é exatamente Virgem.
 
-## A cena do ano
+## O pica-pau introvertido
 
-Virgem é o fim do verão no hemisfério norte. Produzido o que havia a produzir, é o tempo em que se separa, se categoriza, se analisa, e a atenção se volta para os dados materiais daquilo que se produziu. É o tempo de ceifar e de guardar o que se colheu.
+Para entender o tipo, imagine a mesma inteligência móbil do geminiano — a que busca conhecer tudo sob vários aspectos —, só que introvertida: um pica-pau introvertido. Ele tem a mesmíssima astúcia do pica-pau, mas essa esperteza está disciplinada por uma série de costumes adquiridos. Em vez de buscar conhecer o máximo de formas possível, o virginiano busca conhecer ao máximo as formas que já conhece: todos os aspectos da mesma coisa, em vez de todas as coisas por um mesmo aspecto. É a diferença entre quem se interessa por futebol e quer saber os fatos mais interessantes de todos os times — e quem quer saber todos os fatos de um ou dois times.
 
-Pense no homem do campo no fim do verão. O calor está indo embora; a terra fértil, que deu frutos aos montes, já deu tudo o que tinha para dar. Não dá mais filhos: está virgem. Daí em diante será preciso viver do que já se produziu, e então é hora de recolher tudo e de separar com exatidão o que se vai vender, o que se vai armazenar, o que se vai dar ao gado. Daí a fama de Virgem, de metódico e calculista.
+## O olho virginiano
 
-## Mercúrio voltado para dentro
-
-Gêmeos e Virgem são os dois signos de Mercúrio, e ambos são mutáveis. Gêmeos é Mercúrio para fora, para o mundo; Virgem é Mercúrio dentro de casa: o mesmo movimento da inteligência, voltado para dentro. Desde Câncer o Sol vem perdendo força, e em Virgem já se percebe que o dia encurta e o tempo esfria. Quem é de Virgem costuma ter uma vida ativa um pouco pobre, mas uma inteligência que a supera: volta-se para a razão, para o que lhe interessa conhecer. Por isso costuma gostar das coisas pequenas, e não é raro que seja colecionador.
-
-As imagens de Virgem são o relógio, a calculadora, o computador, os aparelhos de medição em geral, o castor e a administração: tudo o que vem do engenho humano de separar e de construir.
+A literatura dá o espécime perfeito do tipo. No primeiro contato com Lióvin, Tolstói o mostra em silêncio, olhando “para as mãos do elefante Grinévitch”, para os dedos finos e brancos, para “aquelas unhas amarelas compridas e curvadas nas pontas”. Lióvin — Sol e Mercúrio em Virgem, como o próprio Tolstói — não repara no cargo nem na conversa: vê, nos dez dedos das duas mãos de um homem, o atestado de que aquele homem não trabalha com as mãos. O olho virginiano é este: o detalhe minúsculo que carrega o juízo inteiro. Um aluno meu resumiu o vício correspondente com perfeição: o virginiano é intra-objetual — mergulha para dentro do objeto, com suas mil categorias e distinções —, enquanto o pisciano é supra-objetual; por isso o primeiro tende ao ceticismo e o segundo ao misticismo. E há a imagem onírica do fracasso virginiano, que vale como advertência: o homem que não progride por passar a vida de quatro, agarrado à sua porção de terra, com medo de cair — enquanto os outros atravessam andando o mesmo telhado.
 
 ## Virgem no mapa
 
-O senhor de Virgem é **Mercúrio**, que aqui está em casa e também exaltado. **Vênus**, que une, cai em Virgem, signo que separa; e **Júpiter**, que expande, fica em exílio.
+Nos planetas, o ponto doloroso é o do amor. **[Vênus em Virgem](enciclopedia/planetas-nos-signos/venus-em-virgem/)** é uma Vênus ruim mesmo: aplique ao amor tudo o que se disse acima e veja o desastre. O virginiano não sabe se apaixonar arrebatadoramente, dando-se ao outro num ato abnegado de abandonar-se no amor — e quem, em sã consciência, se abandonaria a um amor sabendo que o inverno está chegando? Vênus é sobre isto: dar-se ao outro num ato amoroso de autoabnegação em que você diminui enquanto o outro cresce. Em Virgem, não se pode simplesmente estar apaixonado: é preciso calcular, separar, dividir, delimitar, racionar, vender, comprar, preservar. Vênus em Virgem é o cálculo no amor. O caminho de melhora começa por entender que se tende a lidar com o amor como se lida com um contrato, exigindo garantias — fonte certa de frustração, porque o amor não funciona como funcionam os negócios. É preciso aprender a arriscar.
 
-No Ascendente, Virgem se volta para as coisas, mas não para consumi-las: para transformá-las, alterá-las, aperfeiçoá-las. Dá o organizador e o disciplinador, o aperfeiçoador nato, o cumpridor de tarefas, o reparador daquilo que está incompleto. Uma casa que começa em Virgem apresenta o seu assunto nesse tom de cuidado, de medida e de ordem. Tudo isso diz para onde a força pende; não diz o que você fará com ela.
+## O dom virginiano
+
+Mas o dom virginiano, bem usado, é um serviço que nenhum outro signo presta tão bem — inclusive aos sonhadores. Sempre que se estiver sonhando com uma grande coisa, o remédio é virginianizar: quebrar a grande realização em pequenos passos simples e pô-los num papel — atenção: não vale pensar as tarefas, é preciso escrevê-las. O que no amor é cálculo indevido, no trabalho é exatidão que salva; a peneira que seca a paixão é a mesma que garante o celeiro cheio. Graças a Deus sou virginiano.

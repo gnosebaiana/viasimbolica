@@ -23,3 +23,13 @@ E os planetas dentro da casa são as forças que agem no mundo material. Com Sat
 A Casa II se entende pela sua oposta, a **Casa VIII**: se a II é o que é meu, a VIII é o que é dos outros.
 
 O mapa não diz que o mundo é hostil para ninguém; diz por onde a amizade com o mundo custa mais. Quem recebeu uma relação difícil com a matéria pode tornar-se o ávido que agarra, ou quem aprendeu, devagar e com custo, que o mundo é bom, e que dá. Quem recebeu uma relação fácil pode desperdiçá-la. O que cada um faz com ela é obra da liberdade.
+
+## A situação dada
+
+A casa II, a casa de Touro, representa o deleite de uma situação dada, materializada, feita e estável. É, por exemplo, você, depois de ter recebido o 13º, decidindo se passa as férias em Angra dos Reis ou em Acapulco.
+
+## Exemplos
+
+[Sagitário](enciclopedia/signos/sagitario/) na casa 2 dá otimismo para lidar com os bens materiais, independência do espírito em relação à matéria, magnanimidade no dar — filantropia, caridade.
+
+[Saturno em Aquário](enciclopedia/planetas-nos-signos/saturno-em-aquario/) na casa 2 mostra o regente aplicado à matéria: ganhos lentos e constantes, probidade ao lidar com dinheiro, boa capacidade de planejar a própria vida material.

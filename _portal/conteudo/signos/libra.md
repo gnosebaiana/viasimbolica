@@ -1,27 +1,18 @@
 titulo: Libra
 resumo: Libra é o ar que vai até o outro: o equinócio de outono, os dias e as noites iguais, o tempo de pesar o que se fez. O signo da balança e do acordo.
 figura: cambista-e-mulher
+imagem: O ar que começa a relação
 ---
-## O ar que começa a relação
+## As duas Vênus
 
-O ar é o princípio de relação. Quando é **cardinal**, é começar a relação, ir até o outro: o ímpeto de falar, de dialogar, de acordar, de combinar. É Libra.
+A diferença entre as duas Vênus — a de Touro e a de Libra — é uma diferença de maturidade. Touro é a atratividade na e pela planturosidade das formas, o atrair-se pela coisa gostosa, vistosa, cheirosa, agradável, desejável. Libra é esse mesmo interesse, mas já amadurecido: é a medição do próprio prazer e a busca de uma perfeição comparativa — em relação a uma medida x, a quantidade y deve ser justa. **[Vênus em Touro](enciclopedia/planetas-nos-signos/venus-em-touro/)** é a qualidade de desejar tudo o que é bom; **[Vênus em Libra](enciclopedia/planetas-nos-signos/venus-em-libra/)** é a qualidade de desejar só as coisas boas, com o critério de bondade aplicando-se inclusive ao próprio desejo. Libra é o equinócio de outono: o dia e a noite postos na balança, o gosto que virou juízo.
 
-## A cena do ano
+## A gente que embeleza
 
-Há dois momentos do ano em que os dias e as noites têm a mesma duração. São os equinócios, e o nome diz isso mesmo: noites iguais. Um abre a primavera, em Áries; o outro abre o outono no hemisfério norte, em Libra. Daí a balança. Mas, a partir de Libra, as noites começam a ganhar dos dias, e a noite é símbolo do que é interior.
-
-O outono é um tempo de declínio e de preparação para o inverno; de meditação, sobretudo, sobre o que se fez no tempo da atividade. Libra, signo de ar, do pensamento e da palavra, tem a qualidade do acerto de contas: pesa-se o que foi feito até então.
-
-## A balança
-
-Touro e Libra são os dois signos de Vênus. Touro é a beleza terrena, a que se toca; Libra é a beleza que se pensa e se idealiza. Se o prédio pronto é de Touro, o projeto é de Libra: a capacidade de criação artística, e não a obra de arte. Diante de um quadro, quem é de Libra quer entender como foi feito, o que há por trás dele; quer estar acima da experiência, examinando-a nos seus limites e nas suas proporções.
-
-Na balança, as duas coisas ficam uma de frente para a outra: ou porque são opostas, ou porque se completam. Por isso Libra é o signo do casamento, e a Casa VII, a do casamento e dos relacionamentos, é a casa de Libra.
-
-As imagens de Libra são o casamento, a balança, o pavão, o diplomata, o representante, o apaziguador. Repare que nada disso se toca: não se pode sentar no casamento, nem comer a balança. Tudo em Libra é mais etéreo.
+O signo dá gente bonita — os tipos de estatura mediana e bem proporcionais, de quem se diz terem a maior beleza física, a beleza da Vênus de Milo — e dá, mais ainda, gente que embeleza. O retrato da mulher com ascendente em Libra é um programa inteiro de feminilidade: que seja naturalmente bonita e que, para além disso, queira estar sempre bonita, bem composta, cheirosa; que esse querer não seja um movimento de vaidade, de atrair olhares sobre si, mas um gesto de amor aos outros — que enxergue a própria beleza como um ato de caridade e de entrega; que saiba abnegar-se, sacrificando a própria felicidade em prol da felicidade do outro; que seja dada às artes; que fale bem e goste de expressar-se com graça; que não seja dada aos excessos, mas naturalmente comedida; que tenha uma leveza no olhar, no mover-se, no tocar e no falar; que seja uma mediadora de conflitos e saiba sempre o que falar para agradar; que seja amigável, amável — uma parceira.
 
 ## Libra no mapa
 
-O senhor de Libra é **Vênus**. Aqui **Saturno**, o mais distante e o mais intelectual dos planetas, se exalta; o **Sol** cai; e **Marte** fica em exílio. Marte em Libra é um guerreiro que age com delicadeza: mesmo quando deveria esbravejar, tende a preocupar-se com o modo como aquilo vai sair, com as repercussões que a ação terá.
+A **[Lua em Libra](enciclopedia/planetas-nos-signos/lua-em-libra/)** dá ao nativo uma sensibilidade feminina e faz da mulher o tipo ideal da esposa: a colaboradora, a companheira — a que tem uma capacidade infinita de se dar, se doar, se anular, assumindo perfeitamente a forma do cônjuge numa postura abnegada de quem reconhece a própria imagem na pessoa do outro. Dá também uma alma refinada, de alguém cuja vida, em grande parte, se define por uma busca incessante de tons harmônicos — Chopin tinha a Lua em Libra — e um interesse por arte, música e coisas belas em geral. No temperamento, a posição deveria dar alguém pacífico, conciliador, com facilidade para sempre ouvir o outro lado: a pessoa que, quando ouve que fulano fez tal coisa, em vez de ir brigar em polvorosa, vai até ele e diz “olha, eu ouvi isso e fiquei muito decepcionada; mas não quero fazer nada sem ouvir o seu lado — o que aconteceu?”; a pessoa que só toma partido quando tem certeza do lado certo da história.
 
-No Ascendente, Libra troca a relação pessoal pela relação social: o acordo, a sociedade, o pareamento. Uma casa que começa em Libra apresenta o seu assunto nesse tom de acordo e de medida. Isso é inclinação; a escolha continua sendo sua.
+Já **[Júpiter em Libra](enciclopedia/planetas-nos-signos/jupiter-em-libra/)** tem no Brasil a sua imagem perfeita: o Lula. Figura pouco escorpiana, ao contrário do que sugerem o seu Sol e o seu Mercúrio — o que nele domina é o representante, o amante: não tem vocação para mandar, mas para assumir a forma do que o partido precisa, e tem a incrível habilidade de transitar em todos os ambientes, convencionando com todo tipo de gente sem pisar no calo de ninguém. Alguém sabe citar um inimigo declarado seu? É um diplomata de primeira linha, um negociador nato — essa é a sua maior virtude, e a explicação de todo o seu sucesso político. Aí estão o dom e o limite de Libra num só exemplo: a forma que agrada a todos é uma potência — e é também, quando falta o peso próprio, o seu risco. Resta lembrar o que se diz em [Câncer](enciclopedia/signos/cancer/): **[Marte em Libra](enciclopedia/planetas-nos-signos/marte-em-libra/)** disputa com [Marte em Câncer](enciclopedia/planetas-nos-signos/marte-em-cancer/) o posto de pior Marte possível — a força de combate posta justamente no signo que não quer combater.

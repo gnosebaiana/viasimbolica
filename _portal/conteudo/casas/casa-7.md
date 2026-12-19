@@ -21,3 +21,11 @@ O signo da cúspide dá o tom das relações de um a um: do casamento, das socie
 A Casa VII se entende pela sua oposta, a **Casa I**. As duas estão sobre a mesma linha, o horizonte, cada uma numa ponta: a I é o sujeito antes da relação; a VII é o encontro.
 
 Nada disso é sentença. O encontro depende também de quem chega a ele.
+
+## Exemplos
+
+O [Sol em Gêmeos](enciclopedia/planetas-nos-signos/sol-em-gemeos/) na casa 7 pede que se desenvolva a linguagem no mais alto grau e que se a ponha a serviço de um arranjo social, de uma parceria ou de parcerias em que se está sempre numa altercação bilateral: ora compreende-se, ora é-se compreendido; ora influencia-se, ora é-se influenciado. É dominar a dança da vida social pelo domínio da palavra — dizer a coisa certa, na hora certa, à pessoa certa, incorporando, para cada um, a persona adequada ao trato.
+
+[Júpiter na casa 7](enciclopedia/planetas-nas-casas/jupiter-na-casa-7/) dá uma tendência natural a ter contratos e associações afortunadas: tendência a ajudar clientes, saber negociar com eles, beneficiá-los com o seu trabalho e se beneficiar pelo contrato deles etc.
+
+Se uma mulher tem [Sagitário](enciclopedia/signos/sagitario/) na casa 7, o que ela espera de um homem são justamente os valores sagitarianos: que ele seja um agente de expansão nos horizontes dela, alguém “fora da caixa” que a tire da rotina-prisão e lhe mostre o mundo.

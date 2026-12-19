@@ -27,3 +27,7 @@ Na ordem das idades, quando o homem, de tanto batalhar, constrói alguma coisa, 
 Júpiter está em casa em **Sagitário** e em **Peixes**. Exalta-se em **Câncer**, fica em exílio em **Gêmeos** e em **Virgem** e em queda em **Capricórnio**. É uma força do dia, a maior das duas benéficas, e alegra-se na **Casa XI**.
 
 No seu mapa, Júpiter mostra onde você tende a ver mais longe e a dar de si, e onde as coisas tendem a crescer. Benéfico não quer dizer garantido: um Júpiter fraco de dignidade ainda é Júpiter, mas dá com menos facilidade. Como sempre, o céu inclina, e é você quem responde.
+
+## As duas faces de Júpiter
+
+[Peixes](enciclopedia/signos/peixes/) é o domicílio noturno de Júpiter, o planeta que rege os valores de expansividade, nobreza e abundância. Se a face feminina de Júpiter é Peixes, a misericórdia, a masculina é [Sagitário](enciclopedia/signos/sagitario/), a justiça — a manifestação mais nobre num homem é ser perfeitamente justo, como numa mulher é ser perfeitamente misericordiosa.

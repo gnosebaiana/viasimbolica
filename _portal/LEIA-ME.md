@@ -16,6 +16,7 @@ O portal é gerado por `build.py` a partir de arquivos de texto. Para mudar uma 
 | Carta inteira | `conteudo/cartas/<n>.md` | `/correspondencias/<n>-<slug>/` |
 | Termo do glossário | `conteudo/glossario/<slug>.md` | `/enciclopedia/glossario/<slug>/` |
 | Autor | `conteudo/autores/<slug>.md` | `/biblioteca/autores/<slug>/` |
+| Texto das páginas de índice | `conteudo/indices/<nome>.md` (`enciclopedia`, `signos-doze-momentos`, `signos-um-aviso`) | `/enciclopedia/`, `/enciclopedia/signos/` |
 
 O que não é texto corrido fica em `dados.py`: os sete planetas, os doze signos, as casas, os aspectos, as dignidades, as cartas (título e primeira frase), as aulas (vídeos do YouTube), a biblioteca (obras, livros e sumários), os autores, a lista do glossário e os produtos.
 
@@ -41,7 +42,7 @@ Os 168 cruzamentos ainda não têm arquivo. Enquanto não têm, o gerador monta 
 No site de verdade (`python3 build.py site`), as páginas em esqueleto saem com `noindex` e ficam fora do `sitemap.xml` e da busca, até serem escritas.
 
 Duas dependências do esqueleto, para não quebrar sem querer:
-- o título da primeira seção de cada signo vira a imagem do signo nos cruzamentos ("no modo do fogo que começa");
+- a imagem do signo nos cruzamentos ("no modo do fogo que começa") vem do campo `imagem:` do cabeçalho do signo; sem ele, do título da primeira seção;
 - o `resumo` de cada planeta, signo e casa vira o primeiro parágrafo dos cruzamentos.
 
 ## O glossário

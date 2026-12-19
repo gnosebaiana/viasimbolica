@@ -21,3 +21,7 @@ O signo da cúspide dá o tom das amizades e dos grupos; o senhor da XI, onde es
 A Casa XI se entende pela sua oposta, a **Casa V**. A V é a vontade e a realização para si mesmo; a XI, a integração no grupo.
 
 O céu inclina. Quem faz e guarda os amigos é você.
+
+## O Grupo
+
+[Aquário](enciclopedia/signos/aquario/) simboliza o deslocamento do ser, da vontade do Eu — Leão, casa V — para o Grupo, o Grande Rio — Aquário, casa XI.

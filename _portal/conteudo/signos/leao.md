@@ -1,27 +1,34 @@
 titulo: Leão
 resumo: Leão é o fogo que se mantém: o meio do verão, o Sol do meio-dia, a plenitude do fruto. O signo do Sol, que governa e dá a luz.
 figura: rei-cambises
+imagem: O fogo que se mantém
 ---
-## O fogo que se mantém
+## O Sol
 
-O fogo é a imagem da ação. Quando a tendência a agir é não a de começar, mas a de fixar, continuar, permanecer, tem-se Leão, o fogo **fixo**: a ação que estabiliza, que governa, que administra. Áries começa muito depressa, e desiste também depressa; Leão mantém a coisa queimando.
+O Sol se levanta todos os dias e traz consigo o dia — a luz e o calor. Com a luz, habilita-nos a visão, permitindo-nos diferenciar os objetos, de modo que podemos fazer deles reto julgamento. Com o calor, possibilita que a vida aconteça — porque viver é continuar queimando. Todos os dias o Sol nasce, culmina, cai e morre, e será assim até o último dia: ele continuará nos dando a possibilidade de enxergar e de viver. Não há nada, absolutamente nada, que possamos fazer para retribuir o bem que o Sol nos faz — mas ele não se importa com isso. Esse é o signo: Leão é o fogo fixo, o Sol do verão pleno, a fonte que não cessa.
 
-## A cena do ano
+## A humildade leonina
 
-Leão é o meio do verão no hemisfério norte. O elemento se fixa no auge do calor e na materialização dos frutos; o que Câncer foi buscar no mundo adquire agora a sua maturidade, a sua plenitude. Leão é a época em que a natureza dá frutos. Na comparação com o dia, o Sol de Áries é o que nasce no horizonte; o de Leão é o Sol do meio-dia, no máximo do vigor.
+Disso decorre a resposta à velha questão da humildade leonina. A pequenez, a simplicidade hodierna, a singeleza dos homens comuns não será uma opção para o leonino — e ele cedo se dá conta disso. Que não se perca, portanto, um segundo sequer na tentativa de “tornar-se mais humilde”: deve-se ser, como o Sol, uma fonte de luz e calor que não cessa de queimar — e que não requer quaisquer reconhecimentos. Isso é tudo.
 
-## O centro
+## A realeza em cada nível
 
-Toda a astrologia é um discurso sobre o caminho que o Sol faz no céu, e Leão é o signo do Sol. Quem é de Leão acaba ocupando o centro, até quando não quer: se se esconde, o esconder-se vira assunto.
+A ideia do simbolismo é a de que há diversos níveis cosmológicos diferentes (vegetal, animal, societal, astrológico, angélico etc.) e de que esses níveis cosmológicos são coproporcionais. Por “encaixar os círculos uns nos outros”, você consegue achar a correspondência simbólica entre os entes. Por exemplo: se pensarmos na realeza e tentarmos “achar a realeza” em cada nível cosmológico, chegaremos à correspondência trigo–leão–rei–sol–anjo. Ou seja: há uma relação simbólica entre o leão e o Sol porque cada um deles, no seu nível cosmológico (animal e astrológico), está alçado pelo mesmo princípio: a magnanimidade.
 
-A Lua é como a mãe, que nutre e cuida; o Sol é como o pai que pega o filho que a mãe criou e o põe no mundo. Leão leva quem está em volta à sua maturidade: é o chefe que diz ao outro "vou dar a você o que você precisa para entregar o resultado".
+## O Rei
 
-Pense no próprio Sol. Os planetas só aparecem no céu porque ele lhes empresta a luz; sem ele não haveria dia, as plantas não cresceriam, e nós mesmos ficaríamos débeis. E ele se levanta todos os dias, nunca falha, e não cobra nada em troca do que dá. É o melhor tipo de Leão: o que faz pelos outros e não exige que o esforço seja reconhecido. O problema é o Leão que não chega a ser astro: com toda a sua capacidade de realizar, acha que o mundo gira em torno dele, que o que aconteceu aconteceu por causa dele, e que quem foi ajudado lhe deve gratidão de joelhos.
+O poder leonino é o poder do Rei. O Rei decide — quero que construam aqui um palácio — e todos cumprem: a passagem entre a vontade do Rei e a ação do súdito é imediata, direta, explícita. Na tríplice superioridade do fogo, a do governante é vertical e imanente: ele não destrói com as mãos, como o lutador, mas é ainda mais perigoso sem mover um dedo — e, para o Putin, só pode haver um Putin; outro sol no céu é inadmissível. O mau Leão é exatamente o tirano. No esquema duodenário dos signos, porém, Leão aparece como muitas crianças reunidas numa noite estrelada — os valores da [casa V](enciclopedia/casas/casa-5/): a festividade, a fertilidade, a geração de abundância no mundo; e não há obra maior que gerar uma vida.
 
-As imagens de Leão são o Sol, o leão, que é o rei dos animais, o rei, o mel, o ouro, o âmbar, o dourado, a capital da cidade.
+## O olhar
+
+Essa força dominada se vê no rosto. Existe uma constante no olhar leonino: o aspecto de quem parece ameaçar com o olhar. Não se trata de uma ameaça incisiva, agressiva, pronunciada — essas são características do olhar ariano —, mas de uma força que se impõe não por quão destrutiva pode ser, e sim pelo estrago que pode causar pelo seu domínio e disciplina interior. É a diferença entre encarar o Mike Tyson, que pode explodir e quebrar a sua cara, e encarar o Putin que, sem mover o dedo, ainda é perigoso a quilômetros de distância. Outro caso claro dessa fisionomia que prenúncia um poder dominado é o Al Pacino — e, a meu ver, foi por isso ele, entre os irmãos, o melhor para assumir o posto de Padrinho: o aspecto leonino é justamente o aspecto de poderoso chefão.
 
 ## Leão no mapa
 
-O senhor de Leão é o **Sol**, que rege só este signo, como a Lua só rege Câncer. **Saturno**, senhor de Aquário, o signo oposto, fica aqui em exílio.
+Os Corleone, aliás, dão a melhor lição sobre **[Júpiter em Leão](enciclopedia/planetas-nos-signos/jupiter-em-leao/)**. O grande drama da família é que Vito percebe que está ficando velho, que Sonny é desequilibrado, Fredo é covarde e Michael não o obedece. Vito é o leonino perfeito porque determina a ação de todos à sua volta sem os humilhar, sem os oprimir, sem os desrespeitar. O que faz de Júpiter em Leão um posicionamento tão poderoso é que a nobreza jupiterina humaniza a ferocidade leonina: tem-se o bônus — a magnificência, a caridade, a munificência — sem o ônus da presença abrasiva do homem que não domina a própria fome de poder. Sonny não sabe ser assim porque desrespeita a vontade e a liberdade dos seus; Fredo, porque não tem coragem de agir por si. Michael herda o trono exatamente porque é, como o pai, um leonino bem dignificado — mas, se Vito é como Júpiter em Leão, Michael é como o Sol em Leão.
 
-No Ascendente, Leão tem uma dinâmica parecida com a de Áries, só que o agir e o batalhar se fazem por meio dos outros: quer provar o seu poder diante dos outros, diante do mundo. Uma casa que começa em Leão apresenta o seu assunto nesse tom régio; na Casa III, a da palavra, Leão dá uma fala com autoridade. A que essa força vai servir, se a si mesma ou aos outros, o céu não diz.
+Dois outros posicionamentos completam o quadro. O **[Sol em Leão na casa 12](enciclopedia/planetas-nas-casas/sol-na-casa-12/)** dá alta capacidade de realização — mas que fica oculta, fora dos holofotes. A vida não será uma sucessão de acontecimentos lineares e inteligíveis, racionalizáveis, mas um fluxo inconstante e impreciso, quase incognoscível, pelo qual se navega sem dominar as rédeas; daí nasce um gosto natural pelo oculto, um prazer em desvendar o que está coberto e trazer à tona o que está enterrado — boa disposição para a psicóloga, a psiquiatra, a astróloga: mexer com o que está debaixo dos panos é como respirar.
+
+Já a mulher com **[Vênus](enciclopedia/planetas-nos-signos/venus-em-leao/) e [Marte em Leão](enciclopedia/planetas-nos-signos/marte-em-leao/)** tende a ver um certo glamour no sofrimento, no sacrifício, especialmente nas matérias amorosas. A disposição não é necessariamente ruim: vem com uma grande capacidade de suportar humilhações, provações, contrariedades. O problema é que, num relacionamento fadado ao fracasso, ela não tende a terminar porque está sofrendo, mas a pensar que, se terminar na primeira crise, estará sendo fraca — e então aguenta, convencida de que ser nobre é suportar a dor e seguir. Maus homens poderão usar isso para levá-la ao limite da degradação. Ela não precisa perder a disposição ao sacrifício — precisa aprender a escolher as coisas pelas quais vale a pena sacrificar-se. E tem, para isso, um instinto natural de nobreza que acusa quem vale e quem não vale a pena: que não deixe, de jeito algum, de ouvir essa voz interior.
+
+Resta o símbolo do planeta exilado no signo: [Saturno em Leão](enciclopedia/planetas-nos-signos/saturno-em-leao/) é o rei (Sol) velho (Saturno) — a realeza alcançada quando já não se pode gastá-la. E resta a imagem que resume o amor leonino, tomada do tarô: a Força — o leão, potência destrutiva, que se deixa domar docilmente por uma virgem.
