@@ -101,7 +101,8 @@ Ele faz a curadoria depois. Meta: os 204 verbetes, em várias sessões; os 36 de
   cartas, no mapa do portal e na janela de contato. 304 páginas.
 - WhatsApp continua obrigatório na lista da Escola (decisão do Guiga, 19/12: faz parte da comunicação).
   O aviso da lista e a página dizem que o contato é por e-mail e pelo WhatsApp.
-- Em aberto: prazos propostos (contato sem compra até 2 anos; resposta em 15 dias), CNPJ ou e-mail de contato.
+- Prazos aprovados pelo Guiga (19/12): contato sem compra fica até 2 anos; pedidos sobre dados respondidos em 15 dias.
+- Em aberto: CNPJ ou e-mail de contato.
   Se o pixel da Meta for carregado, mudar a página antes e pedir licença (banner).
 
 ## A fazer (lista completa, 19/12)
