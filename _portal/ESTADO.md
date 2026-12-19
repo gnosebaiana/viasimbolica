@@ -96,9 +96,29 @@ Ele faz a curadoria depois. Meta: os 204 verbetes, em várias sessões; os 36 de
 - Varredura: no site, nenhuma página em esqueleto (só a busca fica fora do índice); "Ainda em nenhum" e "vão entrar"
   saíram; links internos conferidos (0 quebrados).
 
-## A fazer (sessões seguintes)
-- Revisão do Guiga nos textos provisórios (cruzamentos, biografias, introduções, Tetrabiblos I, 1).
-- Conferir a ordem dos livros da Antologia e da Mathesis antes de dar resumo a cada um.
-- Conferir as 3 definições marcadas no glossário.
-- Decisões a pedir: publicar cartas inteiras? vídeo "Se você é PRETO" e Terceira Via 1-4 (fora); apagar o esboço
-  antigo e a prévia privada.
+## A fazer (lista completa, 19/12)
+Decisões do Guiga:
+- Rever os textos provisórios (36 de base, 168 cruzamentos, biografias, introduções, Tetrabiblos I, 1) e fazer a curadoria.
+- Publicar as cartas inteiras? (hoje só a nº 5; das outras, o começo).
+- Vídeo "Se você é PRETO" e Terceira Via 1 a 4: ficaram fora das aulas, esperando decisão.
+- Aprovar as três figuras novas para o catálogo do acervo (mae-com-bebe, pai-com-filho, rei-cambises).
+- Questões em aberto da doutrina, fora de propósito: signo → faculdade; camadas × idades de Ptolomeu; virtudes e
+  vícios por planeta; Locke/Hoppe; Reich/Lowen.
+- Apagar a prévia privada e o esboço antigo? (perguntado duas vezes, sem resposta).
+Conferir:
+- Tetrabiblos I, 1 contra a edição crítica.
+- Glossário: peregrino, sucedente, cadente; o nome "signo afim".
+- Ordem dos livros da Antologia e da Mathesis, antes de dar resumo a cada livro.
+Fazer:
+- Traduções capítulo por capítulo (1 de 61 no Tetrabiblos; nenhuma nas outras cinco obras).
+- Páginas de venda para onde A casa leva (mapa-natal, sinastria, mapa-infantil) ainda no roxo antigo: passar para
+  a identidade nova.
+- Depoimentos de clientes em A casa (pedido antigo dele para o site).
+- Seções que ele pensou para o portal e ainda não existem: psicologia, antropologia, cosmologia, filosofia (hoje só
+  no glossário). Literatura e simbolismo ficam com a Escola (decisão de 14/12).
+- Interações no estilo da página A Grande Obra (referência dele para o site, 13/12) e mais páginas interativas como
+  a esfera das casas.
+- Rotina semanal: cada carta, vídeo e aula nova entra no portal.
+- Ir ao ar quando ele mandar (ver "De volta ao site antigo"); conferir o formulário e os redirecionamentos no ar;
+  registrar o sitemap no Google.
+- À parte: a Vercel pede verificação em duas etapas na conta até 20/01/2027 (é ele quem ativa).
