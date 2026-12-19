@@ -187,7 +187,7 @@ def rodape(origem):
              ('enciclopedia/casas/', 'As doze casas'), ('enciclopedia/aspectos/', 'Os cinco aspectos'), ('enciclopedia/glossario/', 'Glossário'), ('biblioteca/', 'Biblioteca'), ('biblioteca/autores/', 'Autores'),
              ('enciclopedia/planetas-nos-signos/', 'Planetas nos signos'), ('enciclopedia/planetas-nas-casas/', 'Planetas nas casas'),
              (CARTAS, 'Correspondências'), ('aulas/', 'Aulas'), ('a-casa/', 'A casa'), ('sobre/', 'Sobre a Via Simbólica'),
-             ('busca/', 'Busca'), ('mapa-do-site/', 'Mapa do portal')]
+             ('busca/', 'Busca'), ('mapa-do-site/', 'Mapa do portal'), ('privacidade/', 'Privacidade')]
     nav = ''.join(f'<a href="{link(origem, d)}">{n}</a>' for d, n in itens)
     return f'''</main>
 <footer class="rodape"><div class="caixa">
@@ -243,7 +243,7 @@ def inscricao(origem, titulo='Uma carta por dia, no seu e-mail', texto=None, bot
 <label class="isca" aria-hidden="true">Não preencha<input name="site" type="text" tabindex="-1" autocomplete="off"></label>
 <p class="erro" role="alert"></p>
 <button class="botao {cls}" type="submit">Quero receber as cartas</button>
-<p class="nota-form">Gratuito. Uso o seu e-mail para mandar as cartas e, de vez em quando, contar de um serviço da Via Simbólica. Para sair, responda a qualquer carta com a palavra “sair”.</p>
+<p class="nota-form">Gratuito. Uso o seu e-mail para mandar as cartas e, de vez em quando, contar de um serviço da Via Simbólica. Para sair, responda a qualquer carta com a palavra “sair”. <a href="{link(origem, 'privacidade/')}">Privacidade</a>.</p>
 </form>
 <div class="feito" role="status"><h3>Inscrição recebida</h3>
 <p>Pronto, <span data-nome></span>. As cartas vão para <span data-email></span>, com o remetente Via Simbólica. A sua primeira chega em até um dia.</p>
@@ -1164,6 +1164,72 @@ def pagina_sobre():
     out += rodape(origem)
     escrever(origem, out)
 
+def pagina_privacidade():
+    origem = 'privacidade/'
+    passos = [(origem, 'Privacidade')]
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'WebPage', 'name': 'Política de privacidade', 'url': DOMINIO + '/' + origem, 'inLanguage': 'pt-BR', 'publisher': EDITORA, 'dateModified': '2026-12-19'},
+        ld_trilha(passos)]}
+    out = cabeca(origem, 'Política de privacidade · Via Simbólica', 'Que dados a Via Simbólica recebe pelo site, para que servem, onde ficam e como você pede para ver, corrigir ou apagar.', ld) + topo(origem)
+    out += trilha(origem, passos)
+    out += capa(origem, 'Política de privacidade', 'O que fazemos com os seus dados',
+                'Pedimos pouco, e só o que serve para responder a você, mandar as cartas ou fazer o seu mapa. Aqui está cada coisa, para que serve, onde fica e como você pede para ver, corrigir ou apagar.', 'ourives')
+    zap = 'https://wa.me/557192469207'
+    # Escrita a partir do que o site coleta em 19/12/2026. Formulário novo, pixel ou estatística: mude esta página antes, e a data.
+    out += f'''<div class="caixa verbete"><article>
+<h2 id="quem-cuida">Quem cuida dos dados</h2>
+<p>A Via Simbólica, de <strong>Guilherme Santana</strong>, astrólogo. É ele quem decide o que se faz com os dados recebidos por este site e quem responde pelos pedidos sobre eles: o controlador e o encarregado, nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018).</p>
+
+<h2 id="o-que-pedimos">O que pedimos, e para quê</h2>
+<h3>Correspondências, as cartas diárias</h3>
+<p>Seu <strong>nome</strong> e seu <strong>e-mail</strong>, e de onde você chegou à página (um link, uma campanha ou o endereço direto). Servem para mandar as cartas e, de vez em quando, contar de um serviço da Via Simbólica. A base é o seu consentimento, dado ao se inscrever. Para sair, responda a qualquer carta com a palavra “sair”.</p>
+<h3>Lista de espera da Escola LiterAstro</h3>
+<p>Seu <strong>nome</strong>, seu <strong>e-mail</strong> e seu <strong>WhatsApp</strong>. Servem só para avisar sobre a Escola: a data das matrículas e os planos. A base é o seu consentimento.</p>
+<h3>Botões de compra e de contato</h3>
+<p>Antes de abrir o WhatsApp ou o pagamento, pedimos seu <strong>nome</strong> e seu <strong>telefone</strong>, e anotamos o produto e a página de onde você veio. Servem para responder ao seu pedido e combinar o serviço. A base é o pedido que você mesmo faz, antes de um contrato.</p>
+<h3>Compras</h3>
+<p>O pagamento acontece fora deste site, nas páginas da <strong>InfinitePay</strong> ou da <strong>Kiwify</strong>, que seguem as próprias políticas. A Via Simbólica não vê nem guarda o número do seu cartão. Recebemos o número do pedido, o produto, seu nome e seu telefone, para saber que a compra foi feita e entregar o que você comprou.</p>
+<h3>Dados de nascimento</h3>
+<p>Para fazer um mapa, você manda pelo WhatsApp a <strong>data</strong>, a <strong>hora</strong> e a <strong>cidade</strong> de nascimento. Servem só para levantar e escrever o mapa que você comprou. Não viram cadastro, não são vendidos nem cedidos.</p>
+<p>No <strong>mapa infantil</strong>, quem manda os dados da criança é a mãe, o pai ou quem tem a guarda, e ao mandar dá o consentimento que a lei pede para dados de criança. Na <strong>sinastria</strong>, quem compra manda os dados das duas pessoas: peça licença à outra antes.</p>
+
+<h2 id="no-navegador">O que fica no seu navegador</h2>
+<p>Depois que você preenche o nome, o e-mail ou o telefone uma vez, o próprio navegador os guarda (no armazenamento local, não num cookie) para não pedir de novo. Isso fica só no seu aparelho. Para apagar, limpe os dados do site nas configurações do navegador.</p>
+<p>Hoje este site não usa cookies de publicidade nem de estatística. As miniaturas das aulas vêm do YouTube, e o vídeo abre no próprio YouTube, sob a política do Google. Se um dia o site passar a usar cookies de publicidade ou de estatística, esta página muda antes, e o site pede a sua licença.</p>
+
+<h2 id="onde-ficam">Onde os dados ficam</h2>
+<ul>
+<li>Numa planilha privada do <strong>Google</strong> (Google Workspace), que só a Via Simbólica abre.</li>
+<li>No painel interno da Via Simbólica, hospedado na <strong>Vercel</strong>, que também hospeda este site.</li>
+<li>No <strong>WhatsApp</strong>, nas conversas que você mesmo abre.</li>
+</ul>
+<p>Esses serviços guardam dados em servidores que podem estar fora do Brasil. Escolhemos empresas que mantêm salvaguardas de proteção de dados, como a lei pede para essa transferência. Não vendemos, não alugamos e não cedemos seus dados a ninguém. Só os entregamos a uma autoridade se a lei mandar.</p>
+
+<h2 id="por-quanto-tempo">Por quanto tempo</h2>
+<ul>
+<li>Inscrição nas cartas e na lista da Escola: enquanto você quiser recebê-las. Pediu para sair, o contato sai da lista.</li>
+<li>Contato pelos botões, sem compra: até dois anos depois da última conversa.</li>
+<li>Compras e dados do mapa: pelo tempo que a lei manda guardar registros de venda, e para que você possa pedir o seu mapa de novo. Se quiser que os dados de nascimento sejam apagados antes, é só pedir.</li>
+</ul>
+
+<h2 id="seus-direitos">Os seus direitos</h2>
+<p>A qualquer momento, e sem custo, você pode pedir para saber se temos dados seus e ver quais são; corrigir o que estiver errado; apagar o que foi dado com o seu consentimento, ou o que for desnecessário; retirar o consentimento, como sair das cartas ou da lista; receber uma cópia dos seus dados; e saber com quem eles foram compartilhados.</p>
+<p>Peça pelo <a href="{zap}">WhatsApp</a>. Respondemos em até 15 dias. Se achar que não foi atendido, você pode reclamar na Autoridade Nacional de Proteção de Dados (<a href="https://www.gov.br/anpd">ANPD</a>).</p>
+
+<h2 id="cuidado">Cuidado com os dados</h2>
+<p>Os formulários enviam os dados por conexão cifrada. A planilha e o painel ficam em contas com acesso restrito. Se acontecer um incidente que possa trazer risco a você, avisamos você e a ANPD.</p>
+
+<h2 id="mudancas">Mudanças nesta página</h2>
+<p>Quando o site passar a pedir outro dado ou a usar outro serviço, esta página muda antes. Última atualização: 19 de dezembro de 2026.</p>
+</article>
+<aside><div><p class="rotulo azul">Para falar sobre os seus dados</p><ul class="lista-links">
+<li><a href="{zap}">WhatsApp +55 71 9246-9207</a></li><li>Ou responda a qualquer carta das Correspondências</li></ul></div>
+<div><p class="rotulo azul">Nesta página</p><ul class="lista-links">
+<li><a href="#o-que-pedimos">O que pedimos</a></li><li><a href="#no-navegador">No seu navegador</a></li><li><a href="#onde-ficam">Onde ficam</a></li>
+<li><a href="#por-quanto-tempo">Por quanto tempo</a></li><li><a href="#seus-direitos">Os seus direitos</a></li></ul></div></aside></div>'''
+    out += rodape(origem)
+    escrever(origem, out)
+
 # ---------------------------------------------------------------- início
 def pagina_inicio():
     origem = ''
@@ -1879,7 +1945,7 @@ def pagina_mapa():
     glos = ''.join(f'<div class="linha-cruz larga"><b>{esc(g)}</b>' + lista([(caminho_termo(t['slug']), t['termo'], termo_escrito(t['slug'])) for t in D.GLOSSARIO if t['grupo'] == g]) + '</div>' for g in D.GRUPOS)
     cartas = lista([(CARTAS, 'Correspondências: todas as cartas', True)] + [(caminho_carta(c), f'Carta nº {c["n"]}: {c["titulo"]}', True) for c in D.CARTAS if c.get('inteira')])
     aulas = lista([('aulas/', 'Todas as aulas', True)] + [(f'aulas/{v["slug"]}/', v['titulo'], True) for v in D.AULAS])
-    outras = lista([('', 'Início', True), ('a-casa/', 'A casa: mapas, cursos e a Escola', True), ('sobre/', 'Sobre a Via Simbólica', True), ('busca/', 'Busca', True)])
+    outras = lista([('', 'Início', True), ('a-casa/', 'A casa: mapas, cursos e a Escola', True), ('sobre/', 'Sobre a Via Simbólica', True), ('busca/', 'Busca', True), ('privacidade/', 'Política de privacidade', True)])
     out += f'''<section class="secao"><div class="caixa mapa">{estado}
 <div><p class="rotulo azul">Enciclopédia</p><h2><a href="{link(origem, 'enciclopedia/')}">As letras do céu</a></h2>{enc}</div>
 <div><p class="rotulo azul">Glossário</p><h2><a href="{link(origem, 'enciclopedia/glossario/')}">As palavras do ofício</a></h2>{glos}</div>
@@ -1942,7 +2008,7 @@ def main():
     pagina_autores()
     for a in autores_em_ordem():
         pagina_autor(a, autores_em_ordem())
-    pagina_casa(); pagina_sobre(); pagina_busca(); pagina_mapa()
+    pagina_casa(); pagina_sobre(); pagina_privacidade(); pagina_busca(); pagina_mapa()
     escrever_indice()
     if not PREVIA:
         mapa_do_site()

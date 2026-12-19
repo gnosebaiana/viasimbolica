@@ -18,4 +18,5 @@
 .vs-contato__enviar:focus-visible{outline:2px solid #2e2e2e;outline-offset:2px}
 .vs-contato__enviar:disabled{opacity:.7;cursor:progress;transform:none}
 .vs-contato__aviso{margin:0;font-size:12px;line-height:1.5;color:#5e5e5e;text-align:center}
+.vs-contato__aviso a{color:inherit;text-underline-offset:2px}
 @media (prefers-reduced-motion:reduce){.vs-contato__enviar{transition:none}}
