@@ -102,7 +102,7 @@ Ele faz a curadoria depois. Meta: os 204 verbetes, em várias sessões; os 36 de
 - WhatsApp continua obrigatório na lista da Escola (decisão do Guiga, 19/12: faz parte da comunicação).
   O aviso da lista e a página dizem que o contato é por e-mail e pelo WhatsApp.
 - Prazos aprovados pelo Guiga (19/12): contato sem compra fica até 2 anos; pedidos sobre dados respondidos em 15 dias.
-- Em aberto: CNPJ ou e-mail de contato.
+- CNPJ 60.541.444/0001-66 na seção "Quem cuida dos dados". Em aberto: e-mail de contato (hoje só o WhatsApp).
   Se o pixel da Meta for carregado, mudar a página antes e pedir licença (banner).
 
 ## A fazer (lista completa, 19/12)

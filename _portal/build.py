@@ -1178,7 +1178,7 @@ def pagina_privacidade():
     # Escrita a partir do que o site coleta em 19/12/2026. Formulário novo, pixel ou estatística: mude esta página antes, e a data.
     out += f'''<div class="caixa verbete"><article>
 <h2 id="quem-cuida">Quem cuida dos dados</h2>
-<p>A Via Simbólica, de <strong>Guilherme Santana</strong>, astrólogo. É ele quem decide o que se faz com os dados recebidos por este site e quem responde pelos pedidos sobre eles: o controlador e o encarregado, nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018).</p>
+<p>A Via Simbólica, de <strong>Guilherme Santana</strong>, astrólogo, inscrita no CNPJ sob o nº 60.541.444/0001-66. É ele quem decide o que se faz com os dados recebidos por este site e quem responde pelos pedidos sobre eles: o controlador e o encarregado, nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018).</p>
 
 <h2 id="o-que-pedimos">O que pedimos, e para quê</h2>
 <h3>Correspondências, as cartas diárias</h3>
