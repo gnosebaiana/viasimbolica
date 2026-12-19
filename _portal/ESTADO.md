@@ -71,7 +71,10 @@ Ele faz a curadoria depois. Meta: os 204 verbetes, em várias sessões; os 36 de
 - main: commit a22d083 desfaz os três commits do portal (mantém o .claude/skills que entrou depois, PR #18).
   O site antigo está de volta no domínio principal.
 - O portal segue no ramo `portal`, no link alternativo da Vercel: https://viasimbolica-git-portal-gnosebaiana.vercel.app
-  (pede login na Vercel: proteção de prévias ligada no projeto). Cada push no ramo `portal` atualiza esse link.
+  (aberto a quem tiver o link desde 19/12: o Guiga aprovou pôr esse domínio em Deployment Protection Exceptions,
+  na Vercel; as outras prévias seguem pedindo login). Cada push no ramo `portal` atualiza esse link.
+  Para fechar de novo: Vercel › viasimbolica › Settings › Deployment Protection › Deployment Protection Exceptions,
+  tirar o domínio da lista.
 - Para pôr no ar de novo, quando ele mandar: no main, `git revert a22d083` e depois mesclar o ramo `portal`
   (sem reverter a reversão, a mesclagem não traz de volta os arquivos do portal).
 
