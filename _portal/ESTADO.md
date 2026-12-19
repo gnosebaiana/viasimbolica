@@ -66,6 +66,15 @@ Ele faz a curadoria depois. Meta: os 204 verbetes, em várias sessões; os 36 de
 - Daqui em diante a fonte de verdade é o repositório (pasta _portal, fora do deploy pelo .vercelignore); a prévia
   privada fica parada.
 
+## De volta ao site antigo (18/12, 21h)
+- O Guiga viu o portal no ar e pediu para voltar o site antigo em viasimbolica.com.br: há muita coisa para ajeitar.
+- main: commit a22d083 desfaz os três commits do portal (mantém o .claude/skills que entrou depois, PR #18).
+  O site antigo está de volta no domínio principal.
+- O portal segue no ramo `portal`, no link alternativo da Vercel: https://viasimbolica-git-portal-gnosebaiana.vercel.app
+  (pede login na Vercel: proteção de prévias ligada no projeto). Cada push no ramo `portal` atualiza esse link.
+- Para pôr no ar de novo, quando ele mandar: no main, `git revert a22d083` e depois mesclar o ramo `portal`
+  (sem reverter a reversão, a mesclagem não traz de volta os arquivos do portal).
+
 ## A fazer (sessões seguintes)
 - Escrever os 168 cruzamentos (quando ele quiser conteúdo).
 - Biografias dos 6 autores (conteudo/autores/<slug>.md); conferir as 3 definições marcadas no glossário.
