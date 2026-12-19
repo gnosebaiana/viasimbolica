@@ -96,6 +96,10 @@ Ele faz a curadoria depois. Meta: os 204 verbetes, em várias sessões; os 36 de
 - Varredura: no site, nenhuma página em esqueleto (só a busca fica fora do índice); "Ainda em nenhum" e "vão entrar"
   saíram; links internos conferidos (0 quebrados).
 
+## Privacidade (19/12, feita noutra conversa)
+- Página /privacidade (LGPD), gerada por pagina_privacidade no build.py, com link no rodapé, na inscrição das
+  cartas, no mapa do portal e na janela de contato. 304 páginas.
+
 ## A fazer (lista completa, 19/12)
 Decisões do Guiga:
 - Rever os textos provisórios (36 de base, 168 cruzamentos, biografias, introduções, Tetrabiblos I, 1) e fazer a curadoria.
