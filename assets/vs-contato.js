@@ -43,6 +43,7 @@
         '<p class="vs-contato__erro" role="alert"></p>' +
         '<button type="submit" class="vs-contato__enviar">CONTINUAR NO WHATSAPP</button>' +
         '<p class="vs-contato__aviso">Usamos seu nome e seu telefone só para responder ao seu pedido.</p>' +
+        '<p class="vs-contato__aviso"><a href="/privacidade" target="_blank" rel="noopener">Política de privacidade</a></p>' +
       '</form>';
     document.body.appendChild(dialogo);
     form = dialogo.querySelector('form');

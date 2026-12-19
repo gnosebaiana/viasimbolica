@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Privacidade · Via Simbólica</title>
+<meta name="description" content="Que dados a Via Simbólica recebe pelo site, para que servem, onde ficam e como você pede para ver, corrigir ou apagar.">
+<meta name="theme-color" content="#f6f3ee">
+<link rel="canonical" href="https://viasimbolica.com.br/privacidade">
+<link rel="preload" href="/assets/fontes/Chillax-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fontes/Satoshi-Variable.woff2" as="font" type="font/woff2" crossorigin>
+
+<!--
+  VIA SIMBOLICA - POLITICA DE PRIVACIDADE (19/12/2026)
+  Escrita a partir do que o site de fato coleta nesta data:
+  - /correspondencias: nome, e-mail e origem -> planilha "Contatos do site" (Apps Script).
+  - /escola: nome, e-mail e WhatsApp -> mesma planilha.
+  - /assets/vs-contato.js (botoes de compra e contato): nome, telefone, produto e pagina -> planilha;
+    guarda nome e telefone no localStorage para preencher de novo.
+  - /black/obrigado: pedido, nome e telefone -> planilha e via-simbolica-painel.vercel.app.
+  - O pixel da Meta so dispara se for carregado; hoje nao e carregado em nenhuma pagina.
+  Se um formulario novo entrar, ou o pixel, ou estatistica, ATUALIZE esta pagina antes e a data no fim.
+-->
+
+<style>
+  @font-face{font-family:"Chillax Variable";src:url("/assets/fontes/Chillax-Variable.woff2") format("woff2");font-weight:200 700;font-display:swap}
+  @font-face{font-family:"Satoshi";src:url("/assets/fontes/Satoshi-Variable.woff2") format("woff2");font-weight:300 900;font-style:normal;font-display:swap}
+  @font-face{font-family:"Satoshi";src:url("/assets/fontes/Satoshi-VariableItalic.woff2") format("woff2");font-weight:300 900;font-style:italic;font-display:swap}
+
+  :root{
+    --fundo:#f6f3ee; --tinta:#272e3f; --tinta-suave:#565e71; --linha:#d5d0c8; --azul:#4f66a1;
+    --display:"Chillax Variable",Chillax,ui-sans-serif,system-ui,sans-serif;
+    --texto:Satoshi,ui-sans-serif,system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--fundo);color:var(--tinta);font-family:var(--texto);font-weight:400;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+  .folha{max-width:680px;margin:0 auto;padding:40px 24px 96px}
+  .topo{display:flex;align-items:center;gap:10px;color:var(--azul);text-decoration:none;font-family:var(--display);font-weight:565;letter-spacing:.08em;font-size:14px;text-transform:uppercase}
+  .topo svg{width:34px;height:20px}
+  header.abre{padding:88px 0 40px;border-bottom:1px solid var(--linha);margin-bottom:40px}
+  .rotulo{font-weight:500;text-transform:uppercase;letter-spacing:.18em;font-size:12px;color:var(--tinta-suave);margin:0 0 14px}
+  h1{font-family:var(--display);font-weight:500;letter-spacing:-.01em;font-size:clamp(34px,7vw,50px);line-height:1.08;margin:0 0 20px}
+  .entrada{font-size:19px;color:var(--tinta-suave);margin:0}
+  h2{font-family:var(--display);font-weight:500;letter-spacing:-.005em;font-size:24px;line-height:1.25;margin:48px 0 12px}
+  h3{font-weight:700;font-size:17px;margin:28px 0 4px}
+  p,ul{margin:0 0 14px}
+  ul{padding-left:20px}
+  li{margin-bottom:6px}
+  a{color:var(--azul);text-underline-offset:3px}
+  strong{font-weight:700}
+  .quadro{border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);padding:18px 0;margin:20px 0}
+  .quadro p{margin:0 0 6px}
+  .quadro p:last-child{margin:0}
+  footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--linha);font-size:14px;color:var(--tinta-suave)}
+</style>
+</head>
+<body>
+<div class="folha">
+
+  <a class="topo" href="/" aria-label="Via Simbólica, página inicial">
+    <svg viewBox="0 0 66 38" aria-hidden="true"><path d="M18 28 C30 22, 44 13, 60 3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" opacity=".6"/><path d="M20 35 C33 29, 47 20, 62 10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" opacity=".35"/><path d="M11 17 L13.3 26 L11 35 L8.7 26 Z" fill="currentColor"/><path d="M2 26 L11 23.9 L20 26 L11 28.1 Z" fill="currentColor"/></svg>
+    Via Simbólica
+  </a>
+
+  <header class="abre">
+    <p class="rotulo">Política de privacidade</p>
+    <h1>O que fazemos com os seus dados</h1>
+    <p class="entrada">Pedimos pouco, e só o que serve para responder a você, mandar as cartas ou fazer o seu mapa. Aqui está cada coisa, para que serve, onde fica e como você pede para ver, corrigir ou apagar.</p>
+  </header>
+
+  <h2>Quem cuida dos dados</h2>
+  <p>A Via Simbólica, de <strong>Guilherme Santana</strong>, astrólogo. É ele quem decide o que se faz com os dados recebidos por este site e quem responde pelos pedidos sobre eles (o controlador e o encarregado, nos termos da Lei Geral de Proteção de Dados, Lei nº 13.709/2018).</p>
+  <div class="quadro">
+    <p><strong>Para falar sobre os seus dados:</strong></p>
+    <p>WhatsApp <a href="https://wa.me/557192469207">+55 71 9246-9207</a></p>
+    <p>Ou responda a qualquer carta das Correspondências.</p>
+  </div>
+
+  <h2>O que pedimos, e para quê</h2>
+
+  <h3>Correspondências (as cartas diárias)</h3>
+  <p>Seu <strong>nome</strong> e seu <strong>e-mail</strong>, e de onde você chegou à página (um link, uma campanha ou o endereço direto). Servem para mandar as cartas e, de vez em quando, contar de um serviço da Via Simbólica. A base é o seu consentimento, dado ao se inscrever. Para sair, responda a qualquer carta com a palavra “sair”.</p>
+
+  <h3>Lista de espera da Escola LiterAstro</h3>
+  <p>Seu <strong>nome</strong>, seu <strong>e-mail</strong> e seu <strong>WhatsApp</strong>. Servem só para avisar sobre a Escola: a data das matrículas e os planos. A base é o seu consentimento.</p>
+
+  <h3>Botões de compra e de contato</h3>
+  <p>Antes de abrir o WhatsApp ou o pagamento, pedimos seu <strong>nome</strong> e seu <strong>telefone</strong>, e anotamos o produto e a página de onde você veio. Servem para responder ao seu pedido e combinar o serviço. A base é o pedido que você mesmo faz, antes de um contrato.</p>
+
+  <h3>Compras</h3>
+  <p>O pagamento acontece fora deste site, nas páginas da <strong>InfinitePay</strong> ou da <strong>Kiwify</strong>, que seguem as próprias políticas. A Via Simbólica não vê nem guarda o número do seu cartão. Recebemos o número do pedido, o produto, seu nome e seu telefone, para saber que a compra foi feita e entregar o que você comprou.</p>
+
+  <h3>Dados de nascimento</h3>
+  <p>Para fazer um mapa, você manda pelo WhatsApp a <strong>data</strong>, a <strong>hora</strong> e a <strong>cidade</strong> de nascimento. Servem só para levantar e escrever o mapa que você comprou. Não viram cadastro, não são vendidos nem cedidos.</p>
+  <p>No <strong>mapa infantil</strong>, quem manda os dados da criança é a mãe, o pai ou quem tem a guarda, e ao mandar dá o consentimento que a lei pede para dados de criança. Na <strong>sinastria</strong>, quem compra manda os dados das duas pessoas: peça licença à outra antes.</p>
+
+  <h2>O que fica no seu navegador</h2>
+  <p>Depois que você preenche o nome e o telefone uma vez, o próprio navegador os guarda (no armazenamento local, não num cookie) para não pedir de novo no próximo botão. Isso fica só no seu aparelho. Para apagar, limpe os dados do site nas configurações do navegador.</p>
+  <p>Hoje este site não usa cookies de publicidade nem de estatística. Se um dia passar a usar, esta página muda antes, e o site pede a sua licença.</p>
+
+  <h2>Onde os dados ficam</h2>
+  <ul>
+    <li>Numa planilha privada do <strong>Google</strong> (Google Workspace), que só a Via Simbólica abre.</li>
+    <li>No painel interno da Via Simbólica, hospedado na <strong>Vercel</strong>, que também hospeda este site.</li>
+    <li>No <strong>WhatsApp</strong>, nas conversas que você mesmo abre.</li>
+  </ul>
+  <p>Esses serviços guardam dados em servidores que podem estar fora do Brasil. Escolhemos empresas que mantêm salvaguardas de proteção de dados, como a lei pede para essa transferência.</p>
+  <p>Não vendemos, não alugamos e não cedemos seus dados a ninguém. Só os entregamos a uma autoridade se a lei mandar.</p>
+
+  <h2>Por quanto tempo</h2>
+  <ul>
+    <li>Inscrição nas cartas e na lista da Escola: enquanto você quiser recebê-las. Pediu para sair, o contato sai da lista.</li>
+    <li>Contato pelos botões, sem compra: até dois anos depois da última conversa.</li>
+    <li>Compras e dados do mapa: pelo tempo que a lei manda guardar registros de venda, e para que você possa pedir o seu mapa de novo. Se quiser que os dados de nascimento sejam apagados antes, é só pedir.</li>
+  </ul>
+
+  <h2>Os seus direitos</h2>
+  <p>A qualquer momento, e sem custo, você pode pedir para:</p>
+  <ul>
+    <li>saber se temos dados seus e ver quais são;</li>
+    <li>corrigir o que estiver errado ou desatualizado;</li>
+    <li>apagar o que foi dado com o seu consentimento, ou o que for desnecessário;</li>
+    <li>retirar o consentimento, como sair das cartas ou da lista;</li>
+    <li>receber uma cópia dos seus dados;</li>
+    <li>saber com quem eles foram compartilhados.</li>
+  </ul>
+  <p>Peça pelo WhatsApp acima. Respondemos em até 15 dias. Se achar que não foi atendido, você pode reclamar na Autoridade Nacional de Proteção de Dados (<a href="https://www.gov.br/anpd" rel="noopener">ANPD</a>).</p>
+
+  <h2>Cuidado com os dados</h2>
+  <p>Os formulários enviam os dados por conexão cifrada (HTTPS). A planilha e o painel ficam em contas com acesso restrito. Se acontecer um incidente que possa trazer risco a você, avisamos você e a ANPD.</p>
+
+  <h2>Mudanças nesta página</h2>
+  <p>Quando o site passar a pedir outro dado ou a usar outro serviço, esta página muda antes. A data abaixo mostra a última vez.</p>
+
+  <footer>
+    <p>Atualizada em 19 de dezembro de 2026.</p>
+    <p><a href="/">Voltar à Via Simbólica</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
