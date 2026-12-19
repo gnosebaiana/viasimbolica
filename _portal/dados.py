@@ -143,29 +143,62 @@ TETRA_I = ['Introdução', 'Que o conhecimento pela astronomia é possível, e a
            'Das triplicidades', 'Das exaltações', 'Da disposição dos termos', 'Dos termos segundo os caldeus',
            'Dos lugares e dos graus', 'Das faces, dos carros e semelhantes', 'Das aplicações, das separações e das outras potências']
 
+TETRA_II = ['Introdução', 'Das características dos habitantes dos climas gerais', 'Das afinidades entre as regiões, as triplicidades e os astros',
+            'Do método das predições particulares', 'Do exame das regiões atingidas', 'Do tempo dos acontecimentos preditos', 'Do gênero dos atingidos',
+            'Da qualidade do acontecimento predito', 'Das cores dos eclipses, dos cometas e semelhantes', 'Da lua nova do ano',
+            'Da natureza dos signos, parte por parte, e do seu efeito sobre o tempo', 'Do exame do tempo em particular', 'Do significado dos sinais do ar']
+TETRA_III = ['Introdução', 'Do grau do horóscopo', 'Da divisão da ciência dos nascimentos', 'Dos pais', 'Dos irmãos', 'Do masculino e do feminino', 'Dos gêmeos',
+             'Dos monstros', 'Das crianças que não se criam', 'Da duração da vida', 'Da forma e do temperamento do corpo', 'Das lesões e das doenças do corpo',
+             'Da qualidade da alma', 'Das doenças da alma']
+TETRA_IV = ['Introdução', 'Da fortuna material', 'Da fortuna da dignidade', 'Da qualidade da ação', 'Do casamento', 'Dos filhos', 'Dos amigos e dos inimigos',
+            'Das viagens ao estrangeiro', 'Da qualidade da morte', 'Da divisão dos tempos']
+
 BIBLIOTECA = [
-    dict(slug='tetrabiblos', livros=[dict(n=1, titulo='Os fundamentos', capitulos=TETRA_I), dict(n=2, titulo='A astrologia do mundo', capitulos=13), dict(n=3, titulo='O nascimento: o que é inerente', capitulos=14), dict(n=4, titulo='O nascimento: o que vem de fora', capitulos=10)],
+    dict(slug='tetrabiblos', livros=[
+            dict(n=1, titulo='Os fundamentos', capitulos=TETRA_I,
+                 resumo='As duas ciências do céu, a possibilidade e o proveito da astrologia, a potência dos planetas pelas quatro **qualidades**, as classes dos **signos**, os **aspectos**, os **domicílios**, as triplicidades, as **exaltações** e os termos.'),
+            dict(n=2, titulo='A astrologia do mundo', capitulos=TETRA_II,
+                 resumo='O caráter dos povos pelas regiões e pelos signos, os eclipses e o que eles anunciam, a lua nova do ano e os sinais do tempo.'),
+            dict(n=3, titulo='O nascimento: o que é inerente', capitulos=TETRA_III,
+                 resumo='O que está no nascido desde o começo: o grau do horóscopo, os pais, os irmãos, a duração da vida, a forma e o **temperamento** do corpo, a qualidade da alma.'),
+            dict(n=4, titulo='O nascimento: o que vem de fora', capitulos=TETRA_IV,
+                 resumo='O que vem ao nascido de fora: a fortuna, a dignidade, o ofício, o casamento, os filhos, os amigos e os inimigos, as viagens, a morte e as **idades do homem**.')],
          titulo='Tetrabiblos', autor='Cláudio Ptolomeu', autor_slug='ptolomeu', epoca='Século II', lingua='grego',
          nota='O tratado em quatro livros que dá à astrologia a sua forma clássica: os planetas, os signos, as idades do homem.'),
-    dict(slug='astronomica', livros=[dict(n=k) for k in range(1, 6)], titulo='Astronomica', autor='Marco Manílio', autor_slug='manilio', epoca='Século I', lingua='latim',
+    dict(slug='astronomica', livros=[
+            dict(n=1, resumo='O mundo e a esfera: a origem do universo, as constelações, os círculos do céu, os cometas.'),
+            dict(n=2, resumo='Os **signos**: as suas naturezas e classes, os **aspectos** entre eles e os doze lugares do círculo, que a tradição chamará de **casas**.'),
+            dict(n=3, resumo='Os lotes da sorte, o cálculo do signo que nasce no horizonte e a duração da vida.'),
+            dict(n=4, resumo='O caráter dos que nascem em cada signo, os decanos e a geografia do zodíaco.'),
+            dict(n=5, resumo='As constelações de fora do zodíaco que nascem junto com os signos, e o caráter dos que nascem com elas.')],
+         titulo='Astronomica', autor='Marco Manílio', autor_slug='manilio', epoca='Século I', lingua='latim',
          nota='O poema latino sobre o céu e os signos, um dos tratados de astrologia mais antigos que chegaram até nós.'),
     dict(slug='antologia', livros=[dict(n=k) for k in range(1, 10)], titulo='Antologia', autor='Vétio Valente', autor_slug='vetio-valente', epoca='Século II', lingua='grego',
-         nota='Os livros de um astrólogo nascido em Antioquia, com dezenas de mapas de pessoas reais lidos por inteiro.'),
+         nota='Os livros de um astrólogo nascido em Antioquia, com mais de cem mapas de pessoas reais tomados como exemplo.'),
     dict(slug='mathesis', livros=[dict(n=k) for k in range(1, 9)], titulo='Mathesis', autor='Fírmico Materno', autor_slug='firmico-materno', epoca='Século IV', lingua='latim',
          nota='O grande manual latino da Antiguidade tardia, escrito por um romano que depois se converteu.'),
-    dict(slug='sobre-os-juizos-dos-astros', livros=[dict(n=1, titulo='Texto único')], titulo='Sobre os juízos dos astros', autor='Santo Tomás de Aquino', autor_slug='tomas-de-aquino', epoca='Século XIII', lingua='latim',
+    dict(slug='sobre-os-juizos-dos-astros', livros=[dict(n=1, titulo='Texto único', resumo='A carta inteira, em que Santo Tomás responde se é lícito usar os juízos dos astros, e até onde.')],
+         titulo='Sobre os juízos dos astros', autor='Santo Tomás de Aquino', autor_slug='tomas-de-aquino', epoca='Século XIII', lingua='latim',
          nota='A carta breve em que Santo Tomás diz o que é lícito e o que não é no uso da astrologia.'),
-    dict(slug='christian-astrology', livros=[dict(n=1, titulo='O uso das efemérides, os signos e os planetas'), dict(n=2, titulo='As questões horárias'), dict(n=3, titulo='As natividades')], titulo='Christian Astrology', autor='William Lilly', autor_slug='william-lilly', epoca='1647', lingua='inglês',
+    dict(slug='christian-astrology', livros=[
+            dict(n=1, titulo='O uso das efemérides, os signos e os planetas', resumo='Como usar as efemérides e levantar o mapa; a natureza das doze **casas**, dos **planetas** e dos **signos**.'),
+            dict(n=2, titulo='As questões horárias', resumo='O juízo das perguntas pelo mapa do momento em que são feitas, casa por casa, com dezenas de exemplos julgados pelo próprio Lilly.'),
+            dict(n=3, titulo='As natividades', resumo='Os nascimentos: a correção da hora, o juízo das matérias da vida, casa por casa, e as direções que marcam os tempos.')],
+         titulo='Christian Astrology', autor='William Lilly', autor_slug='william-lilly', epoca='1647', lingua='inglês',
          nota='O primeiro grande manual de astrologia escrito em inglês, referência da astrologia horária até hoje.'),
 ]
 
 PRODUTOS = [
     dict(nome='Mapa Natal', frase='O céu do seu nascimento, num livro com o seu nome.', link='mapa-natal', destaque=True,
          texto='A leitura completa do seu mapa: os planetas, as casas, o temperamento, em linguagem da sua vida. É o trabalho principal da Via Simbólica.'),
-    dict(nome='Sinastria', frase='O céu de vocês dois, num livro só.', link='sinastria', destaque=False, texto=''),
-    dict(nome='Mapa Natal Infantil', frase='O céu do seu filho, num livro escrito para você.', link='mapa-infantil', destaque=False, texto=''),
-    dict(nome='Escola LiterAstro', frase='Grandes romances, lidos para entender a vida.', link='escola', destaque=False, texto=''),
-    dict(nome='Correspondências', frase='Uma carta por dia, no seu e-mail, às 18h. Gratuitas.', link='correspondencias', destaque=False, texto=''),
+    dict(nome='Sinastria', frase='O céu de vocês dois, num livro só.', link='sinastria', destaque=False,
+         texto='Os dois mapas lidos juntos: como cada um ama, o que um desperta no outro e onde a relação pede trabalho. Sai num livro em PDF, como o Mapa Natal.'),
+    dict(nome='Mapa Natal Infantil', frase='O céu do seu filho, num livro escrito para você.', link='mapa-infantil', destaque=False,
+         texto='O mapa de uma criança de até 12 anos, escrito para os pais: o temperamento, as forças e os cuidados de cada idade, sem diagnóstico e sem rótulo.'),
+    dict(nome='Escola LiterAstro', frase='Grandes romances, lidos para entender a vida.', link='escola', destaque=False,
+         texto='A escola da Via Simbólica. Em 2027, astrologia e literatura: as bases da astrologia como sistema simbólico, e Seminários em que se lê um grande romance por vez, com as ferramentas do símbolo.'),
+    dict(nome='Correspondências', frase='Uma carta por dia, no seu e-mail, às 18h. Gratuitas.', link='correspondencias', destaque=False,
+         texto='Cartas sobre astrologia, literatura e a vida, escritas todos os dias. Você pode responder a cada uma, e a conversa continua.'),
 ]
 
 # Autores da biblioteca, em ordem cronológica ('ano' só serve para ordenar a linha do tempo).
@@ -253,6 +286,8 @@ GLOSSARIO = [
     dict(slug='camada', termo='Camada da personalidade', grupo='As casas', tambem=['camada', 'camadas', 'camadas da personalidade'], veja=['casas-de-sintese', 'idades', 'casa']),
     dict(slug='casas-de-sintese', termo='Casas de síntese', grupo='As casas', tambem=['casa de síntese', 'síntese pessoal', 'síntese social', 'síntese transcendental'], veja=['camada', 'fundo-do-ceu']),
     # a alma
+    dict(slug='potencia', termo='Potência e ato', grupo='A alma', tambem=['potência', 'potências', 'ato', 'em potência', 'em ato'], veja=['faculdade', 'habito'], ambiguo=True),
+    dict(slug='habito', termo='Hábito', grupo='A alma', tambem=['hábitos'], veja=['potencia', 'faculdade'], ambiguo=True),
     dict(slug='faculdade', termo='Faculdade', grupo='A alma', tambem=['faculdades', 'potências da alma'], veja=['planeta', 'senso-comum', 'vontade'], ambiguo=True),
     dict(slug='senso-comum', termo='Senso comum', grupo='A alma', tambem=['sentido comum'], veja=['faculdade', 'cogitativa']),
     dict(slug='cogitativa', termo='Cogitativa', grupo='A alma', tambem=['estimativa', 'razão particular'], veja=['senso-comum', 'intelecto-agente']),
@@ -270,3 +305,27 @@ SINONIMOS = {
     'senso-comum': ['sentido comum'], 'apetite-concupiscivel': ['concupiscível'], 'apetite-irascivel': ['irascível'],
     'faculdade': ['potência da alma'], 'idades': ['sete idades'], 'camada': ['estágio da personalidade'],
 }
+
+# A faculdade de cada planeta, definida com o termo da filosofia tradicional (entra em "A natureza" dos cruzamentos).
+FACULDADE_FRASE = {
+    'lua': 'O **senso comum** é um sentido interno: reúne e processa o que os cinco sentidos externos recebem. Com a visão eu vejo; com o senso comum percebo que vejo.',
+    'mercurio': 'A **cogitativa**, que também se chama razão particular, é a **potência** que julga o particular: esta coisa, aqui, agora, me serve ou me ameaça.',
+    'venus': 'O **apetite concupiscível** é a **potência** que se inclina para o bem agradável: deseja-o quando falta e se alegra com ele quando o tem.',
+    'sol': 'A **vontade** é o apetite que segue a razão: não deseja como os sentidos, decide, e por isso pode governar as outras forças.',
+    'marte': 'O **apetite irascível** é a **potência** que se move para o bem árduo, aquele que custa, está longe ou tem obstáculos.',
+    'jupiter': 'O **intelecto agente** é a luz da inteligência que tira das imagens o universal: diante de um gato, sabe que aquilo é um gato, e não um cachorro.',
+    'saturno': 'O **intelecto paciente** é a parte da inteligência que recebe e guarda os conceitos; não a figura das coisas, mas o que elas são.',
+}
+# O elemento e o modo, ditos pela filosofia natural (entram em "O modo" dos cruzamentos).
+ELEMENTO_FRASE = {
+    'Fogo': 'o **fogo** é o elemento quente e seco: sai de si e altera a forma do outro, e por isso é a imagem da ação',
+    'Terra': 'a **terra** é o elemento frio e seco: mantém-se coesa e guarda a forma, e por isso é a imagem do sustentar',
+    'Ar': 'o **ar** é o elemento quente e úmido: expande-se sem alterar a forma daquilo por onde passa, e por isso é a imagem do que liga e relaciona',
+    'Água': 'a **água** é o elemento frio e úmido: permanece em si, mas recebe o outro e muda de forma para recebê-lo, e por isso é a imagem do que sente e dissolve',
+}
+MODO_FRASE = {
+    'Cardinal': 'o modo **cardinal** é o do começo da estação, que tem mais impulso de começar do que natureza de permanecer',
+    'Fixo': 'o modo **fixo** é o do meio da estação, que mantém, sustenta e estabiliza',
+    'Mutável': 'o modo **mutável** é o do fim da estação, que faz a passagem de uma a outra e se ajusta',
+}
+ORDINAL = ['primeira', 'segunda', 'terceira', 'quarta', 'quinta', 'sexta', 'sétima', 'oitava', 'nona', 'décima', 'décima primeira', 'décima segunda']

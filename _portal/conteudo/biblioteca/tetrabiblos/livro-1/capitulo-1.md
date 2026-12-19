@@ -1,0 +1,23 @@
+titulo: Introdução
+fonte: Tradução provisória do grego, com comentário. [CONFERIR] contra a edição crítica antes de fixar.
+---
+Dos meios que, pela astronomia, preparam o fim da predição, ó Siro, dois são os maiores e os mais próprios. Um, que é o primeiro em ordem e em potência, é aquele pelo qual apreendemos as configurações que os movimentos do Sol, da Lua e dos astros formam a cada momento, entre si e em relação à Terra. O segundo é aquele pelo qual, por meio da propriedade natural dessas mesmas configurações, examinamos as mudanças que elas produzem naquilo que envolvem[1].
+
+> Ptolomeu abre o tratado distinguindo duas ciências do céu. A primeira mede os movimentos: onde estão o Sol, a Lua e os planetas, e que figuras formam entre si e com a Terra. É o que hoje se chama astronomia. A segunda olha a **natureza** dessas figuras e o que elas fazem nas coisas daqui de baixo: é a astrologia propriamente dita. A palavra que traduzo por configuração é a raiz do que a tradição chamará de **aspecto**: o céu desenha figuras, e cada figura tem uma natureza. E a primeira vem antes "em ordem e em potência" porque não se pode julgar a natureza de uma figura sem saber, antes, onde ela está.
+
+O primeiro tem uma contemplação própria, digna de ser buscada por si mesma, ainda que não alcance o fim que se obtém quando se junta ao segundo; e eu o percorri para você num tratado próprio, tanto quanto foi possível, pelo método da demonstração[2]. Do segundo, que não se basta do mesmo modo a si mesmo, trataremos agora, da maneira que convém à filosofia. Assim, quem ama sobretudo a verdade não comparará o que ele apreende com a firmeza da primeira ciência, que é sempre a mesma, e lhe atribuirá antes a fraqueza e a difícil conjectura da qualidade material nas coisas particulares[3]; e também não desistirá de examinar o que está dentro do possível, quando a maior parte dos acontecimentos, e sobretudo os gerais, mostram com tanta clareza que a sua causa vem do céu que nos envolve[4].
+
+> Aqui está o centro do proêmio, e ele interessa a quem lê mapas. A primeira ciência trata do que se move sempre do mesmo modo, e por isso dela se faz demonstração. A segunda trata do efeito do céu nas coisas particulares, e esse efeito passa pela matéria, que é fraca e variável: dela se tem conjectura, e não demonstração. Ptolomeu pede duas coisas ao estudioso: que não exija da astrologia a certeza da astronomia, e que não desista dela por isso. É a regra que Aristóteles dá no começo da *Ética*, a de não pedir a cada matéria mais exatidão do que ela comporta[5]. Por isso o mapa se lê em tendência: o céu inclina, a matéria responde como pode, e o resto é obra da liberdade.
+
+Mas tudo o que é difícil de alcançar se presta, entre os muitos, à calúnia. Das duas ciências propostas, as acusações contra a primeira só poderiam vir de cegos; as que se fazem contra a segunda têm pretextos plausíveis: ou porque a dificuldade de enxergar em alguns casos deu a impressão de que nada nela se pode apreender, ou porque a dificuldade de fugir do que se previu fez o próprio fim parecer inútil. Por isso tentaremos examinar em poucas palavras, antes da exposição por partes, a possibilidade de tal predição e a sua utilidade[6].
+
+> Ptolomeu responde de antemão a duas objeções que ainda se ouvem. A primeira diz que a astrologia não pode ser conhecida, porque erra em muitos casos; a segunda, que, mesmo conhecida, não serve, porque o que está previsto não se pode evitar. Os dois capítulos seguintes respondem a uma e a outra: o segundo trata da possibilidade, o terceiro da utilidade. Repare que ele mesmo reconhece a dificuldade do que vai ensinar: atacar a astronomia seria coisa de cego, mas atacar a astrologia tem pretextos.
+
+## Notas
+
+1. "Configurações" traduz *schematismoí*, à letra "figurações": as figuras que os astros formam entre si e com a Terra. "Naquilo que envolvem" traduz *tà emperiechómena*, as coisas envolvidas pelo céu, isto é, tudo o que está abaixo da esfera da Lua.
+2. O tratado próprio é a *Sintaxe matemática*, que a tradição árabe chamou de *Almagesto*: os treze livros em que Ptolomeu expõe os movimentos do céu. Siro, a quem as duas obras são dedicadas, não é conhecido por outra fonte.
+3. "Qualidade material" traduz *hylikè poiótes*: a qualidade da matéria das coisas, que recebe a ação do céu cada uma a seu modo.
+4. "O céu que nos envolve" traduz *tò periéchon*, "o que envolve": o céu, e o ar que nos rodeia, enquanto causa que age sobre o que está dentro dele.
+5. Aristóteles, *Ética a Nicômaco* I, 3 (1094b).
+6. "A exposição por partes" traduz *he katà méros hyphégesis*, a exposição em detalhe, que começa no capítulo 4 com a potência dos planetas.

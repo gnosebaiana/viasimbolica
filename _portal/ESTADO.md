@@ -75,9 +75,27 @@ Ele faz a curadoria depois. Meta: os 204 verbetes, em várias sessões; os 36 de
 - Para pôr no ar de novo, quando ele mandar: no main, `git revert a22d083` e depois mesclar o ramo `portal`
   (sem reverter a reversão, a mesclagem não traz de volta os arquivos do portal).
 
+## O portal completo (18/12, madrugada)
+- Pedido do Guiga: todas as páginas com conteúdo, mesmo provisório; nada de "em preparo", "a fazer", "em produção".
+- Os 168 cruzamentos têm texto (conteudo/planetas-nos-signos/ e planetas-nas-casas/): a página junta as seções
+  geradas (A natureza, com a definição da faculdade; O modo, com o elemento e o modo na filosofia natural;
+  A condição; ou O campo e A posição, nas casas) e o texto do arquivo, em "<Planeta> em <Signo> no mapa".
+  Textos provisórios, pelo método (faculdade × modo do signo, ou × objeto da casa; fecho na liberdade).
+- Glossário: 58 termos (entraram Potência e ato, Hábito). Nos cruzamentos, domicílio, exílio, queda, exaltado
+  e alegria vão em negrito e linkam o termo.
+- Biblioteca: introdução das 6 obras (conteudo/biblioteca/<obra>/obra.md); resumo de cada livro do Tetrabiblos,
+  da Astronomica, do Christian Astrology e do texto de Santo Tomás (dados.py); sumários dos Livros II a IV do
+  Tetrabiblos; Tetrabiblos I, 1 traduzido do grego, com comentário e 6 notas ([CONFERIR] contra a edição crítica).
+  Antologia e Mathesis ficam sem resumo por livro (a ordem dos livros precisa ser conferida).
+- Notas de tradução: [n] no texto vira chamada que leva à nota n.
+- Autores: as 6 biografias escritas (conteudo/autores/).
+- A casa: texto de cada trabalho e "Do seu nascimento ao livro" (três passos).
+- Varredura: no site, nenhuma página em esqueleto (só a busca fica fora do índice); "Ainda em nenhum" e "vão entrar"
+  saíram; links internos conferidos (0 quebrados).
+
 ## A fazer (sessões seguintes)
-- Escrever os 168 cruzamentos (quando ele quiser conteúdo).
-- Biografias dos 6 autores (conteudo/autores/<slug>.md); conferir as 3 definições marcadas no glossário.
-- Produção: python3 build.py site, imagem de compartilhamento (compartilhar.jpg), vercel.json se preciso.
-- Decisões a pedir: publicar cartas inteiras? vídeo "Se você é PRETO" e Terceira Via 1-4 (fora); subir branch;
-  página /correspondencias ainda no roxo antigo; apagar o esboço antigo; mover a prévia para uma pasta.
+- Revisão do Guiga nos textos provisórios (cruzamentos, biografias, introduções, Tetrabiblos I, 1).
+- Conferir a ordem dos livros da Antologia e da Mathesis antes de dar resumo a cada um.
+- Conferir as 3 definições marcadas no glossário.
+- Decisões a pedir: publicar cartas inteiras? vídeo "Se você é PRETO" e Terceira Via 1-4 (fora); apagar o esboço
+  antigo e a prévia privada.

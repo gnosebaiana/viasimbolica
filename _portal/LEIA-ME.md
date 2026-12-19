@@ -67,6 +67,14 @@ O que o gerador faz sozinho:
 
 Três definições estão marcadas [CONFERIR] porque não têm fonte no livro nem nas aulas: peregrino, sucedente e cadente. O nome "signo afim" também é do portal.
 
+## A biblioteca
+
+- Introdução de cada obra: conteudo/biblioteca/<obra>/obra.md (uma linha titulo:, ---, o texto; seções com ##).
+- Resumo de cada livro: campo resumo do livro em dados.py (BIBLIOTECA).
+- Capítulo: conteudo/biblioteca/<obra>/livro-N/capitulo-K.md. Parágrafos separados por linha em branco; a linha que
+  começa com > é o comentário do parágrafo de cima; [1] no texto chama a nota 1; as notas vêm depois de "## Notas",
+  numeradas.
+
 ## Os autores
 
 A lista fica em `dados.py` (`AUTORES`, com datas, lugar, língua, o resumo de uma frase, a figura e as formas do nome no texto); cada obra da biblioteca aponta o seu autor em `autor_slug`. A biografia, quando houver, vai em `conteudo/autores/<slug>.md` (uma linha `titulo:`, a linha `---` e o texto, como no modelo `_modelos/autor.md`). Sem ela, a página do autor é esqueleto. "Onde é citado" sai sozinho, procurando o nome do autor nos textos escritos.

@@ -105,6 +105,7 @@ def inline(txt, origem, eu=None):
     t = re.sub(r'\*\*(.+?)\*\*', negrito, t)
     t = re.sub(r'\*(.+?)\*', r'<em>\1</em>', t)
     t = re.sub(r'\[(.+?)\]\((.+?)\)', lambda m: f'<a href="{link(origem, m.group(2))}">{m.group(1)}</a>', t)
+    t = re.sub(r'\[(\d{1,2})\]', r'<sup class="ref"><a href="#n\1">\1</a></sup>', t)
     return t
 
 def md(corpo, origem, eu=None):
@@ -463,24 +464,24 @@ def rege_um(p):
 def frase_condicao(p, s, c):
     P, S = p['titulo'], s['nome']
     if c == ['D', 'E']:
-        return f'{P} está em casa em {S}, um dos signos que rege, e também se exalta ali: é a sua melhor condição.'
+        return f'{P} está em casa em {S}, um dos signos que rege (o seu **domicílio**), e também se exalta ali (a sua **exaltação**): é a sua melhor condição.'
     if c == ['X', 'Q']:
-        return f'{P} está em exílio e em queda em {S}: as duas condições contrárias se somam.'
+        return f'{P} está em **exílio** e em **queda** em {S}: as duas condições contrárias se somam.'
     if c == ['D']:
-        return f'{P} está em casa em {S}: é {"o único signo" if rege_um(p) else "um dos signos"} que rege, e ali a força se exprime como é.'
+        return f'{P} está em casa em {S}, no seu **domicílio**: é {"o único signo" if rege_um(p) else "um dos signos"} que rege, e ali a força se exprime como é.'
     if c == ['E']:
-        return f'{P} se exalta em {S}: é como um hóspede de honra, num signo que não é o seu, mas o eleva.'
+        return f'{P} se exalta em {S}: é a sua **exaltação**, como a de um hóspede de honra, num signo que não é o seu, mas o eleva.'
     if c == ['X']:
-        return f'{P} está em exílio em {S}, o signo oposto {"ao seu domicílio" if rege_um(p) else "a um dos seus domicílios"}: é como um estrangeiro que não fala a língua.'
+        return f'{P} está em **exílio** em {S}, o signo oposto {"ao seu domicílio" if rege_um(p) else "a um dos seus domicílios"}: é como um estrangeiro que não fala a língua.'
     if c == ['Q']:
-        return f'{P} está em queda em {S}, o signo oposto ao da sua exaltação: é como um rei que perdeu o trono.'
-    return f'{P} não tem em {S} nenhuma das quatro dignidades: está {adj(p, "peregrino", "peregrina")}, como quem está de passagem.'
+        return f'{P} está em **queda** em {S}, o signo oposto ao da sua exaltação: é como um rei que perdeu o trono.'
+    return f'{P} não tem em {S} nenhuma das quatro **dignidades**: está **{adj(p, "peregrino", "peregrina")}**, como quem está de passagem.'
 
 def frase_senhor(p, s):
     r = PLANETA[s['regente']]
     if r['slug'] == p['slug']:
         return f'{p["titulo"]} é {adj(p, "o próprio senhor", "a própria senhora")} de {s["nome"]}: governa o signo em que está.'
-    return (f'O senhor de {s["nome"]} é {minus(r["titulo"])}: para ver como {minus(p["titulo"])} age aqui, '
+    return (f'O **regente** de {s["nome"]}, o seu senhor, é {minus(r["titulo"])}: para ver como {minus(p["titulo"])} age aqui, '
             f'olhe também onde {minus(r["titulo"])} está, e como está.')
 
 def slug_ps(p, s): return f'{p["slug"]}-em-{s["slug"]}'
@@ -558,23 +559,22 @@ def pagina_planeta_signo(p, s):
     resumo = f'{p["titulo"]} em {s["nome"]}: a força que {p["verbo"]}, no modo {contrai(imagem_signo(s))}. Ali, {cond_curta}.'
     meta, corpo = meta_de('planetas-nos-signos', slug)
     escrito = bool(corpo)
+    resumo = meta.get('resumo', resumo)
+    partes = [
+        ('A natureza', [negritar(mp.get('resumo', ''), p['nome']), D.FACULDADE_FRASE[p['slug']]]),
+        ('O modo', [negritar(ms.get('resumo', ''), s['nome']),
+                    'Na filosofia natural, ' + D.ELEMENTO_FRASE[s['elemento']] + '; e ' + D.MODO_FRASE[s['modo']] + '.']),
+        ('A condição', [frase_condicao(p, s, c) + ' ' + frase_senhor(p, s)]),
+    ]
+    corpo_html = ''
+    for t, paragrafos in partes:
+        corpo_html += f'<h2 id="{ancora(t)}">{t}</h2>\n' + ''.join(f'<p>{inline(x, origem)}</p>\n' for x in paragrafos if x)
     if escrito:
-        resumo = meta.get('resumo', resumo)
-        corpo_html = md(corpo, origem, ('planetas-nos-signos', slug))
-        secs = secoes(corpo)
+        corpo_html += f'<h2 id="{ancora(titulo + " no mapa")}">{esc(titulo)} no mapa</h2>\n' + md(corpo, origem, ('planetas-nos-signos', slug))
     else:
         ESQUELETOS.add(origem)
-        partes = [
-            ('A natureza', negritar(mp.get('resumo', ''), p['nome'])),
-            ('O modo', negritar(ms.get('resumo', ''), s['nome'])),
-            ('A condição', frase_condicao(p, s, c) + ' ' + frase_senhor(p, s)),
-        ]
-        corpo_html = ''
-        for t, txt in partes:
-            ident = re.sub(r'[^a-z0-9]+', '-', t.lower().translate(str.maketrans('áàâãéêíóôõúüç', 'aaaaeeiooouuc'))).strip('-')
-            corpo_html += f'<h2 id="{ident}">{t}</h2>\n<p>{inline(txt, origem)}</p>\n'
         corpo_html += em_preparo(f'{titulo} no mapa')
-        secs = [t for t, _ in partes] + [f'{titulo} no mapa']
+    secs = [t for t, _ in partes] + [f'{titulo} no mapa']
     passos = [('enciclopedia/', 'Enciclopédia'), ('enciclopedia/planetas-nos-signos/', 'Planetas nos signos'), (origem, titulo)]
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'Article', 'headline': f'{titulo} na astrologia tradicional', 'description': resumo, 'inLanguage': 'pt-BR',
@@ -611,35 +611,34 @@ def pagina_planeta_casa(p, n):
     resumo = f'{p["titulo"]} na Casa {R}: a força que {p["verbo"]}, no campo {contrai(c["campo"])}.'
     meta, corpo = meta_de('planetas-nas-casas', slug)
     escrito = bool(corpo)
+    resumo = meta.get('resumo', resumo)
+    if n in ANGULO:
+        pos = f'A Casa {R} é **angular**: começa no **{ANGULO[n]}**, um dos quatro **ângulos** do mapa, e as casas angulares são as mais fortes.'
+    elif POSICAO[n] == 'Sucedente':
+        pos = f'A Casa {R} é **sucedente**: vem logo depois de uma casa angular, e tem força média.'
+    else:
+        pos = f'A Casa {R} é **cadente**: fica entre a casa sucedente e o ângulo seguinte, e é a mais fraca das três posições.'
+    if p['casa_alegria'] == n:
+        pos += f' E é aqui que {minus(p["titulo"])} tem a sua **alegria**: a casa em que está bem.'
+    else:
+        outro = next((q for q in D.PLANETAS if q['casa_alegria'] == n), None)
+        if outro:
+            pos += f' Quem tem a sua **alegria** nesta casa é {minus(outro["titulo"])}.'
+    camada = f'Na leitura das casas como estágios da formação da pessoa, é a {D.ORDINAL[n - 1]} **camada da personalidade**.'
+    partes = [
+        ('A natureza', [negritar(mp.get('resumo', ''), p['nome']), D.FACULDADE_FRASE[p['slug']]]),
+        ('O campo', [negritar(mc.get('resumo', c['resumo']), f'Casa {R}') + ' ' + camada]),
+        ('A posição', [pos]),
+    ]
+    corpo_html = ''
+    for t, paragrafos in partes:
+        corpo_html += f'<h2 id="{ancora(t)}">{t}</h2>\n' + ''.join(f'<p>{inline(x, origem)}</p>\n' for x in paragrafos if x)
     if escrito:
-        resumo = meta.get('resumo', resumo)
-        corpo_html = md(corpo, origem, ('planetas-nas-casas', slug))
-        secs = secoes(corpo)
+        corpo_html += f'<h2 id="{ancora(titulo + " no mapa")}">{esc(titulo)} no mapa</h2>\n' + md(corpo, origem, ('planetas-nas-casas', slug))
     else:
         ESQUELETOS.add(origem)
-        if n in ANGULO:
-            pos = f'A Casa {R} é angular: começa no {ANGULO[n]}, um dos quatro ângulos do mapa, e as casas angulares são as mais fortes.'
-        elif POSICAO[n] == 'Sucedente':
-            pos = f'A Casa {R} é sucedente: vem logo depois de um ângulo.'
-        else:
-            pos = f'A Casa {R} é cadente: fica entre a casa sucedente e o ângulo seguinte.'
-        if p['casa_alegria'] == n:
-            pos += f' E é aqui que {minus(p["titulo"])} tem a sua alegria: a casa em que se sente bem.'
-        else:
-            outro = next((q for q in D.PLANETAS if q['casa_alegria'] == n), None)
-            if outro:
-                pos += f' Quem tem a sua alegria nesta casa é {minus(outro["titulo"])}.'
-        partes = [
-            ('A natureza', negritar(mp.get('resumo', ''), p['nome'])),
-            ('O campo', negritar(mc.get('resumo', c['resumo']), f'Casa {R}')),
-            ('A posição', pos),
-        ]
-        corpo_html = ''
-        for t, txt in partes:
-            ident = re.sub(r'[^a-z0-9]+', '-', t.lower().translate(str.maketrans('áàâãéêíóôõúüç', 'aaaaeeiooouuc'))).strip('-')
-            corpo_html += f'<h2 id="{ident}">{t}</h2>\n<p>{inline(txt, origem)}</p>\n'
         corpo_html += em_preparo(f'{titulo} no mapa')
-        secs = [t for t, _ in partes] + [f'{titulo} no mapa']
+    secs = [t for t, _ in partes] + [f'{titulo} no mapa']
     passos = [('enciclopedia/', 'Enciclopédia'), ('enciclopedia/planetas-nas-casas/', 'Planetas nas casas'), (origem, titulo)]
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'Article', 'headline': f'{titulo} na astrologia tradicional', 'description': resumo, 'inLanguage': 'pt-BR',
@@ -1102,9 +1101,9 @@ def pagina_biblioteca():
     def partes(b):
         n_caps = contar_caps(b)
         return f'{len(b["livros"])} {"livros" if len(b["livros"]) > 1 else "texto"}' + (f' · {n_caps} capítulos' if n_caps else '')
-    itens = ''.join(f'<li><a href="{link(origem, caminho_obra(b))}"><b>{esc(b["titulo"])}</b></a><span class="selo">Tradução prevista</span><span><a href="{link(origem, caminho_autor(b["autor_slug"]))}">{esc(b["autor"])}</a> · {esc(b["epoca"])} · do {esc(b["lingua"])} · {partes(b)}</span><p>{esc(b["nota"])}</p></li>' for b in D.BIBLIOTECA)
-    out += f'''<section class="secao"><div class="caixa"><p class="rotulo azul">A estante</p><h2>O que vai entrar</h2>
-<p class="intro">Cada obra vai sair aos poucos, capítulo por capítulo: o texto na tradução de cá, o comentário ao lado de cada parágrafo, e as remissões aos verbetes da enciclopédia. Cada obra tem a sua página, com a ficha e o sumário; <a href="{link(origem, caminho_cap(D.BIBLIOTECA[0], 1, 1))}">veja a página-modelo de um capítulo</a>. E cada autor tem a sua, numa <a href="{link(origem, 'biblioteca/autores/')}">linha do tempo</a> que vai do século I ao XVII.</p>
+    itens = ''.join(f'<li><a href="{link(origem, caminho_obra(b))}"><b>{esc(b["titulo"])}</b></a><span><a href="{link(origem, caminho_autor(b["autor_slug"]))}">{esc(b["autor"])}</a> · {esc(b["epoca"])} · do {esc(b["lingua"])} · {partes(b)}</span><p>{esc(b["nota"])}</p></li>' for b in D.BIBLIOTECA)
+    out += f'''<section class="secao"><div class="caixa"><p class="rotulo azul">A estante</p><h2>As obras</h2>
+<p class="intro">Cada obra tem a sua página: quem a escreveu, o que ela é, a ficha e o sumário, livro por livro. Os capítulos traduzidos trazem o texto numa coluna e o comentário ao lado de cada parágrafo, com remissões aos verbetes da enciclopédia; o primeiro é <a href="{link(origem, caminho_cap(D.BIBLIOTECA[0], 1, 1))}">a abertura do Tetrabiblos</a>. E cada autor tem a sua, numa <a href="{link(origem, 'biblioteca/autores/')}">linha do tempo</a> que vai do século I ao XVII.</p>
 <ul class="estante">{itens}</ul></div></section>'''
     out += inscricao(origem)
     out += rodape(origem)
@@ -1121,10 +1120,16 @@ def pagina_casa():
                 'O estudo, aqui, é aberto. Quem quiser o próprio céu lido, ou estudar com ordem, encontra os trabalhos da Via Simbólica.', 'casal-de-velhos')
     principal = next(p for p in D.PRODUTOS if p['destaque'])
     outros = [p for p in D.PRODUTOS if not p['destaque']]
-    cards = ''.join(f'<a class="cartao" href="{link_produto(origem, p)}"><h3>{esc(p["nome"])}</h3><p>{esc(p["frase"])}</p><span class="mais">Conhecer</span></a>' for p in outros)
+    cards = ''.join(f'<a class="cartao" href="{link_produto(origem, p)}"><h3>{esc(p["nome"])}</h3><p><b>{esc(p["frase"])}</b></p>'
+                    + (f'<p>{esc(p["texto"])}</p>' if p.get('texto') else '') + '<span class="mais">Conhecer</span></a>' for p in outros)
+    etapas = [('Os dados', 'Você manda a data, a hora e o lugar do seu nascimento. A hora certa importa: é ela que dá o **Ascendente** e as **casas**.'),
+              ('A leitura', 'O mapa é lido pelo método da Via Simbólica: os sete **planetas**, os doze **signos**, as doze casas, a natureza de cada coisa e o **temperamento**.'),
+              ('O livro', 'A leitura sai num livro em PDF, com o seu nome na capa, escrita em linguagem da sua vida.')]
+    passos_html = ''.join(f'<div class="cartao"><span class="num">{k}</span><h3>{t}</h3><p>{inline(x, origem)}</p></div>' for k, (t, x) in enumerate(etapas, 1))
     out += f'''<section class="secao"><div class="caixa"><p class="rotulo azul">O trabalho principal</p>
 <a class="chamada" href="{link_existente(origem, principal['link'])}" style="padding:40px;gap:14px"><span class="rotulo" style="color:var(--azul-claro)">{esc(principal['nome'])}</span><b style="font-size:clamp(28px,3.4vw,40px)">{esc(principal['frase'])}</b><span style="font-size:17px;max-width:40em">{esc(principal['texto'])}</span><span class="botao claro" style="align-self:flex-start;margin-top:8px">Quero o meu mapa</span></a>
 </div></section>
+<section class="secao"><div class="caixa"><p class="rotulo azul">Como é feito</p><h2>Do seu nascimento ao livro</h2><div class="grade">{passos_html}</div></div></section>
 <section class="secao"><div class="caixa"><p class="rotulo azul">E também</p><h2>Os outros trabalhos</h2><div class="grade">{cards}</div></div></section>'''
     out += rodape(origem)
     escrever(origem, out)
@@ -1184,7 +1189,7 @@ def pagina_inicio():
 <div><input id="q-inicio" name="q" type="search" placeholder="Ex.: Vênus na Casa VII, Saturno em Libra, exílio"><button class="botao primario" type="submit">Buscar</button></div></form>
 </div></section>'''
     out += secao_verbos(origem)
-    estante = ''.join(f'<li><a href="{link(origem, caminho_obra(b))}"><b>{esc(b["titulo"])}</b></a><span class="selo">Tradução prevista</span><span><a href="{link(origem, caminho_autor(b["autor_slug"]))}">{esc(b["autor"])}</a> · {esc(b["epoca"])}</span></li>' for b in D.BIBLIOTECA[:4])
+    estante = ''.join(f'<li><a href="{link(origem, caminho_obra(b))}"><b>{esc(b["titulo"])}</b></a><span><a href="{link(origem, caminho_autor(b["autor_slug"]))}">{esc(b["autor"])}</a> · {esc(b["epoca"])}</span></li>' for b in D.BIBLIOTECA[:4])
     au = lambda sl, nome: f'<a href="{link(origem, caminho_autor(sl))}">{nome}</a>'
     out += f'''<section class="secao"><div class="caixa" style="display:flex;flex-wrap:wrap;gap:48px">
 <div style="flex:1 1 300px"><p class="rotulo azul">Biblioteca</p><h2>Os clássicos, lidos na fonte</h2>
@@ -1232,6 +1237,7 @@ def copiar_estaticos():
 
 # ---------------------------------------------------------------- biblioteca: obra, livro, capítulo
 def caminho_obra(b): return f'biblioteca/{b["slug"]}/'
+def arquivo_obra(b): return os.path.join(AQUI, 'conteudo', 'biblioteca', b['slug'], 'obra.md')
 def caminho_cap(b, livro, cap): return f'biblioteca/{b["slug"]}/livro-{livro}/capitulo-{cap}/'
 CAP_MODELO = ('tetrabiblos', 1, 1)   # o capítulo que serve de modelo da página de leitura
 
@@ -1251,12 +1257,14 @@ def contar_caps(b):
 def pagina_obra(b):
     origem = caminho_obra(b)
     passos = [('biblioteca/', 'Biblioteca'), (origem, b['titulo'])]
-    ESQUELETOS.add(origem)
+    meta_obra, corpo_obra = ler_md(arquivo_obra(b)) if os.path.exists(arquivo_obra(b)) else ({}, '')
+    if not corpo_obra:
+        ESQUELETOS.add(origem)
     ld = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'Book', 'name': b['titulo'], 'author': {'@type': 'Person', 'name': b['autor']}, 'inLanguage': 'pt-BR',
          'translator': AUTOR, 'publisher': EDITORA, 'url': DOMINIO + '/' + origem},
         ld_trilha(passos)]}
-    out = cabeca(origem, f'{b["titulo"]}, de {b["autor"]}: tradução e comentário · Via Simbólica', b['nota'], ld, indexar=False) + topo(origem)
+    out = cabeca(origem, f'{b["titulo"]}, de {b["autor"]}: tradução e comentário · Via Simbólica', b['nota'], ld, indexar=bool(corpo_obra)) + topo(origem)
     out += trilha(origem, passos)
     out += capa(origem, f'Biblioteca · {esc(b["autor"])}', esc(b['titulo']), esc(b['nota']), 'sao-jeronimo')
     blocos = ''
@@ -1264,33 +1272,31 @@ def pagina_obra(b):
         nome_livro = f'Livro {D.ROMANOS[l["n"] - 1]}' if len(b['livros']) > 1 else 'O texto'
         tit = f' · {esc(l["titulo"])}' if l.get('titulo') and len(b['livros']) > 1 else ''
         caps = l.get('capitulos')
+        corpo = f'<p class="resumo-livro">{inline(l["resumo"], origem)}</p>' if l.get('resumo') else ''
         if isinstance(caps, list):
             lis = ''
             for k, nome in enumerate(caps, 1):
                 if cap_existe(b, l['n'], k):
-                    lis += f'<li><a href="{link(origem, caminho_cap(b, l["n"], k))}"><span class="n">{k}</span>{esc(nome)}</a></li>'
-                elif (b['slug'], l['n'], k) == CAP_MODELO:
-                    lis += f'<li><a href="{link(origem, caminho_cap(b, l["n"], k))}"><span class="n">{k}</span>{esc(nome)}</a><span class="selo">modelo da página</span></li>'
+                    lis += f'<li><a href="{link(origem, caminho_cap(b, l["n"], k))}"><span class="n">{k}</span>{esc(nome)}</a><span class="selo">ler</span></li>'
                 else:
-                    lis += f'<li><span class="n">{k}</span>{esc(nome)}<span class="selo">em preparo</span></li>'
-            corpo = f'<ol class="capitulos">{lis}</ol>'
+                    lis += f'<li><span class="n">{k}</span>{esc(nome)}</li>'
+            corpo += f'<ol class="capitulos">{lis}</ol>'
         elif isinstance(caps, int):
-            corpo = f'<p class="nota-livro">{caps} capítulos. O sumário entra com a tradução.</p>'
-        else:
-            corpo = '<p class="nota-livro">O sumário entra com a tradução.</p>'
+            corpo += f'<p class="nota-livro">{caps} capítulos.</p>'
         blocos += f'<div class="livro" id="livro-{l["n"]}"><h3>{nome_livro}{tit}</h3>{corpo}</div>'
     n_caps = contar_caps(b)
+    lidos = sum(1 for l in b['livros'] for k in range(1, (len(l['capitulos']) if isinstance(l.get('capitulos'), list) else (l.get('capitulos') or 1)) + 1) if cap_existe(b, l['n'], k))
     ficha = [('Autor', f'<a href="{link(origem, caminho_autor(b["autor_slug"]))}">{esc(b["autor"])}</a>'), ('Época', esc(b['epoca'])), ('Língua original', esc(b['lingua']).capitalize()),
-             ('Livros', str(len(b['livros']))), ('Capítulos', str(n_caps) if n_caps else 'a definir'), ('Estado', 'Tradução prevista')]
+             ('Livros', str(len(b['livros'])))] + ([('Capítulos', str(n_caps))] if n_caps else []) + ([('Traduzidos aqui', f'{lidos} {"capítulo" if lidos == 1 else "capítulos"}')] if lidos else [])
     ficha_html = ''.join(f'<div><dt>{a}</dt><dd>{v}</dd></div>' for a, v in ficha)
-    intro = (em_preparo_txt('Lugar da introdução do tradutor: quem foi o autor, o que a obra é, de que edição sai a tradução e como ler o comentário.'))
+    intro = md(corpo_obra, origem, ('biblioteca', b['slug'])) if corpo_obra else em_preparo_txt('Lugar da introdução do tradutor: quem foi o autor, o que a obra é, de que edição sai a tradução e como ler o comentário.')
     out += f'''<div class="caixa verbete">
 <article><h2 id="a-obra">A obra</h2>{intro}
 <h2 id="sumario">Sumário</h2><div class="sumario-obra">{blocos}</div></article>
 <aside><div><p class="rotulo azul">Ficha</p><dl class="quadro">{ficha_html}</dl></div>
 <div><p class="rotulo azul">Por onde seguir</p><ul class="lista-links"><li><a href="{link(origem, caminho_autor(b['autor_slug']))}">Quem foi {esc(AUTOR_D[b['autor_slug']]['curto'])}</a></li>
 <li><a href="{link(origem, 'biblioteca/autores/')}">Os autores, na linha do tempo</a></li></ul></div>
-<a class="chamada" href="{link(origem, 'biblioteca/')}"><b>A estante inteira</b><span>As obras que vão entrar na biblioteca, em tradução própria e com comentário.</span></a></aside></div>
+<a class="chamada" href="{link(origem, 'biblioteca/')}"><b>A estante inteira</b><span>As obras da biblioteca, em tradução própria e com comentário.</span></a></aside></div>
 '''
     out += inscricao(origem)
     out += rodape(origem)
@@ -1360,10 +1366,10 @@ def pagina_capitulo(b, livro, cap, modelo=False):
     if prox and cap_existe(b, livro, cap + 1):
         nav = f'<nav class="passos" aria-label="Capítulos"><span></span><a href="{link(origem, caminho_cap(b, livro, cap + 1))}">Capítulo {cap + 1} · {esc(prox)} →</a></nav>'
     elif prox:
-        nav = f'<nav class="passos" aria-label="Capítulos"><span></span><span>Capítulo {cap + 1} · {esc(prox)} (em preparo) →</span></nav>'
+        nav = f'<nav class="passos" aria-label="Capítulos"><a href="{link(origem, caminho_obra(b) + f"#livro-{livro}")}">← O sumário da obra</a><span></span></nav>'
     else:
         nav = ''
-    notas_html = ''.join(f'<li>{inline(n, origem)}</li>' for n in (notas_arq if notas_arq is not None else ['Lugar das notas de tradução: a palavra do original, o que ela diz à letra e por que se traduziu assim.']))
+    notas_html = ''.join(f'<li id="n{k}">{inline(n, origem)}</li>' for k, n in enumerate( (notas_arq if notas_arq is not None else ['Lugar das notas de tradução: a palavra do original, o que ela diz à letra e por que se traduziu assim.']), 1))
     out += f'''<section class="secao"><div class="caixa leitura">
 <div class="aviso-modelo">{em_preparo_txt('Esta é a página-modelo de leitura: o texto à esquerda, o comentário de cada parágrafo à direita, as notas no fim. No celular, o comentário desce para baixo do parágrafo.') if (PREVIA and modelo) else ''}</div>
 <div class="leitura-cab" aria-hidden="true"><span></span><span>Texto</span><span>Comentário</span></div>
@@ -1672,7 +1678,8 @@ def pagina_termo(t, ordem):
     quadro = [('Assunto', f'<a href="{link(origem, "enciclopedia/glossario/#" + ancora_assunto(t["grupo"]))}">{esc(t["grupo"])}</a>')]
     if sin:
         quadro.append(('Também se diz', esc(', '.join(sin))))
-    quadro.append(('Nos textos', f'{len(achados)} {"texto" if len(achados) == 1 else "textos"}' if achados else 'Ainda em nenhum'))
+    if achados:
+        quadro.append(('Nos textos', f'{len(achados)} {"texto" if len(achados) == 1 else "textos"}'))
     quadro_html = ''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a, b in quadro)
     veja = ''.join(f'<li>{tl(origem, v, esc(TERMO[v]["termo"]))}</li>' for v in t['veja'])
     aside = f'<div><p class="rotulo azul">Quadro</p><dl class="quadro">{quadro_html}</dl></div>'
@@ -1754,7 +1761,7 @@ def obras_do_autor(a):
 def linha_estante(origem, b):
     n_caps = contar_caps(b)
     partes = f'{len(b["livros"])} {"livros" if len(b["livros"]) > 1 else "texto"}' + (f' · {n_caps} capítulos' if n_caps else '')
-    return (f'<li><a href="{link(origem, caminho_obra(b))}"><b>{esc(b["titulo"])}</b></a><span class="selo">Tradução prevista</span>'
+    return (f'<li><a href="{link(origem, caminho_obra(b))}"><b>{esc(b["titulo"])}</b></a>'
             f'<span>{esc(b["epoca"])} · do {esc(b["lingua"])} · {partes}</span><p>{esc(b["nota"])}</p></li>')
 
 def pagina_autores():
@@ -1776,7 +1783,7 @@ def pagina_autores():
         itens += (f'<li><span class="quando">{esc(a["datas"])}</span><div><h3><a href="{link(origem, caminho_autor(a["slug"]))}">{esc(a["nome"])}</a></h3>'
                   f'<p>{esc(a["resumo"])}</p><p class="obras">Na estante: {obras}</p></div></li>')
     out += f'''<section class="secao"><div class="caixa"><p class="rotulo azul">A linha do tempo</p><h2>Dezessete séculos de astrologia</h2>
-<p class="intro">Cada autor tem a sua página, com o que ele escreveu, as obras dele que vão entrar na biblioteca e os textos do portal que o citam.</p>
+<p class="intro">Cada autor tem a sua página, com o que ele escreveu, as obras dele na biblioteca e os textos do portal que o citam.</p>
 <ol class="linha-tempo">{itens}</ol></div></section>'''
     out += inscricao(origem)
     out += rodape(origem)
@@ -1811,7 +1818,7 @@ def pagina_autor(a, ordem):
                + (f'<a href="{link(origem, caminho_autor(ant["slug"]))}">← {esc(ant["nome"])}</a>' if ant else '<span></span>')
                + (f'<a href="{link(origem, caminho_autor(seg["slug"]))}">{esc(seg["nome"])} →</a>' if seg else '<span></span>') + '</nav>')
     ficha = [('Nome', esc(a['nome'])), ('Época', esc(a['datas'])), ('Onde viveu', esc(a['lugar'])), ('Escreveu em', esc(a['lingua'])),
-             ('Na estante', f'{len(obras)} {"obra" if len(obras) == 1 else "obras"}'), ('Citado em', f'{len(achados)} {"texto" if len(achados) == 1 else "textos"}' if achados else 'Ainda em nenhum')]
+             ('Na estante', f'{len(obras)} {"obra" if len(obras) == 1 else "obras"}')] + ([('Citado em', f'{len(achados)} {"texto" if len(achados) == 1 else "textos"}')] if achados else [])
     ficha_html = ''.join(f'<div><dt>{x}</dt><dd>{y}</dd></div>' for x, y in ficha)
     out += f'''<div class="caixa verbete"><article>{artigo}</article>
 <aside><div><p class="rotulo azul">Ficha</p><dl class="quadro">{ficha_html}</dl></div>
@@ -1853,8 +1860,8 @@ def pagina_mapa():
     cruz_escritos = sum(1 for t in ('planetas-nos-signos', 'planetas-nas-casas') if os.path.isdir(os.path.join(AQUI, 'conteudo', t))
                         for f in os.listdir(os.path.join(AQUI, 'conteudo', t)) if f.endswith('.md'))
     estado = (f'<p class="intro">Enciclopédia: {escritos + cruz_escritos} de 204 verbetes escritos; '
-              f'{204 - escritos - cruz_escritos} em esqueleto, com o lugar do texto marcado. '
-              f'Glossário: {sum(1 for t in D.GLOSSARIO if termo_escrito(t["slug"]))} de {len(D.GLOSSARIO)} termos definidos. '
+              + (f'{204 - escritos - cruz_escritos} em esqueleto, com o lugar do texto marcado. ' if 204 - escritos - cruz_escritos else 'todos com texto. ')
+              + f'Glossário: {sum(1 for t in D.GLOSSARIO if termo_escrito(t["slug"]))} de {len(D.GLOSSARIO)} termos definidos. '
               f'Autores: {sum(1 for a in D.AUTORES if existe("autores", a["slug"]))} de {len(D.AUTORES)} biografias escritas.</p>') if PREVIA else ''
     out += capa(origem, 'Mapa do portal', 'Tudo o que há aqui',
                 'O portal inteiro numa página: a enciclopédia, os cruzamentos, a biblioteca, as cartas e as aulas.', 'mulher-escrevendo')
@@ -1867,7 +1874,7 @@ def pagina_mapa():
     enc += lista([('enciclopedia/aspectos/', 'Os cinco aspectos', True)] + [(caminho_verbete('aspectos', a['slug']), a['nome'], existe('aspectos', a['slug'])) for a in D.ASPECTOS])
     ps = ''.join(f'<div class="linha-cruz"><b>{p["nome"]}</b>' + lista([(caminho_ps(p, s), s['nome'], existe('planetas-nos-signos', slug_ps(p, s))) for s in D.SIGNOS]) + '</div>' for p in D.PLANETAS)
     pc = ''.join(f'<div class="linha-cruz"><b>{p["nome"]}</b>' + lista([(caminho_pc(p, n), f'Casa {D.ROMANOS[n - 1]}', existe('planetas-nas-casas', slug_pc(p, n))) for n in range(1, 13)]) + '</div>' for p in D.PLANETAS)
-    bib = lista([('biblioteca/', 'A estante', True)] + [(caminho_obra(b), f'{b["titulo"]}, de {b["autor"]}', False) for b in D.BIBLIOTECA])
+    bib = lista([('biblioteca/', 'A estante', True)] + [(caminho_obra(b), f'{b["titulo"]}, de {b["autor"]}', os.path.exists(arquivo_obra(b))) for b in D.BIBLIOTECA])
     bib += lista([('biblioteca/autores/', 'Os autores', True)] + [(caminho_autor(a['slug']), a['nome'], existe('autores', a['slug'])) for a in autores_em_ordem()])
     glos = ''.join(f'<div class="linha-cruz larga"><b>{esc(g)}</b>' + lista([(caminho_termo(t['slug']), t['termo'], termo_escrito(t['slug'])) for t in D.GLOSSARIO if t['grupo'] == g]) + '</div>' for g in D.GRUPOS)
     cartas = lista([(CARTAS, 'Correspondências: todas as cartas', True)] + [(caminho_carta(c), f'Carta nº {c["n"]}: {c["titulo"]}', True) for c in D.CARTAS if c.get('inteira')])
