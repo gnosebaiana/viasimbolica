@@ -1,5 +1,5 @@
 resumo: O céu do instante e do lugar em que alguém nasceu: os sete planetas nos doze signos, repartidos pelas doze casas, que se contam a partir do **Ascendente**.
-fonte: Livro A Psicologia das 12 Casas, Cap. V (o horizonte leste visto do lugar do nascimento; as casas contadas do Ascendente, em sentido anti-horário).
+fonte: Livro A Psicologia das 12 Casas, Cap. V (o horizonte leste visto do lugar do nascimento; as casas contadas do Ascendente, em sentido anti-horário); MPA 1, Aula II; MPA 1, Aula VI; MPA 1, Aula X
 ---
 ## O céu em duas dimensões
 
@@ -22,3 +22,19 @@ A parte mais difícil de aprender astrologia é a delineação: conseguir conjug
 E aqui se chega ao fundo da questão, que não é técnico. Aprenda a olhar para a sua disposição natural com benevolência. Não para ter orgulho, nem para se achar mais que os outros — mas pense: por que você é introvertido, e não extrovertido? por que é emotivo, e não mais objetivo? por que nasceu corajoso, e não mais precavido? Porque o próprio Deus o dotou dessa natureza — e Ele o fez assim porque sabia que, assim, você teria mais chances de se salvar. Amar a própria natureza é, de algum modo, um ato de gratidão para com a divina providência.
 
 O grau máximo dessa gratidão tem nome: santidade. A biografia dos santos é, ao mesmo tempo, a anulação do próprio mapa e o cumprimento perfeito das disposições solares do próprio mapa: quando você olha para um santo, entende o máximo a que uma pessoa com disposições específicas pode chegar. O céu do nascimento é o barro; o que se faz dele — eis a única coisa que, debaixo dessas estrelas todas, sempre foi só sua.
+
+## A fábrica de celulares
+
+Há quem diga que a astrologia não funciona porque, se funcionasse, quem nasce no mesmo lugar e na mesma hora seria igual. Responda o seguinte: se você tem uma fábrica de celulares e fabrica cinco mil celulares com a mesma máquina, na mesma hora, todos eles vão sair iguais? Não é verdade que alguns deles vão vir com defeito de fábrica? Se, para coisas que são objetos, quando você usa a mesma forma, no mesmo lugar, a mesma técnica, fazendo do mesmo jeito, uns vêm em perfeito estado e outros vêm defeituosos, quanto mais complexo não é o negócio para uma pessoa, que tem outras variáveis para além da mecânica?
+
+E, no mesmo hospital, no mesmo dia, basta mudar duas horas: o simples fato de alguém ter o Ascendente em Gêmeos ou em Touro muda o mapa inteiro. Porque num mapa Mercúrio vai ser muito importante: essa pessoa vai ser mais ativa e vai tender a se relacionar com a racionalidade, com a mente. A outra vai ser muito mais da matéria, da habilidade manual, vai ser muito mais reclusa. Se você muda duas horas, já muda muita coisa. Só que o moderno não é capaz de ver isso, porque são pessoas que só veem a quantidade das coisas, e não veem mais a qualidade delas.
+
+Como antigamente o mapa precisava ser calculado à mão, era mais interessante que fosse quadrado em vez de redondo, porque é difícil reproduzir um círculo perfeito. Os mapas eram feitos assim, e em cada casa se escrevia o signo dela e os planetas que caíam ali: na I, Aquário; na II, Peixes; na III, Áries; o Sol e a Lua na IX; Mercúrio na X; a Parte da Fortuna em Touro, na IV. Antigamente era assim que se fazia.
+
+## Não olhe só o signo
+
+Quando você bate o olho no mapa natal, quais são os pontos mais importantes? São sempre o **ascendente**, o **Sol** e o **Meio do Céu**, a **Casa X**. O ascendente, porque vai ditar a motivação primária e, em grande parte, o temperamento do sujeito. O Sol, porque é aquilo que você é essencialmente e aquilo que busca alcançar pelo exercício da vontade. E a Casa X, porque é a coisa que você quer realizar no mundo.
+
+Não olhe para o mapa das pessoas olhando só o signo. Não olhe para o mapa do sujeito dizendo "ele é taurino", "ele é isso", "ele é aquilo". O mapa natal é um mapa inteiro: você tem de olhar para o ascendente, para o Sol, para a Casa X e para o planeta que domina o mapa. Em alguns mapas o Sol não vai ter importância nenhuma; o ascendente vai ser muito mais importante, o **dominante** vai ser mais importante, um planeta na Casa X ou na Casa I vai ser muito mais importante. Conheço arianos de quem ninguém diria que são arianos: parecem muito mais taurinos do que arianos.
+
+Se você quiser saber astrologia, precisa saber que os mesmos posicionamentos, em mapas diferentes, vão ter significações diferentes. Você precisa saber olhar para o mapa.

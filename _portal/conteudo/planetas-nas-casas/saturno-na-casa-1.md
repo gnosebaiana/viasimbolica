@@ -1,5 +1,7 @@
-fonte: Comunidade LiterAstro (Telegram), 13/01/2026 e 05/03/2026
+fonte: Comunidade LiterAstro (Telegram), 13/01/2026 e 05/03/2026; MPA 1, Aula VI
 ---
 Eu tenho uma carta de quando era jovem que descreve perfeitamente a minha Casa I: "Nunca fui um homem dado às aparências (Saturno na I). Para mim, sempre me importou o que as coisas são, não com o que elas se parecem (Sol em Virgem, regente da I em Libra). Dentre os vícios que me perturbam a alma, não figura a vaidade (Saturno na I). Sempre tive naturalmente em mim a faculdade de saber o meu lugar, e, se intuo erroneamente a minha posição, quase sempre o faço para baixo; raramente para cima (Saturno na I)."
 
 Acho que o Saturno na I me protege de ter essa postura de quem xinga os outros por ser "subvalorizado". Eu realmente acho que vivo muito além do que mereço. Constantemente me vejo tentando comprimir o que tenho para dizer porque tenho a sensação de que estou incomodando demais o fulano (mesmo quando o fulano está se beneficiando de algo que estou falando de graça). Mesmo o tempo dos outros, eu tenho receio de "roubar"; e, quando as pessoas ouvem o que eu digo, eu me sinto grato, porque penso que, para me ouvir, a pessoa está abrindo mão de se divertir, ficar com a família, ficar com os amigos etc. Os que se julgam subvalorizados são extremamente infelizes.
+
+Eu, por exemplo, tenho Saturno na Casa I. A autoimagem, para mim, é um problema. Se pudesse, não apareceria em vídeo; preferiria só falar. Mas preciso falar. E é uma coisa curiosa, porque já vi isso em ultrassonografia de bebê na barriga da mãe: bebê com Saturno na I que, na ultrassonografia, aparece com a mão na cara. É impressionante.

@@ -29,3 +29,11 @@ O [Sol em Gêmeos](enciclopedia/planetas-nos-signos/sol-em-gemeos/) na casa 7 pe
 [Júpiter na casa 7](enciclopedia/planetas-nas-casas/jupiter-na-casa-7/) dá uma tendência natural a ter contratos e associações afortunadas: tendência a ajudar clientes, saber negociar com eles, beneficiá-los com o seu trabalho e se beneficiar pelo contrato deles etc.
 
 Se uma mulher tem [Sagitário](enciclopedia/signos/sagitario/) na casa 7, o que ela espera de um homem são justamente os valores sagitarianos: que ele seja um agente de expansão nos horizontes dela, alguém “fora da caixa” que a tire da rotina-prisão e lhe mostre o mundo.
+
+Lilly nunca aconselharia, numa terapia de casal, que se pusessem outras pessoas na relação para apimentá-la. Por quê? Porque ele sabe que a natureza dos relacionamentos é a natureza da Casa I e da Casa VII. É Vênus, é a harmonia, é a fidelidade. A natureza da relação é a natureza de Vênus e de Libra. Se você coloca outra pessoa aqui, introduz uma coisa de Escorpião: é a traição. E isso não é bom para o relacionamento.
+
+## Debaixo da terra até a sexta casa
+
+Perceba uma coisa: até a sexta camada, até a sexta casa, você está debaixo da terra, está enterrado: ninguém o está vendo ainda. Até aqui, você é um embrião que está dentro da terra, sendo gestado. Ainda não tem valor no mundo, ainda não aparece no mundo. A partir do momento em que consegue, consistentemente, investir a sua liberdade e o seu tempo, subjugando os seus sentimentos, utilizando-se da sua comunicação, do seu gosto, da sua força de vontade interior e da sua potência de movimento, é aí que você entra para a sociedade, começa a poder assinar contratos, a poder ter uma esposa, casar-se. É a Casa VII, a casa dos relacionamentos. Quando você completou isso, está pronto para casar: já consegue sustentar uma casa.
+
+Por que **Libra** rege o casamento, a harmonia, a conciliação? Porque, de algum modo, o seu eu, a sua **Casa I**, precisa ser equilibrado pela sua relação com o outro, que está de frente para você, como a Casa I está oposta e de frente à Casa VII. O mundo do outro é a Casa VII. Se a Casa I é o eu, a Casa VII é o outro. Aqui você já quer assinar contratos, fazer convenções; e só posso confiar nesse sujeito de palavra porque ele está agindo consistentemente com a sua vontade em torno disso.

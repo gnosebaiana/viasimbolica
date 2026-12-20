@@ -1,8 +1,16 @@
 resumo: A conjunção de um planeta com o **Sol**. Toda combustão é uma conjunção, mas nem toda conjunção é uma combustão: combusto é o planeta que está junto do Sol e, por isso, invisível no céu.
-fonte: Comunidade LiterAstro (Telegram), 04/07/2025 e 17/01/2026
+fonte: Comunidade LiterAstro (Telegram), 04/07/2025 e 17/01/2026; MPA 1, Aula VIII
 ---
 Pare de olhar para a tela e pense no céu. Se **Júpiter** está no céu agora bem ao lado do Sol, faça o seguinte: vá à janela e olhe para Júpiter. Você não vai conseguir vê-lo. Por quê? Porque o brilho do Sol o está ofuscando. Ou seja: Júpiter está combusto.
 
 Não complique: combustão é invisibilidade. Qualquer coisa que seja apontada como combusta, num mapa, é invisível. É a regra de ouro do Frawley: *keep it simple*, mantenha a coisa simples.
 
 No mapa de um empresário de sucesso, **Mercúrio**, que representa os clientes (**Casa VII**), está combusto: os clientes gostam tanto dele que nem pensam direito.
+
+A combustão acontece quando o planeta está no mesmo signo que o Sol e a menos de 8° de distância dele. Se está a menos de 17°, está sob os raios do Sol. Oito graus para a frente, oito graus para trás: combustão. De 8 a 17 para a frente, de 8 a 17 para trás: sob os raios do Sol. Verifique também se o planeta está entrando ou saindo da combustão: se está indo na direção do Sol, está aplicando à combustão; se está se afastando, está saindo da combustão. Num mapa com o Sol a 0° e Marte e Vênus a 16°, os dois estão saindo dos raios do Sol: estão a menos de 17°. A combustão vale quando os planetas estão em casas diferentes; só não vale para signo diferente. Se o Sol está a 29° de Gêmeos e o outro planeta a 1° de Câncer, ele não está combusto: está sob os raios do Sol.
+
+A combustão e o estar sob os raios são debilidades: enfraquecem o significado do planeta e a ação do planeta. A combustão é a pior coisa que pode acontecer a um planeta, a pior de todas. É melhor estar oposto a Saturno em Leão, oposto a Saturno em Câncer, do que estar combusto pelo Sol. Combustão é desastre.
+
+A combustão vai ser ruim sempre, em todo caso? Nem sempre. Suponha que acabei de roubar um banco e faço uma horária com o meu astrólogo: vou ser pego pela polícia? Se o regente do Ascendente, isto é, o perguntante, está combusto pelo Sol, isso significa que ele vai ficar invisível, vai passar despercebido. Então a resposta é não: você não vai ser preso. Nesse caso, a combustão é boa. Outro caso em que a combustão é boa: a combustão não faz com que o planeta aja mal, que se manifeste na sua pior forma; faz com que fique apagado. Suponha que eu tenha Vênus em Escorpião, ruim, mas tenha o Sol em Escorpião a 3° de Vênus. Ótimo: praticamente não vou ter os efeitos de Vênus em Escorpião na vida, que vão ficar apagados. A parte ruim é que a vida amorosa inteira vai ser meio atrofiada, como se eu não tivesse vida amorosa, como se não tivesse desejo. Mas, se a combustão afeta um planeta que está ruim, isso pode ter um efeito positivo. Qual é o problema? É que às vezes noto que a combustão faz com que o planeta fique muito proeminente. Já vi isso: uma mulher que tinha o Sol em Gêmeos na V, a casa dos prazeres, e Vênus combusta pelo Sol, em Gêmeos, bem próxima, a 1°. E ela era uma mulher difícil, muito difícil.
+
+Por fim, a oposição ao Sol também é uma aflição, uma debilidade. Tudo o que está oposto ao Sol é ruim: está debilitado e está fraco para agir. Porque o Sol é uma presença opressiva para os outros planetas: ele os apaga e os queima constantemente.

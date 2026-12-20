@@ -1,0 +1,6 @@
+resumo: A faixa do céu pela qual os planetas andam. O Sol dá uma volta inteira nela num ano, sempre sobre a mesma linha, e é nela que acontecem todos os eventos astrológicos.
+fonte: MPA 1, Aula II
+---
+Se você observar o céu a partir da Terra, vai perceber que a posição do Sol, da Lua, de Mercúrio, de Vênus, de Júpiter e de Saturno não é aleatória. Você nunca vai sair hoje e ver o Sol num ponto e amanhã encontrá-lo noutro lugar completamente diferente. Isso nunca acontece. O Sol está sempre dentro de uma mesma faixa do céu. Por quê? Porque, se você observar ao longo de um ano, o Sol dá uma volta inteira no céu. Ele percorre esse caminho sempre sobre essa mesma linha. Nunca se desvia, nunca se atrasa, nunca se apressa. O Sol está sempre fazendo essa dança, nessa linha do céu. E essa faixa do céu pela qual os planetas andam é o que chamamos de eclíptica.
+
+Os planetas só se movem dentro dessa faixa do céu, e é nela que vão acontecer todos os eventos astrológicos. O que é um planeta? É um ponto de luz no céu que se move em relação aos outros planetas. Como esse planeta se move? Ele se move na eclíptica. "E o que é um signo? Eu sou de Áries, o que isso significa?" Se você pegar esse círculo, que é o caminho que os planetas fazem no céu, e o partir em doze partes de trinta graus, você tem os doze signos.

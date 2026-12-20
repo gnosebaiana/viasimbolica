@@ -1,0 +1,6 @@
+resumo: O ponto em que a eclíptica e o equador celeste se encontram, no começo da primavera. É o que chamamos de Áries, o começo da eclíptica, e é dele que se contam os graus de todos os signos.
+fonte: MPA 1, Aula II
+---
+O ano astrológico é determinado pelas estações: a astrologia servia para determinar o ciclo agrário do camponês. Primeiro começa a primavera, depois o verão, o outono e, por fim, o inverno. Como sabemos que estamos na primavera, no verão, no outono e no inverno? O equador celeste é uma linha imaginária, a linha do equador traçada no céu; a eclíptica não é reta, mas inclinada em relação ao equador celeste. Quando a eclíptica e o equador celeste se encontram, você tem o ponto vernal. É o que chamamos de Áries. É o começo da eclíptica.
+
+Aqui estão os primeiros trinta graus: Áries. Depois, a segunda porção de trinta graus: Touro. A terceira porção: Gêmeos. A quarta: Câncer. O que é, então, um signo? O que determina o meu signo? Eu nasci quando o Sol estava a 28 graus de Virgem; ou seja, se você contar, o Sol estava a 178 graus do ponto vernal. Quando digo que o Sol está em Libra, é um jeito de dizer que o Sol está a mais de 180 graus do ponto vernal. É uma coisa física, não uma abstração. Como é que você vai pensar a astrologia? Sempre pensando no modelo do céu.

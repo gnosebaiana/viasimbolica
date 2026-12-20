@@ -1,5 +1,5 @@
 resumo: O ponto em que o horizonte leste, onde o Sol nasce, corta a eclíptica no instante do nascimento. É o começo da **Casa I**, e o signo que está ali diz a natureza com que você nasce, o seu modo de ser um.
-fonte: Livro A Psicologia das 12 Casas, Cap. V.; Comunidade LiterAstro (Telegram), 18/01/2026 e 12/03/2026
+fonte: Livro A Psicologia das 12 Casas, Cap. V.; Comunidade LiterAstro (Telegram), 18/01/2026 e 12/03/2026; MPA 1, Aula X
 ---
 As casas se contam a partir dele, em sentido anti-horário. Se o Ascendente está, digamos, a treze graus de Capricórnio, o Ascendente é **Capricórnio**; e, como quem governa Capricórnio é Saturno, **Saturno** é o **regente** do Ascendente.
 
@@ -18,3 +18,11 @@ Você tem de saber o que é a coisa antes de saber quais são as utilidades dela
 O Leste tem uma qualidade especial, porque é onde o Sol nasce, quando a luz expulsa as trevas do mundo, quando podemos ser, viver e existir no mundo. Por isso os antigos construíam as igrejas voltadas para o Leste, e os cristãos se voltam para o Leste para rezar. Se você entender isso, vai entender por que o Ascendente é tão importante. E não vai se perguntar o que é mais importante, o Ascendente ou o Sol: o Ascendente é importante porque é o lugar no qual o Sol nasce. Se o Sol não existisse, o Ascendente não seria importante, mas a recíproca não é verdadeira: a importância do Sol não depende do Ascendente.
 
 O momento em que você nasceu tem as suas qualidades simbólicas marcadas no seu Ascendente. Se o seu nascimento foi atormentado, doloroso, sangrento, perigoso, provavelmente você tem Ascendente em Áries ou Escorpião, ou tem Marte no Ascendente, ou Marte aspectando o Ascendente por oposição ou quadratura. Se demorou para nascer, provavelmente tem Capricórnio ou Aquário, Saturno no Ascendente ou maus aspectos de Saturno. Eu tenho Saturno na I e deveria ter nascido de um parto normal, pela manhã, mas "não queria sair", como a minha mãe costuma dizer, e só vim nascer à noite, de uma cesárea.
+
+## O alicerce
+
+O ascendente significa aquilo que você é na sua base. Se a nossa personalidade é um edifício, que precisamos construir bloco por bloco, rebocar, lixar, pintar, adornar, mobiliar, e que vai sendo construído ao longo da vida para que atinjamos um objetivo lá no final, o alicerce sobre o qual está posta a nossa personalidade é o nosso ascendente: as nossas disposições mais básicas e mais elementares, as coisas para as quais nos inclinamos naturalmente.
+
+Qual é a diferença entre o seu Sol e o seu ascendente? O seu ascendente é aquilo que você é instintivamente, sem que precise fazer qualquer esforço. Você se inclina naturalmente para as coisas do seu ascendente, sem que precise pensar, sem que precise exercer a vontade conscientemente. Se você só se deixar levar pela vida, vai realizar as coisas que o seu ascendente pede. O Sol é aquilo que você sente assim: "eu nasci para fazer isto, nasci para criar isto, nasci para alcançar isto", e precisa, diligentemente, realizar atos de vontade consciente para chegar a isso, inclusive, por vezes, negando aquilo que o ascendente pede.
+
+É o caso, por exemplo, de uma pessoa que tem ascendente em **Touro** e Sol em **Escorpião**. O ascendente a leva a ser uma pessoa que busca o conforto, a autossatisfação pessoal, enquanto a sua realização pessoal vem pela negação desse mesmo conforto e por atingir um estado de consciência no qual consegue, recorrentemente, expor-se a desconfortos que, malgrado a machuquem, fazem bem ao outro. Pela própria natureza, ela vai ser levada a buscar o conforto, mas vai sentir que a sua realização pessoal sempre passa por se expor a desconfortos.

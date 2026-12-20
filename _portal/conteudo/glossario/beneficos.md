@@ -1,4 +1,8 @@
 resumo: Os dois planetas que a tradição chama benéficos: **Júpiter**, o grande benéfico, e **Vênus**, a benéfica menor. Têm a sua **alegria** nas Casas XI e V.
-fonte: Astrologia em 4 Atos, aulas 09 e 22.
+fonte: Astrologia em 4 Atos, aulas 09 e 22; MPA 1, Aula IV
 ---
 
+
+Por que alguns planetas são chamados maléficos e outros benéficos? Ser maléfico está relacionado ao planeta ser seco, e ser benéfico, ao planeta ser úmido. Ser maléfico ou benéfico não significa ser bom ou ruim; significa ser desagradável ou agradável para nós. Os dois benéficos são Vênus e Júpiter: Vênus é a pequena benéfica, e Júpiter, o grande benéfico. Por quê? Porque o estágio em que você é um adolescente e vive de beijar na boca é muito gostoso. Desejar as coisas é muito gostoso, e não exige que você se esforce. Você vê uma pizza: como é fácil comer a pizza. Você vê uma comida gostosa: isso é muito fácil. E a mesma coisa quando você conquistou os bens e agora tem muito dinheiro, é um sujeito muito abundante: isso também é ótimo. O que é ruim? Ruim é ter de se desgastar para conquistar o que se quer: Marte. E perceber que já não tem vitalidade, que dali para a frente é só para trás: Saturno. As coisas são benéficas quando são úmidas e quando são fáceis: quando você só se molda a elas, quando só as adquire por osmose.
+
+O que seria a educação benéfica de um pai jupiteriano? É aquele pai que dá as coisas a você abundantemente: você acerta, ele o recompensa; você faz as coisas, ele o presenteia. E o que seria um pai maléfico, saturnino? Um pai que age restringindo você: põe o horário para você dormir, para comer; quando você erra, ele o pune, tira as coisas de você. Só que eu pergunto: qual é melhor?

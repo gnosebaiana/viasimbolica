@@ -70,3 +70,23 @@ E em que consiste a reviravolta de sua história? Uma sorte, uma bênção vinda
 ## A troca de pele
 
 Em Touro, a natureza mostra as formas exteriores no ápice da sua beleza; Escorpião é o momento em que as folhas secam e caem, e dá uma nota amarga, que é a morte, o fim das coisas. O fim das formas dá uma nota de que aquilo que vemos e sentimos não é confiável, de que o estado em que estamos agora é passageiro. Por isso Escorpião tem relação com os ritos de passagem, com as idas de um lugar a outro, de uma sensibilidade a outra: é o processo da ecdise, a troca de pele que alguns animais fazem, como as serpentes; os escorpiões também trocam de pele. E vai haver sempre um interesse na morte, na dissecação, no fim das coisas.
+
+## O vinho
+
+Um amigo me disse uma vez: "o simbolismo de Áries é muito evidente no simbolismo de Marte. Marte é o deus da guerra e da combatividade; então ele rege, por exemplo, os militares". E pensou: "mas como é que vamos ver isso em **Escorpião**?" Um signo de água, o que tem a ver? Só que, pensando que Escorpião coincide com o momento do ano em que as pessoas faziam o vinho, ele percebeu o seguinte: no processo de fazer o vinho existe um elemento muito interessante. Quando você tira as uvas das videiras e as coloca numa bacia, o que tem de fazer sobre as uvas? Você precisa marchar sobre elas. E, quando você marcha sobre as uvas, elas sangram. Isso é o simbolismo da guerra, da combatividade: o marchar sobre a uva e o sangrar da uva.
+
+É desse tipo de insight que nasce o verdadeiro conhecimento. Tão logo você tenha uma ideia assim, anote-a, e leve profundamente a sério todos esses movimentos que surgirem em você.
+
+Para o medieval, viver sozinho era sinal de que você sucumbiria ao ciclo de mutações da natureza, e de que as feras selvagens e a hostilidade da natureza seriam aviltantes para você. Seria quase uma certeza de morte, a menos que você fizesse um pacto com essa natureza decaída, por assim dizer. E essa é a imagem da bruxa. A bruxa é aquela que se aparta da sociedade civil, que vive com os bichos e com as feras e que, de algum modo, se identifica com as feras. Esse é o simbolismo de Escorpião.
+
+## O escorpião no assoalho
+
+É nesse momento que acontece aquele período na natureza de que muita gente gosta, inclusive eu: as folhas secam e caem, ficam amareladas e avermelhadas; os galhos ficam secos. Escorpião tem uma orientação para o mistério e para o oculto, porque você já não tem as formas exteriores que vão lhe dizer as coisas: tudo está oculto, tudo está de novo debaixo da terra, ou por baixo da vegetação.
+
+Outro aspecto interessante que dá a Escorpião essa coisa de mistério e de combatividade é o fato de que os animais peçonhentos que vivem na natureza, nas estações frias, buscam lugares quentes para se esquentar. E quais são os lugares quentes em que podem se esquentar? As casas das pessoas. Eles buscavam nos assoalhos e nas casas um lugar em que pudessem se aquecer, e as mães ficavam aflitas, procurando animais peçonhentos no assoalho, porque poderiam picar os bebês. Aqui já vamos notar a dinâmica entre Escorpião e a **Lua**. Escorpião é a queda da Lua. Por quê? Porque a Lua, que é a mãe, está preocupada com o bebê, que também é a Lua. **Câncer** é essa dinâmica do protetor e do protegido, a mãe e o filho. E a mãe e o filho ficam aflitos quando os escorpiões podem entrar nas casas para buscar calor e acabar picando os bebês.
+
+## A uva pisada
+
+Escorpião é o signo que rege a morte, o desconforto e a destruição que constrói alguma coisa. É você pisando a uva, massacrando a uva, para que a uva lhe dê depois o vinho. É a paixão de Cristo: o Cristo se dando em sacrifício para salvar e redimir a humanidade. Isso é uma coisa escorpiana.
+
+Napoleão tinha a motivação primária escorpiana, ascendente em Escorpião, e sabemos que a coragem era parte constituinte da sua personalidade. Era um sujeito muito corajoso, que gostava do perigo, do risco, de estar em situações nas quais podia quase morrer, porque, para ele, só tinham valor as coisas difíceis, árduas, que o levavam à beira da morte.

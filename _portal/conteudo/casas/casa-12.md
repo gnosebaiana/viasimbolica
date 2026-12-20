@@ -35,3 +35,9 @@ A Casa XII é **[Peixes](enciclopedia/signos/peixes/)**, que é a pobreza comple
 A sensação de Casa XII é semelhante à de estar soterrado, preso, isolado, como submerso sob um monte de pedras de que não se pode desvencilhar; como definitivamente perdido, desenganado do caminho de volta, irremediavelmente abandonado etc. Alguém, numa sensação de dor emocional extrema, pode sentir-se exatamente assim, sem ter ideia do que fazer para se livrar da situação atemorizante e aparentemente irreversível.
 
 Há também a autossabotagem de Casa XII: a pessoa que, todas as vezes que repete que é fracassada, que é isso e aquilo, se afunda ainda mais numa areia movediça de que não consegue sair. Ela é o próprio inimigo oculto.
+
+## O monge e o leito do hospital
+
+A décima segunda camada é você agindo diante da eternidade, você agindo diante do próprio Deus. Não mais ativamente, como na **Casa IX**, quando você está buscando um bem espiritual e praticando a religião, mas passivamente, contemplando a infinitude. Você está contemplando esses bens espirituais e se deixando diluir por essas potências espirituais, de modo que vai cada vez mais se identificando com o próprio Deus. É o monge, a vida monástica: o sujeito que olha para o céu e que se perde ali.
+
+E depois há o fim disso tudo, o fechamento da biografia: a sua contemplação diante da eternidade, que é uma coisa aterradora. Chega um momento em que você vai perceber: daqui eu não passo. É, por exemplo, você confinado no hospital nos últimos dias de vida, pensando: "o que havia para trabalhar, já trabalhei. O que havia para cuidar dos filhos, já cuidei. O que havia para amar a minha mulher, já amei. Não dá mais para voltar para casa para amar a minha mulher. Não dá mais para voltar para casa para dar um beijo nos meus filhos: vou morrer." É assim: o meu rim já parou, o meu fígado está parando, o meu coração já está com a pulsação fraca; daqui para a frente, é só para trás.

@@ -1,5 +1,11 @@
-fonte: Leitura provisória pelo método (natureza, modo, condição), a partir dos verbetes e do livro.
+fonte: MPA 1, Aula X; o texto anterior, leitura provisória pelo método (natureza, modo, condição).
 ---
 Com **Saturno em Áries**, a força que limita encontra o signo que começa. Áries é o signo cardinal do Fogo, o começo da primavera, o broto que rompe a terra: o assunto do signo é iniciar, e Saturno, que guarda e espera, tende aqui a frear o começo ou a ser arrastado por ele. Daí a impaciência com o limite, ou o medo de começar.
 
 Em **queda**, Saturno é fraco, e a disciplina custa: você aprende devagar a medir o próprio impulso, às vezes depois de começar muitas coisas que não terminou. Em compensação, o que se aprende assim fica. O freio bem posto não impede a corrida: dá direção a ela, e pôr o freio no lugar é obra do **hábito**.
+
+**Saturno** rege o limite, a velhice, a sapiência, as coisas que duram muito e que são estáveis, duráveis e lentas, que vêm a nós por meio do trabalho, do labor e do esforço constante na direção de um único objetivo. E a queda de Saturno é **Áries**. Por quê? Porque Áries rege a impulsividade, a combatividade, a capacidade de começar as coisas rápido, de fazê-las com energia. Saturno é um velho, é o jeito prudente: a cabra montesa, Capricórnio, vai subindo degrau por degrau, sempre sondando o terreno antes de pôr o pé ali.
+
+Com Saturno em Áries vai acontecer o seguinte. Ou Saturno destrói as qualidades arianas, isto é, a pessoa, quando deveria agir com impulsividade, rapidez e destreza, retrai-se. Aparece para ela uma oportunidade de começar um negócio, um novo empreendimento, de fazer alguma coisa nova, de inovar no mercado, e ela trava, congela. Quando deveria agir rápido, o que faz é: "vou planejar, vou ver se consigo, vou tentar ver o que pode dar errado", e perde a oportunidade. Ou, ao contrário, a qualidade do signo afrouxa a qualidade saturnina: nas ocasiões em que deveria ser prudente e planejar, ela age com impulsividade. Quando deveria sondar o que precisa fazer para chegar ao objetivo que pôs para si mesma, diz: "vamos abrir a empresa, vamos contratar gente, vamos alavancar, vamos tomar empréstimo", e quebra.
+
+Quem tem Saturno em Áries sempre vai ter essa dupla dinâmica: ou a parte marcial destrói a parte saturnina, ou a parte saturnina destrói a parte marcial. Ou a qualidade saturnina de retração reprime, oprime e recalca a qualidade ariana de impulsividade, ou a qualidade ariana destrói e afrouxa a qualidade saturnina de prudência, de lentidão, de consideração ponto por ponto.

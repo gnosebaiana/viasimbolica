@@ -40,3 +40,9 @@ Se Áries é o símbolo hipermacho do carneiro, Touro é o signo da vaca, o anim
 ## O solo
 
 Se Áries é a semente que penetra o solo e conquista o terreno, Touro é o próprio solo: o solo que se permite penetrar, por assim dizer. A disposição para receber uma coisa que se vai guardar dentro de si é Touro; a gestação dessa coisa é **[Câncer](enciclopedia/signos/cancer/)**. Touro pode significar o período fértil da mulher, e é um signo muito sexual nesse sentido, mas essa disposição não se restringe ao sexo: estende-se a tudo aquilo que vem do outro. No princípio, Deus criou o céu e a terra, o céu como o princípio masculino e a terra como o princípio feminino, passivo; e a terra foi criada sendo um jardim, o Éden. Esse jardim é o símbolo de Touro: o estado de receptividade primordial e de beleza, simbolizado na estação da beleza, que é a primavera.
+
+## A colheita da força bruta
+
+A qualidade da primavera se instala, vem com toda a força e com toda a atividade, até que se estabiliza: você chega ao signo fixo da primavera, que é Touro. Se **Áries** representa a fecundação, a penetração da semente na terra, Touro representa justamente a materialização, o desabrochar dessa mesma potencialidade.
+
+Se em Áries havia um esforço para estabelecer esse período do ano, em Touro já existe a materialização e a fruição: é como a colheita dessa força bruta, que resulta num repouso, e esse repouso pode resultar numa preguiça ou numa teimosia. Em Touro existe uma estabilização do mundo material. O taurino fica assim: "isto aqui está tão gostoso, tão bom, que não quero nem sair daqui; quero morar aqui. É comida boa, é beleza".

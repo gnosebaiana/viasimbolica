@@ -1,4 +1,4 @@
-fonte: Comunidade LiterAstro (Telegram), 13/04/2025 e 10/08/2025
+fonte: Comunidade LiterAstro (Telegram), 13/04/2025 e 10/08/2025; MPA 1, Aula II
 ---
 Marte em Touro tem duas manifestações: ou a ira marcial descontrola o animal massivo do Touro, o que se traduz numa força pesada e desgovernada (o sujeito é um descontrolado obsessivo, constante no descontrole; busca ferozmente realizar os próprios prazeres, busca com impulsividade o prazer material), ou a passividade e a secundaridade taurinas castram a atividade marcial.
 
@@ -7,3 +7,5 @@ Se você quiser entender por que Marte em Touro está no próprio detrimento, é
 Ronnie Coleman, o fisiculturista que ficou conhecido por agachar com uma tonelada (literalmente: fazia agachamento livre com 500 kg de cada lado), tinha tudo em Touro: Sol, Marte, Júpiter e Mercúrio. No caso do Coleman, o negócio era que ele não parava de aumentar a carga. Era literalmente um touro: puxava mais e mais peso, *ad aeternum*.
 
 Hitler também tinha Marte em Touro. Para os astrólogos modernos, é inconcebível que ele tenha sido o que foi com o mapa que tinha: Ascendente em Libra, Sol, Marte e Vênus em Touro. Inventaram, por isso, a ideia de que Hitler era ariano, e põem na conta da "raiva ariana" a máquina de guerra que ele foi. Ele era indiscutivelmente taurino. Se você ler as descrições do Sol em Touro e do Ascendente em Libra escritas pelos modernos, elas dizem que é alguém que gosta de doce, gosta de brincar, não gosta de brigar etc.
+
+Faça o exercício de encaixar a coisa como um quebra-cabeça. Marte rege a impulsividade. Touro rege o conforto. Então é um homem que tem muito impulso para conseguir conforto? Ou é um homem que nunca começa as coisas porque quer estar confortável? E, se ele faz isso na Casa VII, é um homem que nunca começa relacionamentos porque não quer sair da zona de conforto? Ou um homem que sempre termina os relacionamentos porque quer estar confortável? Você tem de começar a fazer esse exercício, de tentar combinar. Se alguém fala sempre por você, você não aprende: e, quando não houver mais quem fale, você não vai conseguir saber sozinho.

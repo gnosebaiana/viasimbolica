@@ -1,4 +1,6 @@
 resumo: Cada uma das potências da alma, que no céu são os sete planetas: o **senso comum**, a **cogitativa**, o **apetite concupiscível**, a **vontade**, o **apetite irascível**, o **intelecto agente** e o **intelecto paciente**.
-fonte: Livro A Psicologia das 12 Casas, Cap. III; o esquema planeta e faculdade (21/11/2026).
+fonte: Livro A Psicologia das 12 Casas, Cap. III; o esquema planeta e faculdade (21/11/2026); MPA 1, Aula IV
 ---
 
+
+Eu olho para a garrafa e percebo que a garrafa é uma garrafa: a **Lua**, o senso comum. Percebo que com a garrafa posso matar a minha sede: **Mercúrio**, a faculdade estimativa. Depois percebo que gosto de beber água, porque gosto de ter o meu corpo hidratado; eu desejo isso: **Vênus**, o apetite concupiscível. Eu sou livre, inclusive, para beber água ou não beber água; posso deliberadamente deixar de beber água, me mover ou não me mover na direção da água: a vontade, o **Sol**. E agora percebo o seguinte: tenho que fazer um esforço. Tenho que me mover na direção da garrafa, na direção do mercado; tenho que trabalhar e me esforçar para conseguir o dinheiro necessário para comprar uma garrafa de água. **Marte** significa isso: o esforço, a combatividade, o viço, o vigor, o poder. Essa capacidade de dizer: já entendi que é isso que eu quero, que eu desejo; agora vou lutar por isso, vou batalhar por isso.

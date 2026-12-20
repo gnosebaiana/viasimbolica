@@ -1,5 +1,11 @@
-fonte: Leitura provisória pelo método (natureza, modo, condição), a partir dos verbetes e do livro.
+fonte: MPA 1, Aula X; o texto anterior, leitura provisória pelo método (natureza, modo, condição).
 ---
 Com o **Sol em Touro**, a vontade se firma. Touro é o signo fixo da Terra, o meio da primavera, o pasto que cresce devagar: decidir, aqui, tende a ser sustentar, conservar, construir com o que se tem. Você quer segurança, frui o que conquistou e muda de ideia com dificuldade.
 
 Sob **Vênus**, a vontade se ordena pelo que é bom e belo de possuir. A constância é o fruto; a teimosia e o apego ao conforto, o risco. A vontade firme se torna sábia quando distingue o que vale guardar do que só é cômodo.
+
+Muitos astrólogos modernos dizem que Hitler tinha o Sol em Áries, porque é mais fácil explicar por que o sujeito era tão bélico, tão briguento, tão dado à guerra: afinal de contas, Marte é o deus da guerra. Mas ele tinha o Sol em Touro, e **Vênus** rege a imaginação.
+
+Há um livro de conversas com ele, *Hitler Speaks*, de Hermann Rauschning, que evidencia algumas coisas. A primeira é que Hitler era um sujeito apaixonado por arte superior: tinha um gosto artístico muito refinado, idolatrava Wagner, achava que o mundo seria um mundo melhor e decente quando as pessoas todas entendessem que precisavam se dar às artes superiores. A segunda é que Hitler tinha uma imaginação como ninguém. Rauschning conta que, quando ele falava sobre aquilo que queria fazer, não parecia estar contando um plano, mas narrando um romance, criando imagens plásticas, como quem conta uma coisa que já viveu muitas vezes: falava da guerra com intimidade, como se já a tivesse vivido muitas vezes. A maioria das pessoas não tem imaginação, só consegue conceber aquilo que está no seu âmbito imediato; e a grande vantagem de Hitler em relação aos adversários era ter uma imaginação muito melhor do que a de todos eles. Isso está evidenciado no mapa pelo ascendente em Libra e pelo Sol, Marte e Vênus em Touro; e essa imaginação estava toda destinada a cumprir os anseios de Casa X que ele tinha.
+
+Outra coisa: a tentativa sucessiva é uma coisa taurina, porque Touro rege a tenacidade, a persistência, a fixidez numa única coisa. É aquela pessoa que fica fixada numa coisa só e não quer abandonar aquilo que abraçou. Hitler tentou ascender muitas vezes, bateu na trave muitas vezes, mas nunca desistiu: estava sempre tentando alcançar o posto de chefe.

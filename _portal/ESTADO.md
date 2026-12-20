@@ -173,3 +173,30 @@ Fazer:
 - [CONFERIR] O EDV é produto pago; o Guiga mandou pôr tudo no portal, mas vale ele saber que o conteúdo das
   aulas está agora aberto ali.
 - Próximo lote: MPA 1 (Drive › MPA transcrições, Aulas I–X, Google Docs revisados).
+
+## MPA 1 (20/12/2026, noite)
+- Cinco agentes leram as Aulas I–X (Drive › MPA transcrições) e o áudio "Recepção mútua e oposição" com as regras de
+  /home/claude/mpa1/BRIEF.md; os arquivos deles (aula-I.md … aula-X.md, audio-recepcao.md, com Notas e [CONFERIR] de
+  cada aula) ficam em /home/claude/mpa1/ (somem se o ambiente for trocado). Aplicado por /home/claude/mpa1/aplica.py.
+- Entraram 268 trechos (≈68 mil palavras): seções novas nos 7 planetas, nos signos, nas 12 casas, nos aspectos, no
+  índice da Enciclopédia; parágrafos em ~40 cruzamentos; corpo dado a termos do glossário que estavam vazios
+  (qualidades, quente, frio, seco, úmido, elementos); 24 termos novos (dados.py, "# do MPA 1"): polissignificabilidade,
+  polissimbolizabilidade, gradatividade, qualidade sensível, eclíptica, ponto vernal, ordem caldaica, sistema de
+  casas, movimento primário, tema do mundo, delineação, dignidade essencial, triplicidade, dignidade acidental, cazimi,
+  oriental e ocidental, velocidade, orbe, aspecto aplicativo, antíscio, Parte da Fortuna, fases da Lua, senhor da
+  natividade, motivação primária. Os mapas de Hitler e de Napoleão entram só como leitura astrológica.
+- Cortes meus depois dos agentes: as demonstrações de horária (namorada, carteira, "vou ficar com a fulana?"); o orbe
+  de Vênus (7°), que o agente supôs; "santo de segunda camada" (leitura duvidosa) virou "santo com a cabeça de uma
+  criança"; a seção "A horária, a eletiva…" virou "Os quatro níveis".
+- [CONFERIR] principais (o resto está nas Notas de cada arquivo):
+  - Pesos das dignidades (Aula VII): a transcrição está truncada; entrou a tabela tradicional (+5/+4/+3/+2/+1, −5/−4).
+  - Intelecto agente/paciente (Aula IV): ele diz Saturno agente e Júpiter paciente; o portal diz o contrário. Os nomes
+    saíram do trecho; ele decide.
+  - Peregrino (Aula VII): ele o define como "o planeta que não aspecta nada"; ficou de fora, porque contradiz o verbete.
+  - Sentido das casas (Aula VI): ele diz "horário"; ficou de fora.
+  - Força das casas (Aula VI): "II, VIII, VI, XI" corrigido para II, V, VIII, XI.
+  - Animais dos signos (Aula X): "Virgem, o castor", "Libra, o pavão".
+  - Temperamento de Hitler: fleumático na X, melancólico na IX; não entrou.
+  - O exemplo do colérico: em parte entrou em 1ª pessoa ("eu sou colérico", Aula IV); ele hoje se diz melancólico.
+  - Saúde: a gripe e a febre (qualidades) e a depressão (Vênus em Virgem) entraram como imagem.
+- Próximo lote: MPA 2 (Corpus transcrito, 12 aulas TurboScribe, mar.–mai./2026).

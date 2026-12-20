@@ -25,3 +25,7 @@ O céu inclina. Quem faz e guarda os amigos é você.
 ## O Grupo
 
 [Aquário](enciclopedia/signos/aquario/) simboliza o deslocamento do ser, da vontade do Eu — Leão, casa V — para o Grupo, o Grande Rio — Aquário, casa XI.
+
+## O personagem histórico
+
+Uma vez que você exerce a sua vocação, percebe que já não está falando para o seu amigo, para o seu primo, para a sua esposa ou para o seu sócio. Está falando para a própria história humana. Está se relacionando com toda a realidade de modo estrutural. É o eu histórico: você diante da vocação e você diante da história; você é um personagem histórico que está agindo sobre a história. E começa a se ver como um personagem histórico, como alguém que tem amigos e braços direitos que, com você, ajudam na consecução da sua vocação. Essa é a figura da Casa XI, de **Aquário**: o conselheiro.

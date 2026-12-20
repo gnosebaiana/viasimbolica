@@ -17,3 +17,9 @@ Mas o sextil é o mais fraco dos aspectos benéficos. Ele dá o encontro, e o en
 Quando dois planetas do seu mapa estão em sextil, as forças que eles significam se relacionam nesse tom venusino: atraem-se, combinam, cooperam. A condição de cada planeta, no seu signo e na sua casa, continua dizendo com que força cada um entra nessa relação.
 
 A atração está dada. O trabalho fica por sua conta.
+
+## Um pouco de açúcar
+
+Dois planetas a 60° um do outro, por exemplo um planeta em Leão e **Vênus** em Libra, fazem um sextil, e têm a natureza de Vênus: a natureza de ajuda, mas de uma ajuda não muito poderosa. É bom, mas é fraco o aspecto. Se eu pergunto se a vizinha vai me dar açúcar se eu pedir, e eu me relaciono no mapa com a vizinha por um sextil, então sim: ela vai se afeiçoar por mim, vai me achar legal, vai me dar um pouquinho de açúcar.
+
+"Vou voltar com a minha ex-namorada?" Se vocês dois estão num sextil, tendem a voltar, mas não é uma tendência muito forte; vocês não vão se entender super bem. Talvez se beijem, e o beijo seja muito bom. É uma possibilidade. Mas não significa que o negócio vai ser grande coisa.

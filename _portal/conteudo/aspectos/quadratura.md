@@ -19,3 +19,21 @@ Tome a Lua e Mercúrio em quadratura no mapa natal: a sua emotividade e a sua ra
 Cada planeta continua com a sua natureza e com a sua condição, no seu signo e na sua casa; a quadratura acrescenta o atrito entre os dois, e com ele a necessidade de agir.
 
 É um aspecto difícil, mas não é insuperável.
+
+## A briga
+
+Aspecto significa observar. Fazer um aspecto é observar um planeta; é como dizer: esse planeta está no meu campo de visão, e eu estou me relacionando com ele. Quando tenho um planeta a 16° de Touro e outro a 13° de Leão, vejo que esses dois planetas estão a 87° um do outro. Eles fazem uma quadratura imperfeita: por 3°, não fazem a quadratura exata. O que significa que eles têm uma relação entre si, travam uma relação entre si.
+
+Qual é a natureza dessa relação? Sempre que você tem dois planetas formando uma quadratura, eles se relacionam por um aspecto marcial. Têm um aspecto desarmônico porque estão competindo entre si como dois guerreiros, como dois competidores competem um com o outro. O que quer que **Vênus** e **Marte** conjuntos em Touro, na cúspide da VIII, signifiquem, estão em conflito com aquilo que **Saturno** em Leão na X significa. Você precisa pensar assim: a quadratura é como uma briga. Os planetas que estão a 90° um do outro estão brigando entre si. E como sei quem vai ganhar? Sabendo quem está mais forte.
+
+Tudo aquilo que acontece com a natureza de uma quadratura acontece na forma de briga, de desgaste, de um esforço continuado na direção de algo que o desgasta. É Marte. É como um treinamento militar, uma prova para fazer parte do BOPE: aquilo é uma quadratura, é da natureza de Marte.
+
+"Vou voltar com a minha ex-namorada?" Se vocês estão em quadratura, provavelmente sim: vocês se encontram, mas brigam. Provavelmente vão tender a se separar quando se encontrarem, porque vão entrar em atrito. Quadratura é atrito, é fricção.
+
+## Eu, ela e o pai dela
+
+Crie uma situação com base no mapa, com base nos símbolos do mapa. Num mapa com Ascendente em Libra, **Vênus** rege a Casa I: eu sou Vênus. E o outro, o meu parceiro, a minha esposa, o meu sócio, é **Marte**, o senhor da VII, e está junto de mim, em Touro. Toda a entrega é ao outro, dá para ver: eu estou na casa do outro. E estamos na cúspide da Casa VIII, que é a II a partir da VII: estou junto com o meu cônjuge, interessado no dinheiro dele.
+
+E isso está se relacionando de um modo complicado, ruim, belicoso, com algum princípio de autoridade, que é **Saturno** em Leão na Casa X. Pode ser o pai dela. Eu, a minha namorada, o dinheiro da minha namorada, a Casa II a partir da VII, que é a VIII, e o pai dela, que é a autoridade, me limitando e brigando comigo, mas também brigando com ela: porque ele está me magoando, mas está magoando ela junto. O aspecto está aplicando aos dois. Eu e ela, conjuntos na Casa VIII, pensando no dinheiro dela, ou na morte de alguém, pode ser, e o pai dela querendo proibir.
+
+O que estou fazendo? Estou dando personagens: o fato de que Vênus sou eu e Marte é o outro, porque masculino e feminino até combinam; um planeta é hipermasculino, e o outro, hiperfeminino. O senhor da I e o senhor da VII conjuntos no mesmo lugar: eu, ela, pensando na mesma coisa, na mesma casa, e nos relacionando com a autoridade. Como sei que aquilo é uma autoridade? Porque Saturno é de autoridade, porque a Casa X é a casa das autoridades, e porque Leão rege o rei. É uma boa imagem. E como eles se relacionam? Aí você vai ter de ver a natureza do aspecto.

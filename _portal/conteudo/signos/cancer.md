@@ -26,3 +26,17 @@ O glifo de Câncer tem as duas garrinhas do caranguejo, uma em relação à outr
 ## O satélite de um satélite
 
 Os significados de Câncer advêm da natureza da **Lua** e do comportamento que ela tem no céu. A Terra gira em torno do Sol, e a Lua gira em torno da Terra: se a Terra é um satélite do Sol, a Lua é um satélite de um satélite. Há em Câncer, em primeiro lugar, esse caráter de viver, por assim dizer, em torno de algo que está fora de mim. A Lua não tem uma forma fixa: se está cheia, crescente, minguante ou invisível, não depende dela, mas da posição que assume em relação ao Sol. Se está perto do Sol, você não consegue enxergá-la, porque o Sol a ofusca. Afastando-se dele, começa-se a enxergá-la, mas só de um lado: é a lua crescente. Oposta ao Sol, ele a ilumina de frente e ela fica completamente visível; quando o Sol se põe, ela nasce e governa a noite: é a lua cheia. E, quando volta a se aproximar do Sol, volta-se a não ver uma parte dela: é a minguante. Não é uma dinâmica centralizadora, como em Áries; em Câncer não se quer concentrar nada, mas renovar, reviver, sentir o bem presente: estar sempre à volta do objeto amado, ou dos que nos amam. Touro é a mãe-terra, e Câncer, a água-mãe; as duas são irmãs num certo sentido, e por isso a Lua tem o domicílio em Câncer e a exaltação em **[Touro](enciclopedia/signos/touro/)**. Touro seria como a mulher no período fértil, uma abertura para receber as influências de fora; Câncer, a mulher grávida, uma disposição para gestar o que já recebeu.
+
+## A cabeça no seio
+
+**Câncer** tem algo a ver com acolhimento. Câncer tem algo a ver com trazer algo para dentro de si. Por quê? Porque, na natureza, esse é o momento em que você começa a ceifar. Aliás, quando você ceifa uma coisa no campo, a forma que aquilo faz no campo parece um crescente lunar: remete à Lua. O que você faz? Pega aquilo que é frágil, que está fora, e traz para dentro do armazém.
+
+O que Câncer rege no corpo? Os seios e o peito. E o que Câncer diz sobre a mulher? Pense no momento em que você chega para a sua esposa depois de um longo dia de trabalho. O trabalho é o quê? Capricórnio, Casa X. Câncer é o quê? Casa IV. É o fundo do céu, é a sua vida interior. Quando você chega em casa, o que você faz? Você bota a cabeça no seio da sua mulher e repousa ali. Existe algo nesses atos que comunica sentido o tempo todo para nós. Se você é muito canceriana, você convida ao repouso, nesse sentido.
+
+## Os primeiros frutos
+
+A primavera carrega algo de promessa, e essa promessa vai se materializar: vai chegar ao seu pico no verão. E os três signos do verão são Câncer, Leão e Virgem.
+
+A primavera é esse período em que você sai da retração do inverno e começa uma atividade. Mas essa atividade da primavera ainda não é de laboriosidade, porque o calor ainda não é suficiente para que a terra dê frutos. E o trabalho, sobretudo no medievo, estava muito associado à colheita, ao plantio. A primavera ainda é um tempo em que há a promessa: você vê ali flores no campo, mas ainda não há frutos.
+
+Os frutos começam a surgir em Câncer. O Sol vai subindo, subindo, até chegar ao auge, e o auge do Sol é Câncer, que é quando você tem o valor cardinal do verão. É o começo do trabalho e o começo da maturação dos frutos: quando os primeiros frutos começam a surgir e a seiva começa a insuflar a natureza. E aí esse valor do verão se fixa, e se fixa em **Leão**.
