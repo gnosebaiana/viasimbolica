@@ -263,3 +263,13 @@ Fazer:
   Peixes (#024); a anedota de Lilly nas festas (#004).
 - Falta: cartas pessoais (Notion › Casa 3 › Cor, 32 correspondentes, sem o interlocutor), as caixinhas antigas
   (prints, OCR), os áudios e o canal do Telegram (a exportar), a exportação do Instagram.
+
+## Cartas pessoais (20/12/2026, noite)
+- Dois agentes leram 30 das 32 páginas de Notion › Casa 3 › Cor (fora "maria carla" e "k", íntimas); só as cartas
+  escritas por ele, sem o interlocutor; FONTE "Cartas pessoais (data)". BRIEF e Notas em /home/claude/lote5/.
+- Pouco material, como o Guiga previu: entraram 30 trechos (≈7,8 mil palavras), quase todos de yves, kau, deb, fer,
+  bohn, lindoso, lopes, ruana e vivian; termo novo: participação. Páginas sem nada: amarante, gabriela, iza, jes,
+  júlia, juliana, laís, laura, letícia, luiza, thelma, viviane.
+- Cortes meus: o amigo que cobrava os capítulos (Olavo e Tolentino como exemplo); "a devoção popular" (fora do
+  tema); Vênus em Escorpião de 29/10/2026 (era leitura da sensibilidade dele); o verbete "pudor" (vinha de um conto).
+- Aviso ao Guiga: a página "R: 27 de maio de 2023." em Cor não é carta dele e tem conteúdo sexual explícito.

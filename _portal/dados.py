@@ -309,6 +309,8 @@ GLOSSARIO = [
     dict(slug='precessao', termo='Precessão dos equinócios', grupo='O mapa', tambem=['precessão'], veja=['estrelas-fixas', 'signo']),
     dict(slug='firmamento', termo='Firmamento', grupo='O mapa', tambem=[], veja=['estrelas-fixas']),
     dict(slug='sentidos-externos', termo='Sentidos externos', grupo='A alma', tambem=['sentido externo', 'cinco sentidos'], veja=['senso-comum', 'faculdade']),
+    # das cartas pessoais (dez/2026)
+    dict(slug='participacao', termo='Participação', grupo='A alma', tambem=['participar'], veja=[]),
     # das lives e Correspondências (dez/2026)
     dict(slug='mentalidade', termo='Mentalidade', grupo='A alma', tambem=['mentalidade tradicional', 'mentalidade moderna'], veja=[]),
     dict(slug='propensao-natural', termo='Propensão natural', grupo='A alma', tambem=['propensão'], veja=[]),
