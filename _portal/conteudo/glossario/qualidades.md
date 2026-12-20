@@ -1,5 +1,5 @@
 resumo: Os quatro modos de ser que os antigos viam em tudo o que tem corpo. Considerada em si mesma, uma coisa é **quente** ou **fria**; considerada diante do que a toca, **seca** ou **úmida**. Combinadas, as qualidades dão os quatro **elementos**.
-fonte: Livro A Psicologia das 12 Casas, Cap. IV, As quatro qualidades; MPA 1, Aula II; MPA 1, Aula III
+fonte: Livro A Psicologia das 12 Casas, Cap. IV, As quatro qualidades; MPA 1, Aula II; MPA 1, Aula III; MPA 2, Aula 3 (17/03/2026); MPA 2, Aula 5 (24/03/2026)
 ---
 
 
@@ -36,3 +36,37 @@ Só que isso não se aplica só ao ser humano. A astrologia não é algo exclusi
 ## Marte, o Sol, a Lua e Júpiter
 
 Quando eu disser que **Marte** é quente e seco, quero que você já saiba: Marte tende a sair de si e a manter a própria forma. O **Sol** é quente e seco: sai de si e mantém a própria forma. A **Lua** é fria e úmida: mantém-se em si e recebe o que vem de fora. **Júpiter** é quente e úmido, portanto sanguíneo: tende a sair de si e a congregar.
+
+## O livro de capa mole
+
+O que é a quentura ou a frieza? É a disposição que um ente tem para, por si mesmo, agir ou repousar, ser ativo ou ser passivo. Tenho aqui duas coisas frias: uma folha de papel e um cartão de crédito. Se eu as coloco aqui, vemos que a folha de papel e o cartão de crédito não agem um sobre o outro: passivamente ficam aqui. Inclusive, precisam ser sustentados por mim, porque, se eu largar, eles caem no chão. Tendem sempre para baixo; ficam parados. Se eu pegasse esse cartão e começasse a dispersar as partes dele, o que aconteceria? O cartão perderia a sua forma. Deixaria de ser cartão, porque, se as partes dele não permanecem coesas, ele se desfaz, se desmancha.
+
+O polo de quentura ou frieza diz respeito à atividade de si para si: o objeto, considerado em si mesmo, é ativo ou é passivo? Se é ativo, é quente; se é passivo, é frio. Só que existe um outro domínio, o domínio horizontal, em que você não está mais considerando aquilo que a coisa é em relação a si mesma, mas aquilo que ela é em relação às outras coisas. A folha de papel é úmida ou seca? Se eu tentar impor a minha força sobre esse objeto, ele não apresentará uma força de resistência à força que eu fizer sobre ele. Se eu quiser amassar esse papel, ele aceita ser amassado. Se eu desamassar esse papel, ele aceita ser desamassado. Se eu dobrar esse papel, ele aceita ser dobrado; se eu desdobrar, aceita ser desdobrado. E o controle do ar-condicionado? É seco, justamente porque, se eu tentar impor ao controle a mesma força que tentei impor ao papel, ele resiste à minha força. Recusa-se a assumir a forma que eu tento conferir a ele.
+
+Alguém dirá: isso depende muito da força do agente. Não depende, não. Isso depende única e exclusivamente da qualidade intrínseca do objeto. Mas isso vai criar uma relatividade. Um livro de capa mole, em relação a uma folha, é seco; em relação ao controle, é úmido. E esse mesmo controle, em relação à pedra, é úmido. Quer dizer, existem gradações de umidade; mas, fundamentalmente, isto aqui é seco e isto aqui é úmido.
+
+## O pastor-alemão e o gato
+
+É assim que se pensa o simbolismo. Quais são as coisas de fogo? Quais são as coisas de terra? Quais são as coisas de água? Como é que eu posso dizer que uma coisa é de fogo, de terra, de ar ou de água? Pensando. Primeiro: ela é ativa ou é passiva? E, segundo: é seca ou é úmida?
+
+Vamos usar animais para pensar nisso. Um cachorro realmente comunica mais atividade do que passividade. E, no quesito umidade e secura, o cachorro é mais úmido ou mais seco? Vamos criar uma situação de interação entre um cachorro e outra coisa. Eu tenho um cachorro chamado Bob, um pastor-alemão que fica no meu quintal. Todas as noites, às oito horas, eu solto o meu cachorro no quintal. Um ladrão pula no meu quintal, ou seja, interage com o Bob. O Bob vai aceitar o ladrão ou vai impor a sua vontade ao ladrão? Vai impor. Então o cachorro é fundamentalmente quente e seco. E o gato é frio e seco: é um bicho passivo, tranquilo, na dele; e colocar a mão num gato que você não conhece geralmente é perigoso, porque o gato não aceita bem que você coloque a mão nele.
+
+Mas é preciso operar nesta lógica: mesmo que duas coisas sejam úmidas, uma, em relação à outra, é mais ou menos úmida. Podemos dizer que o cachorro é quente e seco; se assumimos isso, o cachorro, em relação aos outros animais, é quente e seco. Mas um pitbull é extremamente quente e extremamente seco em relação a um golden, que é mais fleumático. Quer dizer, eu tenho gênero, espécie e indivíduo. Se eu coloco cachorro como gênero, então, como gênero, vou colocá-los como quentes e secos. Mas, se venho para a espécie, aí tenho pastor-alemão, dobermann, buldogue, pitbull. Do mesmo modo, os objetos, genericamente falando, são frios, porque todos os objetos são inanimados. Mas vamos colocá-los na particularidade, em relação aos outros: entre um relógio e um cartão, qual é o mais quente dos dois? O relógio.
+
+## A folha que cai
+
+O ciclo das estações também obedece a essa mesma lógica, exatamente como acontece no dia. No inverno, a natureza está congelada e submersa sob a água. Quando a primavera começa, o Sol vai ficando cada vez mais alto, e os dias cada vez mais longos. A natureza, que estava muito úmida e estava fria, começa a esquentar, esquentar, esquentar, e fica quente e úmida. Depois o Sol fica tão forte que esquenta as coisas e as seca, e fica quente e seco, como é no verão. E aí o que acontece? Depois o Sol começa a baixar; só que ele expulsou a umidade. Quando ele baixa, o frio volta, mas continua a secura. E, por fim, ele fica tão fraco que as coisas começam a umedecer, e fica frio e úmido.
+
+Isso explica o que acontece com as folhas na natureza. Primeiro estamos no inverno, que é frio e úmido: está tudo muito úmido. Aí a primavera vem e introduz calor. A coisa já tem água, já está úmida, e vai ficando quente, quente, quente. As plantas vão ficando viçosas; é por isso que na primavera as flores brotam e a natureza fica cheia de vida. Aí o Sol vem, esquenta, esquenta, esquenta, e esturrica a folha. Ela continua viçosa, vigorosa, quente, mas seca. Quando o verão vai embora e o outono vem, a temperatura diminui. Só que a planta não tem mais aquela água que a mantinha coesa. Então, o que ela faz? Não consegue mais se adaptar: parte, quebra e cai no chão. Depois disso vem o inverno, que vai umedecer e regar a natureza para que o Sol volte a esquentá-la de novo, e ela fica quente e úmida.
+
+A quentura e a secura não são exatamente a quentura física, no sentido de calor físico, mas movimento e expulsão das partes. A frieza é a mesma coisa. Você pode olhar para a natureza, para uma estação, e dizer se ela é quente e seca ou fria e úmida. Pode olhar para a Lua e dizer se ela é quente e seca, quente e úmida, fria e seca ou fria e úmida. Tudo quanto existe no mundo visível é classificável em quentura, secura, frieza e umidade.
+
+E, se alguém acha que o inverno é frio e seco: é frio e úmido. O que acontece no inverno é justamente que a natureza congela; e gelo é água.
+
+## A boca cheia d'água
+
+A coisa se manifesta numa dialética de luz e sombra, de positivo e negativo, daquilo que se pronuncia e daquilo que como que emana. Existe um tipo de coisa que vai para fora, e essa coisa se manifesta; e, no exato momento em que essa coisa se manifesta, alguma coisa nessa mesma coisa tem que repousar. O repouso e a atividade coexistem necessariamente, porque a realidade é assim. O dia não existe sem a noite, a noite não existe sem o dia; o dia e a noite coexistem, a luz e a sombra. Existe uma dança na realidade, no modo como as duas coisas existem, e a astrologia é o meio por meio do qual você vai captar essa dança.
+
+Por isso a astrologia é um tipo de vocabulário, uma forma simbólica que descreve tudo o que existe. Você pode fazer uma história astrológica, uma astrologia psicológica, uma astroculinária: pode pegar todos os alimentos e dar cada um a um planeta e a um símbolo. E como vai fazer isso? Pegando a natureza, a forma como a coisa se manifesta.
+
+A pimenta existe expulsando. Primeiro, a pimenta está dentro do domínio semântico do fogo. E é fácil saber disso: bote a pimenta na boca, e ela esquenta e seca. E olhe que coisa interessante. Eu antes estava falando de um princípio cosmológico, a luz e a sombra, o dia e a noite; agora estou falando de pimenta. A pimenta esquenta e seca, e, por consequência, a sua boca se enche de água. Quer dizer: no momento em que o fogo é introduzido, a água é introduzida como uma resposta. E vice-versa. A realidade é assim; tudo o que existe é assim. Por isso existe o morde e assopra: no momento em que você se queima, introduz a frieza imediatamente, de maneira rápida. Essa dança da realidade está insinuada em tudo quanto existe, e você precisa treinar o seu olho. Se você quer ser astrólogo, se quer entender o seu mapa, se quer saber ler os símbolos da realidade, é isso que precisa treinar.

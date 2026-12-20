@@ -1,5 +1,5 @@
 resumo: A casa que começa num dos quatro **ângulos**: a I, a IV, a VII e a X. As casas angulares são as mais fortes do mapa e significam um começo, como o signo **cardinal** significa um começo de estação.
-fonte: Astrologia em 4 Atos, aula 18; Livro A Psicologia das 12 Casas, Cap. V.; Comunidade LiterAstro (Telegram), 09/01/2026; MPA 1, Aula VI; MPA 1, Aula VIII
+fonte: Astrologia em 4 Atos, aula 18; Livro A Psicologia das 12 Casas, Cap. V.; Comunidade LiterAstro (Telegram), 09/01/2026; MPA 1, Aula VI; MPA 1, Aula VIII; MPA 2, Aula 9 (09/04/2026)
 ---
 ## O tempo e a distância
 
@@ -16,3 +16,5 @@ E um macete para entender uma coisa: o planeta é tanto mais forte quanto mais p
 As dignidades acidentais começam por casa e por angularidade. A Casa I, a IV, a VII e a X são as casas mais importantes de todas. Princípio geral: as casas angulares são fortes. As sucedentes são as que vêm depois das angulares: a II, a V, a VIII e a XI. E as cadentes, a III, a VI, a IX e a XII, são ruins, são fracas. As casas mais fortes são a I, a X, a VII e a IV, nessa ordem: a Casa I é a mais forte de todas, e a X é a segunda mais forte. Depois, a XI, a V, a IX, a III e a II. E as mais fracas, as piores casas do céu: a VIII, a VI e a XII. Estar ali é ruim, é problema.
 
 "Tenho seis dos sete planetas distribuídos nas Casas VI, VIII e XII." Desculpe dizer isto, mas a sua vida provavelmente vai ser difícil. Uma vida ruim mesmo. Sim, talvez você tenha uma grande biografia, seja um desses santos que são mandados para o campo de concentração, e pode ser um santo lá dentro. Mas você vai para o campo de concentração. Enquanto outras pessoas vão passar as férias nas Maldivas, você vai ser o que sofre. Desculpe dizer, mas é verdade.
+
+Os planetas são agentes, são motores. E esses motores são tão mais potentes quanto mais angulares são. O planeta na Casa I é muito forte; a casa que dá mais força depois da I é a X. Por isso, no mapa de Hitler, **Saturno** tem uma importância muito grande: é o planeta mais forte, o mais capaz de agir. E repare nos eixos angulares: o eixo I e VII é o eixo eu e outro, a Casa I sou eu, a VII é o outro; o eixo X e IV é o eixo da vida exposta e da vida oculta: a sua vida familiar, que é privada, a sua vida pessoal, e a sua vida pública, o seu trabalho, que é a Casa X.

@@ -1,5 +1,5 @@
 resumo: As estrelas do firmamento, chamadas fixas porque, em relação umas às outras, não se movem. No mapa, contam as conjunções exatas, de um grau ou menos.
-fonte: Comunidade LiterAstro (Telegram), 01/11/2025, 17/01/2026, 28/02/2026 e 03/06/2026; MPA 1, Aula VIII
+fonte: Comunidade LiterAstro (Telegram), 01/11/2025, 17/01/2026, 28/02/2026 e 03/06/2026; MPA 1, Aula VIII; MPA 2, Aula 12 (05/05/2026)
 ---
 As estrelas fixas são fixas porque não se movem. Elas se movem (é o que acontece na precessão dos equinócios, as estrelas se movendo em relação à Terra etc.), mas, em relação umas às outras, não se movem. Isso de se a estrela fixa se move ou não depende do referente, e o referente que devemos tomar são as estrelas em relação umas às outras. Por isso, ser separativo ou aplicativo não importa em natal: o que importa é a gradação.
 
@@ -16,3 +16,21 @@ As estrelas têm orbe, mas muito pequeno. Grande é 3°, para as estrelas muito 
 Você vê isso no céu, de verdade, a olho nu. No começo do ano, quando o Sol está em Touro e a Lua fica cheia, Antares, a estrela mais brilhante da constelação de Escorpião, fica juntinha da Lua. Uma vez, em junho, saí de casa, olhei para o céu, olhei para a Lua, vi onde o Sol estava e pensei: dada a posição da Lua, dada a posição do Sol, dado o céu de agora, aqui deve ser Libra, e aquela ali deve ser Spica. Estava junto da Lua. Abri o programa, e era Spica mesmo. Isso é na eclíptica: eu já tenho decorado por onde a eclíptica passa; não é o céu inteiro. Mas nem sempre dá para ver. Quando o Sol está em Escorpião, Antares está no céu de dia, e não dá para ver: está combusta, apagada pelo Sol. Tem de esperar o Sol sair de Escorpião; quando estiver mais ou menos em Peixes, você já consegue vê-la de novo.
 
 Num mapa, você vai olhar se a estrela está conjunta a alguma coisa importante: a cúspide de casa ou o planeta, basicamente. A pessoa tem Antares na cúspide da Casa III: a comunicação dela vai ser tonificada por Antares. Tem Algol na cúspide da VII: os relacionamentos vão ser tonificados pelo significado de Algol. Dizem que só se consideram as estrelas para as casas angulares, mas eu as considero para todas, porque já observei isso muitas vezes: em pessoas que não têm natureza ígnea, colérica, com Ascendente em Libra e Antares na III, é uma pessoa ardilosa na comunicação. Eu vi isso acontecer. Eu ensino o que pratico. Se eu fizer o seu mapa e você tiver alguma estrela importante na cúspide de uma casa, vou considerá-la.
+
+## Um mini-signo
+
+As estrelas fixas sempre têm uma natureza, uma natureza de planetas. Fomalhaut, por exemplo, é da natureza de **Vênus** e de **Mercúrio**. E a estrela tonifica o significado do planeta. É como se ela fosse um mini-signo: tem um efeito parecido com o efeito do signo. Você tem o planeta, que tem uma natureza; o signo molda a natureza do planeta; e a estrela acentua essa característica. Mercúrio em Peixes conjunto a Fomalhaut tem algo mais de venusino e de mercurial.
+
+Um macete para ler estrelas fixas: se o planeta está mal dignificado no signo em que está a estrela, o significado desse planeta conjunto a essa estrela geralmente é negativo. Fomalhaut é uma estrela que está dentro do signo de **Peixes**, e Peixes é a queda e o detrimento de Mercúrio. Por isso os livros associam Mercúrio conjunto a Fomalhaut a uma parte negativa.
+
+Sempre que você vir estrelas fixas no mapa, entre no site Astrology King e pesquise o nome da estrela. Antes, eu recomendava o Constellations of Words, que traz o que Vivian Robson escreveu sobre as estrelas fixas; hoje uso o Astrology King, porque ele pega o que Robson diz e coloca outras coisas mais: a opinião dos tradicionais, de Ptolomeu, de Abu Ma'shar, o que Lilly dizia. Para não perder tanto tempo, o mais importante é você saber qual é a natureza da estrela. Não aconselho que você tente gravar todas as estrelas fixas por enquanto: vá fazendo assim, e eventualmente vai gravando. O site está em inglês, e eu não conheço nenhum site em português que seja bom em relação a estrelas fixas.
+
+## A boca do peixe
+
+Fomalhaut fica na boca do peixe: na constelação do Peixe Austral, ela fica justamente na boca. É uma estrela real. Tem uma significação artística, algo voltado para o sonho. Fomalhaut tem realmente uma característica de espiritualização das coisas materiais, de dar um sentido transcendente àquilo que é material. As pessoas que têm Fomalhaut forte no mapa têm esse caráter de elevar o que é baixo e baixar o que é alto. Fomalhaut está associada ao Arcanjo Gabriel, que é justamente aquele que carrega a mensagem do Espírito, geralmente anunciando um evento, uma boa nova. E, sendo uma estrela real, dá a quem a tem forte uma tendência a ter uma visão para o futuro muito aguçada, muito apurada.
+
+## A baleia de Jonas
+
+Deneb Kaitos é uma estrela da constelação da Baleia. Tudo o que tem Kaitos no nome, nas estrelas, é da constelação da Baleia: Kaitos é de Cetus. Quando pensamos em baleia nas Escrituras, pensamos em Jonas. O simbolismo da baleia é o de um bicho místico gigante que impõe a você uma dificuldade para que você cresça depois: você passa por uma dificuldade e volta mais forte dela. É justamente o que acontece com Jonas: ele é engolido pela baleia, mas consegue sair de lá em segurança.
+
+É uma estrela de significação bem radical. No mapa de Ícaro de Carvalho, Deneb Kaitos está com **Júpiter**, junto à cúspide da **Casa II**, e essa radicalidade da estrela vai se dar nos assuntos de Casa II, que são justamente os assuntos financeiros: uma coisa forte com o dinheiro, o querer ficar rico, e uma tendência ao investimento agressivo.

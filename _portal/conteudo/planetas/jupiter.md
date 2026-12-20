@@ -55,3 +55,11 @@ O sujeito jupiteriano tem esse aspecto de expansão indefinida dos horizontes. S
 ## A nobreza do animal
 
 Uma dica muito boa para você entender o que Júpiter significa: cada signo tem um animal-símbolo. Áries, o carneiro; Touro, o touro; Gêmeos, o macaco, ou os gêmeos; Câncer, o caranguejo; Leão, o leão; Virgem, o castor; Libra, o pavão; Escorpião, o escorpião, a serpente ou a águia; Sagitário, o cavalo, o centauro; Capricórnio, a cabra montesa; Aquário, o homem; e Peixes, o peixe. Júpiter dá um aspecto de nobreza à natureza do signo: onde Júpiter cair, a pessoa vai tender a se comportar de um modo muito nobre em relação a essa mesma coisa.
+
+## Uma nobreza sem centro
+
+O **Sol** tem uma nobreza, uma governança; Júpiter é essa nobreza e essa governança particularizadas, inclusive para quando você não é o centro. É uma governança que não precisa de centralidade. Por isso Júpiter vai ter esse caráter da coisa nobre, que expande o seu espaço vivencial.
+
+Júpiter vai reger os estudos superiores, a busca pela sabedoria. Por quê? Porque há aí a ideia de que você está incompleto e precisa de uma coisa que está fora de você, que é o conhecimento superior; e precisa se elevar a essa coisa e chegar a conhecê-la na sua essência. Essa disposição para você se elevar a um bem é uma coisa sagitariana, jupiterina. Júpiter é o senhor da fartura, do transbordamento, da magnanimidade, das coisas livres e leves. E, nas faculdades, rege a sua tendência a aferir as qualidades essenciais de uma coisa. Nesse sentido, a astrologia é uma arte de Júpiter, porque nela você está se relacionando com as formas essenciais das coisas.
+
+No mundo mineral, Júpiter rege a ametista, o topázio, a safira, e vai ter sempre um aspecto de magnanimidade e de realeza: são pedras muito luminosas, que remetem à vida espiritual, por assim dizer. Dos metais, o estanho. Do mundo vegetal, o carvalho, o figo, a noz-moscada e o dente-de-leão; todos esses são vegetais nobres: o carvalho, por exemplo, é uma madeira muito nobre. Do mundo animal, o elefante, a águia, o pavão, que também são animais que remetem à nobreza e à grandeza, principalmente o elefante. Das partes do corpo humano, o fígado, as coxas e os pés; das cores, o azul e o púrpura.

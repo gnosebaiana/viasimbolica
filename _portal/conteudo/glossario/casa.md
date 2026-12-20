@@ -1,5 +1,5 @@
 resumo: Cada um dos doze campos da vida em que o mapa se divide. A casa é o onde, a área da vida; o signo da **cúspide** é o como, o tom com que ela se apresenta.
-fonte: Livro A Psicologia das 12 Casas, Cap. IV, O tom da casa; MPA 1, Aula II; MPA 1, Aula VI
+fonte: Livro A Psicologia das 12 Casas, Cap. IV, O tom da casa; MPA 1, Aula II; MPA 1, Aula VI; MPA 2, Aula 8 (08/04/2026); MPA 2, Aula 7 (31/03/2026); MPA 2, Aula 12 (05/05/2026)
 ---
 
 
@@ -30,3 +30,29 @@ Os planetas nos signos são a posição do planeta na eclíptica, naquela faixa 
 "Como assim, o signo que está no meio do céu?" Se os signos são lugares no espaço, demarcações de 30 graus naquele caminho da eclíptica, então, se você traça uma linha imaginária no ponto de culminação do céu, acha o meio do céu. Em algum lugar, essa linha imaginária vai furar um ponto desse círculo de 360 graus que é a eclíptica. Quando eu nasci, essa linha imaginária furava o signo de Peixes: tenho Peixes na Casa X. Só que, se tivesse nascido de manhã, doze horas antes, teria Virgem na Casa X, e não Peixes.
 
 Assim, o que determina as casas no mapa astrológico é o lugar e o horário. O que determina a localização dos planetas nos signos é simplesmente o momento. Só a Lua vai mudar; fundamentalmente, o posicionamento vai ser o mesmo.
+
+## As casas do mesmo elemento
+
+Existe uma certa analogia na natureza dos temas tratados pelas casas e pelos signos em relação ao elemento. As Casas I, V e IX, as Casas II, VI e X, as Casas III, VII e XI falam de temas que são comuns.
+
+O fogo rege a ação. E a ação, no ser humano, é gerada justamente por essa coisa que faz com que o nosso corpo possa ser quente: a nossa vitalidade se identifica com o fogo. A **Casa I** trata da nossa autoimagem e do domínio que temos sobre os movimentos do nosso próprio corpo. É a nossa capacidade de nos lançar nesta ou naquela direção, porque é o próprio controle sobre o composto unitário, por assim dizer: a unidade que você tem. Poder dizer que você é Clara, ou Pedro, ou Jorge: o seu nome está na Casa I. A **Casa V** diz respeito à centralidade do eu. É também uma disposição sua de ação, mas já não a sua disposição imediata de ação, a sua capacidade de agir: é o propósito em relação ao qual você age. A **Casa IX** também vai dizer respeito à sua ação, mas não a você enquanto centro criador: às suas ações como produzindo resultados que estão para além da sua própria materialidade.
+
+Com a II, a VI e a X é bem mais fácil, porque a matéria é muito mais grosseira do que o espírito. O fogo se identifica com o espírito, e a terra se identifica com a matéria. Quando você olha para os temas das Casas II, VI e X, vê que são realmente três jeitos diferentes de falar da vida material. A Casa II, de **Touro**, são os seus bens, aquilo que você possui, e também a maneira como você se relaciona com tudo o que existe no quesito fruição. A Casa VI também diz respeito à sua disposição em relação aos bens materiais, mas não como quem frui deles ou os possui: como quem presta um serviço por meio dos bens materiais, ou os organiza, ou os considera na sua utilidade, não na sua gostosura. A Casa X é a mesma coisa: a sua disposição em relação a esse mundo físico em que você se movimenta, mas já não quanto à posse desses bens ou à utilidade deles, e sim quanto ao senso de finalidade. O que estou construindo solidamente cada vez que ajo intencionalmente segundo uma finalidade que já não é terrena, mas transcendente? É o sentido transcendente do trabalho, aquilo que o trabalho pode oferecer de mais alto. É simbolizado por **Capricórnio**.
+
+E uma coisa também fácil de perceber: todos os estágios em que há signos de ar, a Casa III, a VII e a XI, são marcados por uma entrada na vida social. **Gêmeos** e a Casa III são a primeira interação que temos com o ambiente social. E qual é essa primeira relação? É a relação com a família, com os primos, com os irmãos. Na Casa III eu aprendo a falar e entro no convívio dos meus primos e irmãos. Na Casa VII aprendo a trabalhar e entro no convívio da minha sociedade. Na Casa XI aprendo não só a trabalhar, mas a promover mudanças numa escala muito larga.
+
+## O planeta e a casa que combinam
+
+A correlação das casas com os elementos não se estende às dignidades essenciais. Júpiter na Casa III, por exemplo, não está em debilidade por estar numa casa de ar. Isso vai depender não da posição do planeta na casa, mas do planeta em relação ao signo.
+
+Em alguns casos, isso até acontece, pela natureza do planeta não encaixar muito bem com a natureza da casa. **Marte** estaria em detrimento na Casa II e na Casa VII, em Touro e em Libra. E, realmente, Marte não está bem nem na Casa II nem na VII. Na Casa II é a impulsividade para lidar com o dinheiro: Marte na II é um testemunho para a pessoa gastar demais. Na Casa VII é a tendência a não unir, a não conciliar, mas a separar, a brigar, a bravatear: Marte na VII é um testemunho muito forte para divórcio, para separação. Se pensássemos em **Júpiter**, isso já não ficaria tão explícito, porque Júpiter na Casa III é simplesmente a expansividade e uma facilidade na fala. Não julgo que isso seja exatamente uma debilidade. Ou Júpiter na VI, que seria uma facilidade.
+
+Isso é bem relativo. É uma coisa que você vai pegando quando pensa a natureza da coisa. **Saturno** é um planeta que rege a restrição, a lentidão. A Casa VII é uma casa que pede dinamismo, troca com o outro, adaptação; e Saturno é a inadaptação. Saturno e Casa VII não combinam. Vênus e Casa VII combinam. Marte e Casa VII não combinam. Júpiter e Casa VII combinam. Júpiter e Casa II combinam. Marte e Casa II não combinam. Claro que isso tem de ser visto com as outras informações do mapa também.
+
+## A cúspide, o regente e quem está dentro
+
+Eu faço sempre uma análise casa a casa, área da vida por área da vida, e vou por ordem. Primeiro, a cúspide da casa e o signo: essa área da vida vai ter a natureza desse signo. Depois, o regente da casa. Se o regente da II está na própria II, as finanças operam justamente por razões financeiras: é uma pessoa que gasta dinheiro quando faz sentido financeiramente. Se o regente da II estivesse na VII, seria alguém que gasta dinheiro em parcerias, nas associações e nos relacionamentos. Regente da II na Casa V: uma pessoa que gasta dinheiro com prazeres, diversões, criações. Regente da II na Casa IV: uma pessoa que gasta dinheiro com a família, com os próprios sentimentos, ou que tem uma vida financeira muito influenciada pelos seus movimentos interiores. E, por fim, os planetas presentes dentro da casa.
+
+Podemos pôr isso como uma regrinha. Um: a natureza da área da vida, modulada pelo signo em que está a cúspide da casa. Dois: a materialização, a cristalização, dessa área da vida, pelo lugar em que está o regente da casa. Três: as possíveis modulações que essa área da vida causa nas outras áreas, e vice-versa, pela presença de planetas dentro da casa. Os planetas dentro da casa já não tanto influenciam a casa quanto são influenciados por ela.
+
+Outros exemplos. Regente da II na Casa X: a pessoa vai ganhar dinheiro com visibilidade pública e com a carreira. Regente da VII na Casa III: é um indicativo de que provavelmente essa pessoa vai se casar com aluno ou com aluna. Regente da X na Casa III: vai trabalhar com temas de Casa III, como o jornalismo.

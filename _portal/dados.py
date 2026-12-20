@@ -309,6 +309,13 @@ GLOSSARIO = [
     dict(slug='precessao', termo='Precessão dos equinócios', grupo='O mapa', tambem=['precessão'], veja=['estrelas-fixas', 'signo']),
     dict(slug='firmamento', termo='Firmamento', grupo='O mapa', tambem=[], veja=['estrelas-fixas']),
     dict(slug='sentidos-externos', termo='Sentidos externos', grupo='A alma', tambem=['sentido externo', 'cinco sentidos'], veja=['senso-comum', 'faculdade']),
+    # do MPA 2 (dez/2026)
+    dict(slug='analogia', termo='Analogia', grupo='Os signos', tambem=['analogias', 'analógico', 'nexo analógico'], veja=[]),
+    dict(slug='longitude', termo='Longitude', grupo='O mapa', tambem=['longitude celeste', 'longitude eclíptica'], veja=[]),
+    dict(slug='latitude', termo='Latitude', grupo='O mapa', tambem=['latitude celeste', 'latitude eclíptica'], veja=[]),
+    dict(slug='mundo-sublunar', termo='Mundo sublunar', grupo='Os planetas', tambem=['sublunar', 'esfera sublunar'], veja=[]),
+    dict(slug='horizonte', termo='Horizonte', grupo='O mapa', tambem=['linha do horizonte', 'debaixo da terra', 'abaixo do horizonte', 'acima do horizonte'], veja=[]),
+    dict(slug='dispositor', termo='Dispositor', grupo='A condição', tambem=['dispositores', 'disposto por'], veja=[]),
     # do MPA 1 (dez/2026)
     dict(slug='polissignificabilidade', termo='Polissignificabilidade', grupo='Os signos', tambem=['polissignificabilidade do símbolo'], veja=[]),
     dict(slug='polissimbolizabilidade', termo='Polissimbolizabilidade', grupo='Os planetas', tambem=['polissimbolizabilidade dos simbolizados'], veja=[]),

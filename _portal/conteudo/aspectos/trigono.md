@@ -31,3 +31,13 @@ Se for um trígono, se for da natureza de **Júpiter**, você pode ter certeza d
 "Vou conseguir o emprego?", e o seu significador e o significador do emprego fazem um trígono: por sorte, você vai conseguir. O emprego vai ser muito bom, você vai gostar do emprego, a relação com o emprego vai ser muito boa, e você não vai precisar procurar muito para achar.
 
 "Vou voltar com a minha ex-namorada?" Num trígono, provavelmente vocês vão voltar e vão se dar muito bem. O relacionamento de vocês vai, inclusive, promover uma abundância de um para o outro. Claro que dependendo das recepções.
+
+## A base do triângulo
+
+Por que o trígono se chama assim? Porque, se contamos 120 graus, 360 por 120 dá 3: o **Sol** em **Leão**, **Júpiter** em **Sagitário** e um planeta em **Áries** formam um triângulo. Na quadratura, os planetas se observam por 90 graus, três signos depois, e a porção de 360 graus se divide em quatro: Leão, Escorpião, Aquário, Touro formam um quadrado. E, no sextil, você teria um polígono de seis lados: Leão, Libra, Sagitário, Aquário, Áries, Gêmeos, Leão. Um hexágono.
+
+Essas formas geométricas têm uma natureza: elas comunicam algo para você que, por si só, nos dá a natureza dos aspectos. Uma característica do quadrado é a instabilidade, ao contrário do triângulo. Uma coisa é muito mais sólida se tiver uma base triangular, enquanto o quadrado é instável por natureza. E essa instabilidade é a tensão que se estabelece na quadratura. A estabilidade do trígono é justamente esse aspecto de sustentação: as coisas que fazem trígono são as formas que se sustentam.
+
+Se você tem um planeta na **Casa II** fazendo um trígono com a sua **Casa X**, o que esse planeta significa sustenta a sua vida profissional. E vice-versa: a sua vida profissional sustenta o que essa coisa significa. Eles vão ter uma relação muito boa e muito estável.
+
+O trígono é de natureza benemérita e tem justamente esse caráter de um planeta agindo e dando ao outro. Como dois sócios, por exemplo, que colocam dinheiro na empresa: a empresa gera mais dinheiro, eles tiram a parte deles, fica o caixa na empresa, eles reinvestem, a empresa gera mais dinheiro, eles tiram a parte deles. Isso seria algo representado por um trígono.

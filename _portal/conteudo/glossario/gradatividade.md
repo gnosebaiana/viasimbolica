@@ -1,4 +1,6 @@
 resumo: Apesar de haver um componente de liberdade, não se pode dizer coisas absurdas: as coisas que você diz têm de ter algum sentido.
-fonte: MPA 1, Aula I
+fonte: MPA 1, Aula I; MPA 2, Aula 1 (10/03/2026)
 ---
 O terceiro aspecto dos símbolos é a gradatividade. Apesar de haver um componente de liberdade, não se pode dizer coisas absurdas. Dizer que a mesa simboliza Áries, por exemplo: não. Áries e mesa não têm nada a ver. Ou que o fogo, um incêndio, é simbolizado por Touro: não tem nada a ver. Existe um componente de liberdade, porque os símbolos vão aparecendo conforme você vai pegando os nexos analógicos, mas também é preciso que as coisas que você diz tenham algum sentido; senão você vai fazer um simbolismo livre, de improviso, e vai acabar fazendo as associações absurdas que as pessoas fazem por aí.
+
+A gradatividade é também isto: apesar de os símbolos servirem a mais de um simbolizado, sempre há um que é mais adequado, que encaixa mais. O Cristo, se for indicado pela sua paz, pela sua mansidão, pela sua ira, pela sua governança, vai ser indicado pelo leão, pelo carneiro; se for indicado pela sua astúcia e esperteza, vai ser indicado pela serpente. Todos os animais simbolizam o Cristo em alguma medida, mas, de todos, os que mais o significam são o carneiro e o leão. Todos os animais podem simbolizar a guerra, mas, de todos, o que mais significa a guerra é o carneiro. Muitos animais significam a paciência e a calma, mas, de todos, o que mais as significa é o touro: dos bichos pacientes, o mais paciente é o touro.

@@ -1,5 +1,5 @@
 resumo: A arte de fazer o juízo com base no mapa que você está vendo: saber o que é o planeta, o signo, a casa e o aspecto, e, na hora de juntar os quatro, tirar dali a vida do nativo.
-fonte: MPA 1, Aula VII; MPA 1, Aula VIII; MPA 1, Aula IX; MPA 1, Aula X
+fonte: MPA 1, Aula VII; MPA 1, Aula VIII; MPA 1, Aula IX; MPA 1, Aula X; MPA 2, Aula 10 (20/04/2026); MPA 2, Aula 12 (05/05/2026)
 ---
 O que você vai precisar saber para interpretar o mapa? Sei o que é o planeta, sei o que é o signo, sei o que é o aspecto, sei o que é a casa. Mas, na hora de juntar os quatro? Delineação é a arte de fazer o juízo com base no mapa que você está vendo. Tenho um mapa com Ascendente em Libra, Sol em Touro na VII, Vênus e Marte conjuntos em Touro na cúspide da VIII, Saturno em Leão na Casa X. O que posso tirar desse mapa, da vida desse sujeito? Como posso saber? Para onde vou olhar para tirar informações sobre esse mapa?
 
@@ -36,3 +36,31 @@ O melhor modo de você aprender a fazer alguma coisa é ver alguém que sabe faz
 Diante de um mapa, seu ou de uma pessoa que você conhece, em primeiro lugar você calcula o temperamento dessa pessoa. Depois olha a motivação primária, que é dada pelo signo do ascendente, e o modo do signo diz como ela é buscada. Depois olha onde está o regente do ascendente e o que ele está fazendo: em que casa está, a que planeta está conjunto, que aspectos faz. E, por fim, olha o planeta que domina o mapa.
 
 (Nota para a costura: este bloco é a continuação do verbete novo "Delineação" proposto em aula-IX.md; se o verbete for criado, entra como seção dele.)
+
+## Dois mais dois não são quatro
+
+Existe uma razão por que a astrologia hoje é tão mal vista, taxada, por exemplo, de pseudociência. Você já deve ter visto pessoas dizerem que a astrologia lida com probabilidades: você vai chutando ocasionalidades mais ou menos presentes em todo mundo, e tenta pegar as pessoas por isso. Isso acontece pelo fato de que, em astrologia, dois mais dois não são quatro. Você vai ver muitas pessoas com os mesmos posicionamentos e que são muito diferentes entre si. Isso acontece porque um posicionamento sozinho não tem tanto poder de definição da personalidade do sujeito. Um mesmo mapa pode assumir diversas combinações diferentes. E é por isso que, ao fim e ao cabo, a astrologia é uma arte.
+
+E o fato de a astrologia ser uma arte faz com que o astrólogo precise ter olho. Para bem administrar os elementos astrológicos, para bem concatená-los, bem conjugá-los, você precisa bater o olho no mapa, e o mapa fala, o mapa grita, o mapa diz coisas, antes mesmo de você começar a pegar diligentemente os posicionamentos um por um e lê-los de fato.
+
+A delineação talvez seja o único aspecto difícil na astrologia, porque todo o resto é fácil. Declarar o significado dos planetas, dos signos, das casas, dos aspectos é fácil. O difícil é pegar tudo isso, juntar num juízo só e falar sobre uma pessoa concreta. É fácil saber que **Marte** é agressividade, guerra, impulsividade, e que **Sagitário** é intelectualidade, a vontade dirigida para os bens superiores. Então Marte em Sagitário é um homem impulsivo nas matérias intelectuais, que defende com combatividade as suas ideias: uma pessoa dogmática. Se ele tem Marte em Sagitário na **Casa IV**, e a IV é a família, essa impulsividade nas matérias intelectuais vai se manifestar na vida interior ou na vida familiar. Mas, quando você pensa que esse homem tem Ascendente em Virgem, com Sagitário na IV, com Júpiter fazendo uma quadratura com Marte etc., aí a coisa vai ficando complicada.
+
+Quando você bate o olho no mapa, tem de ver uma ordem nas coisas: algumas coisas são mais importantes do que outras. Se você tem **Vênus** em **Aquário** na Casa I e o **Sol** em **Virgem** na Casa VIII, por exemplo, você precisa olhar Vênus antes de olhar o Sol. Vênus, no mapa dessa pessoa, muito provavelmente é mais importante do que o Sol.
+
+## Casa a casa ou planeta a planeta
+
+Primeiro, o cálculo do temperamento. Segundo, a motivação primária. Essa parte é fixa e obrigatória, porque é o que a pessoa é, independentemente do nível de desenvolvimento da personalidade dela. Seja a pessoa bem treinada ou não, você sempre vai enxergar essas duas coisas muito claramente nela: o temperamento e a motivação primária.
+
+A partir daqui, eu faço sempre uma análise casa a casa: Casa I, Casa II, Casa III, e assim até a Casa XII. As doze casas significam as doze áreas da vida do sujeito, e você vai dar sempre a área da vida e as qualidades do signo. Casa I: autoimagem, saúde, vitalidade. Casa II: a relação com as finanças, com os bens materiais, com aquilo que se adquire pelo próprio esforço, aquilo que sustenta o corpo e, portanto, a alimentação, os hábitos alimentares. Casa III: comunicação básica, aprendizagem básica, meio imediato. Casa IV: as raízes, o mundo interior. E assim por diante. Das casas mais proeminentes você fala mais; das menos proeminentes, menos.
+
+Uma outra opção é fazer uma análise planetária: você vem narrando planeta a planeta, primeiro o significado natural do planeta e depois o significado do planeta enquanto regente de signo.
+
+## O mapa que se abre e o mapa que se desembrulha
+
+Às vezes você olha para um mapa e o mapa parece que se abre para você. O mapa fala com você: você bate o olho no mapa e sente que já entendeu a pessoa inteira. Mas tem mapa que realmente precisa ser desembrulhado. Você precisa brigar com o mapa, pensar coisa por coisa, porque, quando bate o olho, não entende muito bem o que ele diz. Aí você tem de pensar: Júpiter rege a II, está na X, em Escorpião, numa quadratura com a Lua, que rege a VI. E aí você pensa: o que é Júpiter? O que é a Lua? O que é Leão? O que é Escorpião? O que é quadratura? E vai juntando e juntando, anotando e anotando, e depois disso consegue tirar alguma coisa. Isso é normal. Os primeiros duzentos mapas que você fizer talvez sejam assim. Mas o fundamental é que os princípios estejam bem fundados.
+
+## Marte nunca concilia
+
+Se os princípios com base nos quais você faz as suas análises estiverem bem fincados, você pode dar a sua interpretação original para os mapas que pegar. Isso é possível, é factível. O que não pode acontecer? Você não pode, por exemplo, dizer que **Júpiter** tem algo a ver com limitação. Júpiter é sempre expansividade. Você não pode dizer que **Marte** tem algo a ver com conciliação. Marte é sempre separação, é sempre impulsividade. Mas, dentro da impulsividade, da guerra, da batalha, você pode dar a sua interpretação para Marte em **Câncer**. Marte em Câncer é a combatividade defensiva: uma pessoa que, em vez de brigar, se defende. Marte em Câncer é a combatividade voltada para a família; é a combatividade voltada para a mãe. Você pode pegar Marte e Câncer e combinar: Marte como combatividade; Câncer como mãe, família, sentimentalidade, defesa das próprias emoções, do próprio mundo interior.
+
+A combinação dos símbolos é infinita, desde que, por princípio, você não fuja do significado. Eu não posso atribuir a Câncer, por exemplo, o ego, a inflação do eu, porque isso não tem a ver com Câncer. Mas, se vai falar do domínio dos sentimentos, das emoções, da família, dos filhos, da mãe, aí você pode brincar à vontade. O que eu queria passar, fundamentalmente, era princípio, princípio, princípio. Porque, a partir dos princípios, se eles estiverem bem fundamentados, você consegue dar o seu matiz, pôr a sua voz, o seu modo de pensar a astrologia.

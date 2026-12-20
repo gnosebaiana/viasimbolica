@@ -200,3 +200,26 @@ Fazer:
   - O exemplo do colérico: em parte entrou em 1ª pessoa ("eu sou colérico", Aula IV); ele hoje se diz melancólico.
   - Saúde: a gripe e a febre (qualidades) e a depressão (Vênus em Virgem) entraram como imagem.
 - Próximo lote: MPA 2 (Corpus transcrito, 12 aulas TurboScribe, mar.–mai./2026).
+
+## MPA 2 (20/12/2026, noite)
+- Seis agentes leram as 12 aulas do MPA 2 (Drive › Corpus transcrito, TurboScribe, 10/03 a 05/05/2026) com
+  /home/claude/mpa2/BRIEF.md (o do MPA 1 + aviso de não repetir o que já entrou). Arquivos e Notas em /home/claude/mpa2/.
+- Entraram 198 trechos (≈50 mil palavras), quase tudo exemplo e explicação que o MPA 1 não tinha; termos novos:
+  analogia, longitude, latitude, mundo sublunar, horizonte, dispositor.
+- Fora: a gravação de 03/04/2026 (aula-casas-0403.md), que é atendimento de uma aluna sobre o próprio mapa, não aula;
+  a frase "o id é um nome bonitinho para o Sol…" (provável erro de transcrição; a seção virou "A psicologia, filha da
+  astrologia"); a posição dele sobre a pena de morte (ficou só o exemplo do juízo); polêmica de gênero, crimes,
+  homossexualidade, Maria da Penha, Olavo e Barbault como fonte.
+- [CONFERIR]:
+  - Intelecto agente/paciente: no MPA 2 (Aula 4), de novo Júpiter é o paciente, como no MPA 1 (Aula IV). As duas
+    aulas dele dizem o mesmo e o portal diz o contrário: talvez seja o portal que precise mudar.
+  - Mapa do próprio Guiga (Aula 11, "A régua": Sol em Virgem, Lua em Áries minguante; casas: Ascendente em Gêmeos,
+    Sol na IV, seis planetas abaixo do horizonte).
+  - Mapas de Ícaro de Carvalho e Ítalo Marsili (Aula 12): só a leitura astrológica, sem vícios, família ou crime.
+  - Triplicidade (Aula 9): ele diz que Saturno domiciliado num mapa diurno não tem triplicidade; contradiz o verbete,
+    ficou de fora.
+  - Esmeralda: Mercúrio (MPA 2, Aula 1, sugestão de aluna que ele aprovou) e Vênus (verbete de Vênus).
+  - Vênus "nunca se afasta mais de 45° do Sol"; Mercúrio combusto "três, quatro vezes por ano" (Aula 10).
+  - Terra = palavra, ar = pensamento (Aula 6), que ele chama de teoria dele: conferir se não saiu invertido.
+  - O Sol ruim nos signos de outono e inverno, exceto Sagitário (Aula 1).
+- Próximo lote: 12 Casas (aulas I–VIII) e módulos da LiterAstro.

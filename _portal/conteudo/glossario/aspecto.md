@@ -1,5 +1,5 @@
 resumo: A relação entre dois planetas, medida pela distância entre eles. Um planeta em aspecto com outro olha para ele e se relaciona com ele; cada aspecto tem a natureza de um planeta.
-fonte: Astrologia em 4 Atos, aula 23; verbete da Conjunção; MPA 1, Aula VII; MPA 1, Aula VIII; Comunidade LiterAstro, áudio sobre recepção mútua e oposição
+fonte: Astrologia em 4 Atos, aula 23; verbete da Conjunção; MPA 1, Aula VII; MPA 1, Aula VIII; Comunidade LiterAstro, áudio sobre recepção mútua e oposição; MPA 2, Aula 9 (09/04/2026); MPA 2, Aula 10 (20/04/2026)
 ---
 
 
@@ -38,3 +38,15 @@ Se estão em **quadratura**, os dois planetas também são ativados juntos, como
 O **trígono** é quando você aperta duas teclas que harmonizam entre si e que se ajudam, beneficiam uma à outra: isso é Júpiter.
 
 E, por fim, duas teclas que, quando você aperta juntas, o som não sai: nenhuma das duas consegue agir, ou você não consegue ouvir nenhuma. Elas se bloqueiam completamente, sobrepõem-se uma à outra de maneira intransponível. Isso é a **oposição**.
+
+## A família em cena
+
+Vamos imaginar os planetas como pessoas. Isso é fácil, porque já sabemos a natureza deles. A **Lua** rege os valores de nutrição e de satélite, de ter a sua forma determinada pelo objeto ou pelo sujeito em relação ao qual você está agindo; o **Sol** rege os valores de centralidade; **Mercúrio**, de movimento e de análise de dados pequenos; **Vênus**, de atração e harmonização; **Marte**, de ação e repulsão; **Júpiter**, de expansão; e **Saturno**, de restrição. O que significam, então, os aspectos, em primeiro lugar?
+
+Os aspectos significam que, dentro de um quadro específico, os planetas interagem uns com os outros, ou agem independentemente uns dos outros. Essa é a primeira coisa que você precisa entender quando for ler, por exemplo, o seu mapa. Você vai considerar que os planetas que estão se aspectando estão agindo juntos: estão entrando em ação, e num tipo de ação coordenada, estando um a favor do outro ou um contra o outro.
+
+Imagine uma peça de teatro em que um planeta seja a mãe, outro seja o pai, dois sejam os filhos adolescentes, outro seja o filho criança, outro seja a empresa do pai e outro sejam os avós. Se não há aspecto entre o pai e a mãe, o pai está agindo independentemente da mãe. Num cenário, isso poderia ser o seguinte: o pai está no trabalho, na empresa dele, e está agindo enquanto a mãe está num outro lugar. E as ações dele não interagem com as ações dela, porque eles simplesmente não estão entranhados no mesmo ambiente. A mesma coisa se dá, por exemplo, com o pai e Mercúrio: eles não estão interagindo.
+
+Mas Vênus e o pai já interagem, e de uma maneira em que se ajudam. É, por exemplo, a filha mais nova do pai ao lado dele, ajudando-o a pensar numa coisa contra um inimigo, que é Marte, com quem ele está em quadratura (a quadratura tem esse aspecto de disputa). E ele vai pegar os conselhos da filha, que está ao lado dele, para derrotar esse inimigo, com os recursos que a empresa dele gerou para ele, que é o trígono, que é Júpiter. Mas existem certos aspectos estruturais (aquilo que ele herdou, por exemplo, do pai dele, e certas coisas que ele não aprendeu) que o restringem. Ele está agindo já restrito, ou está sendo bloqueado por alguma coisa. Os aspectos indicam um tipo de relação. Esse é o primeiro ponto que você tem de entender.
+
+Pense no teatro, ou numa casa. Eu estou na sala. Se estou numa conjunção com o fulano, nós dois estamos juntos na sala fazendo a mesma coisa. Se estou num sextil com essa pessoa, estou beijando essa pessoa: estou numa relação amorosa com ela. Numa quadratura, estou brigando com ela, discutindo com ela. Num trígono, estamos nos ajudando, fazendo o negócio juntos e ajudando um ao outro a crescer. Numa oposição, estou simplesmente impedindo essa pessoa, querendo destruí-la, limitá-la. E, se não estou aspectando essa pessoa, é como se estivéssemos em cômodos diferentes da casa: simplesmente não estamos nos relacionando, e o que eu estou fazendo e o que ela está fazendo não se ligam nem para o bem nem para o mal. Por isso, se você tem um planeta que está mal aspectado e é forte, geralmente ele vai se juntar com o planeta que o está aspectando para fazer o mal dele, para se comportar mal.

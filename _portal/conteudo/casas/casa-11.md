@@ -29,3 +29,11 @@ O céu inclina. Quem faz e guarda os amigos é você.
 ## O personagem histórico
 
 Uma vez que você exerce a sua vocação, percebe que já não está falando para o seu amigo, para o seu primo, para a sua esposa ou para o seu sócio. Está falando para a própria história humana. Está se relacionando com toda a realidade de modo estrutural. É o eu histórico: você diante da vocação e você diante da história; você é um personagem histórico que está agindo sobre a história. E começa a se ver como um personagem histórico, como alguém que tem amigos e braços direitos que, com você, ajudam na consecução da sua vocação. Essa é a figura da Casa XI, de **Aquário**: o conselheiro.
+
+## Depois da minha morte
+
+Uma vez que você tem uma posição sólida dentro do seu arranjo social, começa a fincar os pés tão profundamente no lugar em que está vivendo que se torna um agente histórico. Imagine que eu dissesse: eu, Guilherme, fundei uma universidade, governei a Bahia, promovi mudanças num nível tão estrutural, tão profundo, com as minhas ideias, com as minhas ações, com o meu comprometimento pessoal todos os dias na direção de um único objetivo. Aqui começo a agir não mais só no meu tempo: as minhas mudanças começam a se tornar tão permanentes que ficam para depois da minha morte. É a ação que dura no tempo, que se sustenta no tempo. Você se torna um agente histórico. É a décima primeira camada da personalidade.
+
+Se eu dissesse, por exemplo: ao longo do tempo, quero ajudar o máximo de pessoas, até que vou fundar uma universidade; depois disso, vou fazer uma campanha, vou governar o meu estado, vou promover esta, esta e aquela mudança; e, cinquenta, sessenta anos depois, as pessoas vão colher os frutos das coisas que plantei. Estou projetando uma imagem minha lá na frente e agindo em função dessa imagem que projetei.
+
+É com aqueles que têm um objetivo de vida parecido que o indivíduo se identifica. Por isso a Casa XI é a amizade. Daí a definição da amizade como *idem velle, idem nolle*: aquele que ama as mesmas coisas que você e odeia as mesmas coisas que você. Amar as mesmas coisas, odiar as mesmas coisas.

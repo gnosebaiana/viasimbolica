@@ -40,3 +40,23 @@ A primavera carrega algo de promessa, e essa promessa vai se materializar: vai c
 A primavera é esse período em que você sai da retração do inverno e começa uma atividade. Mas essa atividade da primavera ainda não é de laboriosidade, porque o calor ainda não é suficiente para que a terra dê frutos. E o trabalho, sobretudo no medievo, estava muito associado à colheita, ao plantio. A primavera ainda é um tempo em que há a promessa: você vê ali flores no campo, mas ainda não há frutos.
 
 Os frutos começam a surgir em Câncer. O Sol vai subindo, subindo, até chegar ao auge, e o auge do Sol é Câncer, que é quando você tem o valor cardinal do verão. É o começo do trabalho e o começo da maturação dos frutos: quando os primeiros frutos começam a surgir e a seiva começa a insuflar a natureza. E aí esse valor do verão se fixa, e se fixa em **Leão**.
+
+## Os bichos de bando
+
+Dizem que o pinguim escolhe um parceiro para a vida toda. Poderíamos relacioná-lo com Câncer, talvez; teríamos de investigar mais a relação dos pinguins com a prole, com a família, com o grupo. Porque Câncer tem algo a ver com prole, família e grupo. Aí já vemos, por exemplo, que a galinha é um bicho de Câncer: é a mãe que fica em cima dos ovos. O lobo é um bicho de Câncer, porque anda em bando. Os javalis também andam assim, mas parecem mais a parte ruim de Câncer: parecem uma gangue, uma máfia, uma facção.
+
+É assim que você vai pensar: o simbolismo de Câncer se relaciona com grupos. No domínio animal, onde posso verificar isso? Nos lobos, nas galinhas, nas lontras. E depois no domínio vegetal, no domínio societal, no domínio familiar, no domínio planetário.
+
+## A banheira de água quente
+
+É curioso que o dia mais quente do ano se dê em **Câncer**, quando Câncer é um signo de água, um signo feminino, que significa maternidade. Mas isso se dá porque os momentos mais confortáveis, em que mais relaxamos e ficamos tranquilos, são aqueles em que estamos quentinhos. Quando você se deita na sua cama, se cobre com os seus cobertores e fica quentinho, é quando relaxa e fica confortável. Câncer é quando você senta na sua banheira de água quente (água quente, água cardinal, que seria Câncer): é onde você relaxa e se sente confortável.
+
+De igual modo a parte da mulher que acolhe. Quando você está triste e fala com a sua esposa, com a sua mãe, com a sua tia, ela quer acolher você; e o que ela faz? Traz você para o peito dela, acolhe você no peito dela. E os seios das mulheres são quentes, uma parte do corpo que fica muito quente, especialmente na grávida. Em Câncer, o calor é um calor que aconchega, um calor que relaxa. A tensão é uma concentração num ponto: você está com as partes muito concentradas, e, quando esquenta, dispersa as partes; aquilo que estava junto e concentrado agora está separado e disperso. Câncer é essa dissolução pelo relaxamento.
+
+Câncer tem esse aspecto de trazer a coisa para dentro de si e, já lá dentro, levá-la ao máximo da perfeição. É a maternidade: a mãe desenvolve acolhendo, trazendo para dentro. Em primeiro lugar, porque a mãe acolhe guardando o bebê dentro do próprio corpo; em segundo lugar, porque acolhe dando da própria carne, do próprio corpo, ao bebê. Dentro dela, ele é alimentado com o sangue dela; fora dela, com o leite dela.
+
+## A banheira
+
+O que explica a saudade canceriana, a nostalgia canceriana, é a imagem que o canceriano tem de que, experimentando, ele está como que se deleitando numa coisa, como quem se deita numa banheira. E ele sabe que, no momento exato em que entra na banheira, começa a contar um cronômetro. O banho começou, está correndo, e vai terminar: vai chegar o momento em que ele vai ter de se enxugar e sair da banheira. É esse momento em que a coisa começou, em que há um agora e haverá um depois.
+
+O canceriano é essa pessoa que vive no agora, no momento, e tem essa noção da passagem, do movimento das coisas, do vagar. O ritmo interno do canceriano é um vagar: um, dois, essa coisa de querer ser levado pelo agora, pelo movimento, por um passo interior. Isso tudo se dá na criança nesse momento em que ela deseja ser amada, ser gostada, ser protegida, ser reconhecida, que é a **Casa IV**.
