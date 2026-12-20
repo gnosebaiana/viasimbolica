@@ -127,3 +127,19 @@ No tipo solar, o que vale é a centralidade. O Sol é o centro do sistema, por a
 O tipo solar são essas pessoas que realmente tendem a ser régias, e que tendem a insuflar ação nos outros, exatamente como o Sol. Parece que a pessoa lança a luz no ambiente em que está, e ela irradia realmente. Ela nem vive para a função, nem para a combinação, nem para isso; mas como que vive para ser o centro em torno do qual as coisas acontecem. Por exemplo, as pessoas que chegam a construir empresas. É o chefe: é o homem em função de quem seiscentas pessoas estão agindo. Ele definiu a ação de seiscentas pessoas. Ou o governante, o chefe, o rei.
 
 É justamente essa tendência a realçar o eu, o ideal do eu, toda essa disposição do homem para ser um centro. Napoleão Bonaparte era um tipo solar; acho que é um exemplo muito bom. Goethe também é um exemplo muito bom disso. Hegel era outro sujeito que era um tipo solar; megalomaníaco, mas era. Luís XIV também: Luís XIV era o Rei Sol. Ele dizia: "O Estado sou eu". Era um homem que não tinha escrúpulo em encarnar o princípio de poder nele. São esses homens que têm essa tendência a se colocar como centro de um sistema que vemos como tipo solar.
+
+## Os raios retos e os raios ondulados
+
+No simbolismo do Sol e do fogo, vemos que o Sol e o fogo se desdobram em dois bens, dois elementos, que são a luz e o calor. Se você vir as representações antigas e as representações medievais do Sol, vai ver que o Sol é um círculo de que irradiam raios, e esses raios, por sua vez, são ora retilíneos, ora curvados: aquela representação do Sol como um círculo que tem as linhas retas e as linhas onduladas. Essa representação busca te informar sobre uma coisa, que é o fato de que o elemento ígneo, o fogo, se desdobra numa polaridade. O que o Sol te dá? Dois elementos, a luz e o calor.
+
+As linhas retilíneas, naquelas representações medievais do Sol, são uma representação da luz, do fato de que, quando você é iluminado por alguma coisa, consegue pensar com retidão. Imagine que você chegue ao seu quarto e queira saber onde está o seu celular. Pela sua memória, você sabe: deixei o meu celular em cima da minha mesa. Mas, se não houver luz, se o seu quarto estiver escuro, tudo o que você pode é tatear, e tatear sem precisão. Você não vai diretamente àquela coisa de que está precisando, mas vai ficar como que vacilando no que está querendo fazer. E o outro aspecto é que o Sol traz o calor, e o calor é essa potência que faz com que as coisas se atualizem.
+
+## O bilionário triste
+
+O sujeito pode ter se acostumado a desejar coisas ruins e, quando começa a agir no mundo, que é essa vida solar, ter uma vida que o projeta para um futuro brilhante. Por exemplo, o sujeito consegue uma carreira muito boa, sucesso profissional. Mas, se faz isso desejando as coisas ruins, ainda que a sua carreira seja brilhante, que o seu futuro seja brilhante, o que acontece é que a pessoa se deprime no fim das contas, se perde, e chega àquela coisa: o bilionário triste.
+
+## A alma em que ninguém governa
+
+O Sol fica no meio da escada, quarto de sete, no lugar de quem governa. A faculdade do Sol é a vontade, que ordena as outras. Pense numa alma em que ninguém governa. **Vênus** deseja, **Marte** briga, **Mercúrio** compara, a **Lua** recebe o que vier, e nenhuma decisão sai dali. As sete faculdades estão lá, inteiras, e o homem não vai a lugar nenhum.
+
+Com o tempo se dá o mesmo. Um ano em que nada governa é um ano de dias iguais, em que o que muda é a agenda. E o homem que vive nesse ano tende a ficar do feitio dele.

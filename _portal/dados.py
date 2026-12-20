@@ -309,6 +309,10 @@ GLOSSARIO = [
     dict(slug='precessao', termo='Precessão dos equinócios', grupo='O mapa', tambem=['precessão'], veja=['estrelas-fixas', 'signo']),
     dict(slug='firmamento', termo='Firmamento', grupo='O mapa', tambem=[], veja=['estrelas-fixas']),
     dict(slug='sentidos-externos', termo='Sentidos externos', grupo='A alma', tambem=['sentido externo', 'cinco sentidos'], veja=['senso-comum', 'faculdade']),
+    # das lives e Correspondências (dez/2026)
+    dict(slug='mentalidade', termo='Mentalidade', grupo='A alma', tambem=['mentalidade tradicional', 'mentalidade moderna'], veja=[]),
+    dict(slug='propensao-natural', termo='Propensão natural', grupo='A alma', tambem=['propensão'], veja=[]),
+    dict(slug='retorno-de-saturno', termo='Retorno de Saturno', grupo='Os planetas', tambem=['revolução de Saturno'], veja=[]),
     # do lote 12 Casas e LiterAstro (dez/2026)
     dict(slug='corpo-alma-e-espirito', termo='Corpo, alma e espírito', grupo='A alma', tambem=['parte vegetal', 'parte animal', 'parte espiritual', 'vida vegetativa', 'vida sensitiva', 'vida racional', 'parte vegetativa', 'parte sensitiva', 'parte racional'], veja=[]),
     dict(slug='memoria', termo='Memória', grupo='A alma', tambem=['depósito de imagens'], veja=[]),

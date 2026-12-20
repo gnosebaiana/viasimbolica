@@ -1,5 +1,5 @@
 resumo: A tendência que um ente tem, por existir, a sair de si e dispersar-se. É a qualidade do **fogo** e do **ar**.
-fonte: Livro A Psicologia das 12 Casas, Cap. IV, As quatro qualidades; MPA 1, Aula III
+fonte: Livro A Psicologia das 12 Casas, Cap. IV, As quatro qualidades; MPA 1, Aula III; Live #011 (19/01/2026)
 ---
 
 
@@ -8,3 +8,9 @@ Em primeiro lugar, existe um princípio, que é o seguinte: a coisa é ativa ou 
 Não confundir aqui quentura e frieza com temperatura, como costumamos entender, no sentido de que uma coisa quente é uma coisa literalmente quente, que você vai tocar e vai estar quente. Acontece de, coincidentemente, as coisas quentes fazerem isso. O que acontece quando você dá um choque em alguém? Você aumenta a temperatura dessa pessoa muito rápido. E, se você tomar um choque muito forte no braço, é um componente tão grande de calor que as partes do seu corpo se dispersam e se separam. Esse princípio de separação, esse princípio de dispersão, é o que os antigos chamavam de quentura.
 
 O fogo, se você parar para pensar, é algo que sempre busca o alto. O fogo está sempre se movendo para cima, e tudo que ele queima também se move para cima: a fumaça sempre busca o alto. Se você coloca o fogo no topo de alguma coisa, ele continua queimando lá em cima.
+
+## O banho frio
+
+Por que o banho gelado é uma coisa que te disciplina? E por que o banho quente é uma coisa que te deixa frouxo? Se você toma banho gelado, começa a perceber a sua respiração: fica ofegante quando está debaixo da água gelada, e percebe o seu coração bater. Por quê? Porque o calor é sempre um símbolo da vida. As coisas que são vivas e as coisas que são vivificantes são sempre quentes, e as coisas que são mortas estão sempre frias. O corpo de uma pessoa cheia de vida, cheia de energia, jovem: você toca no corpo da pessoa e o corpo é quente. Mas, quando você chega a um defunto, a uma pessoa que já não tem mais vida, o corpo dela é gelado.
+
+O que é o banho gelado? É você introduzindo desde fora um frio que parece querer apagar o seu calor e apagar a sua vida. E você se percebe como uma coisa central que está tentando irradiar calor e vencer o frio. Quando você toma banho frio, percebe que existe uma luta: parece que a água fria quer te deprimir, enquanto você quer continuar sendo um sujeito vivo, viçoso. Ao contrário, quando você toma banho quente, quando entra numa banheira quente, parece que o seu corpo entende que não precisa mais produzir calor, que o calor vem de fora. Então você relaxa, você amolece; enquanto no banho frio você diz: não, eu tenho que continuar quente, não posso ficar frio. O banho frio tem uma nota da morte: é um tipo de sacrifício, de dor que você se impõe para lembrar que tem um calor dentro de você. É **Escorpião**, a **Casa VIII**.

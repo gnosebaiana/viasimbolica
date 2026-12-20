@@ -1,5 +1,5 @@
 resumo: Na Psicologia das 12 Casas, cada casa lida como um estágio da formação da personalidade, da chegada ao mundo, na **Casa I**, às provações, na **Casa XII**. A Casa IV é a quarta camada.
-fonte: A Psicologia das 12 Casas, aulas VII e VIII; MPA 1, Aula VI; MPA 2, Aula 8 (08/04/2026); A Psicologia das 12 Casas, Aula II (16/10/2026); A Psicologia das 12 Casas, Aula VII (10/11/2026)
+fonte: A Psicologia das 12 Casas, aulas VII e VIII; MPA 1, Aula VI; MPA 2, Aula 8 (08/04/2026); A Psicologia das 12 Casas, Aula II (16/10/2026); A Psicologia das 12 Casas, Aula VII (10/11/2026); Live #013 (21/01/2026)
 ---
 
 
@@ -38,3 +38,9 @@ Na antropologia que apresento aqui, e em que acredito, a finalidade do trato do 
 Um problema nas casas anteriores atrapalha a formação das casas posteriores? Vai dar problema, em primeiro lugar, na casa imediatamente seguinte. Uma deficiência que impede a linguagem, por exemplo, vai dar problema na **Casa IV**, que é a síntese pessoal: a imagem que você tem de si mesmo, a percepção que tem de si no tempo. Essa percepção depende da sua capacidade de capturar elementos na realidade. Você está passando no tempo e adquirindo uma imagem em relação à passagem do tempo na medida em que acumula experiências. Só que esse acúmulo de experiências depende justamente da linguagem.
 
 Se você não consegue fazer isso bem, a imagem que tem de si mesmo é uma imagem confusa, meio torta, meio distorcida. Então você vai ter problemas de autoimagem se não for bem alfabetizado, por exemplo. E, se não tiver uma boa autoimagem, não vai conseguir ter uma ação social efetiva. E, se não tiver uma ação social efetiva, não vai conseguir ter um trabalho. E, se não tiver um trabalho, não vai ser uma pessoa confiável socialmente. Uma coisa vai desencadeando a outra.
+
+## Da pasta indiferenciada ao adolescente
+
+Todo mundo nasce. Em algum momento, você foi uma pasta indiferenciada dentro do útero da sua mãe: **Peixes**, ou a **Casa XII**. Até que você tem um nascimento, que é o Ascendente, ou a **Casa I**. Você começa a ter a sua introdução alimentar e, quando a tem, adquire os primeiros gostos: é a **Casa II**, ou **Touro**. Depois disso, começa a racionalizar o mundo à sua volta, começa a aprender a falar e a dar nome aos objetos com os quais se encontra: isso é **Gêmeos**, ou a **Casa III**. E você vai percebendo que, conforme vai tendo contato com os objetos, vai tomando esses objetos à mão (Gêmeos rege as mãos), e essas coisas vão se incorporando e fazendo parte do seu universo afetivo interior, que é a sua **Casa IV**, ou **Câncer**.
+
+É aqui que se marca um primeiro estágio da vida humana. Até a Casa IV, ou Câncer, você tem uma formação como que da sua interioridade subjetiva. A partir da **Casa V**, de **Leão**, você começa a entrar na sua exterioridade objetiva, e não mais na sua interioridade subjetiva.

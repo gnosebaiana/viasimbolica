@@ -247,3 +247,19 @@ Fazer:
   "tudo em Câncer na Casa IV" e Napoleão "Sol na X" não conferidos; o resto está nas Notas de cada arquivo em
   /home/claude/lote3/.
 - Próximo lote: as lives (#001–#025) e as Correspondências.
+
+## Lives e Correspondências (20/12/2026, noite)
+- Quatro agentes (BRIEF em /home/claude/lote4/). Lives #002–#025 (Google Docs, transcrição do YouTube; fora a #001,
+  sem astrologia, e as #021–#022, só o caso do cachorro Orelha; da #020 só a parte de estudar); Correspondências:
+  Cartas nº 1, 3, 4, 5, 6 (as duas: "Do Rei que fecha o ano" e "Sol, Ascendente e Propensão Natural"), 7, 8 e Glosa nº 1
+  (fora a nº 2, vida pessoal, os rascunhos e a "versão alternativa").
+- Entraram 104 trechos; termos novos: mentalidade, propensão natural, retorno de Saturno. A página das
+  Correspondências não mudou (só a nº 5 aberta inteira); os juízos das cartas foram para os verbetes.
+- Cortes meus: a leitura do mapa da leitora da Glosa nº 1; o mapa de Olavo de Carvalho (#010) e o nome dele em
+  casa-10 (ficou "um acadêmico, um gênio geracional"); o trecho "Toda a bibliografia" (#019, pode ser fala do
+  convidado); Bernanos em Mercúrio em Peixes (tinha frase de contexto do agente e citação do livro).
+- [CONFERIR]: Leonard Cohen como exemplo de Saturno na II (#018); "casas coléricas" para I, III, V, VII, IX, XI (#010);
+  Corleone = Cor Leonis = Régulus (#005, leitura dele); Patti Smith capricorniana, ascendente em Sagitário, Lua em
+  Peixes (#024); a anedota de Lilly nas festas (#004).
+- Falta: cartas pessoais (Notion › Casa 3 › Cor, 32 correspondentes, sem o interlocutor), as caixinhas antigas
+  (prints, OCR), os áudios e o canal do Telegram (a exportar), a exportação do Instagram.

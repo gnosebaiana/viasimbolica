@@ -1,0 +1,4 @@
+resumo: Uma inclinação a certas atividades que vem da simples correspondência entre a natureza delas e a natureza de quem as faz. No mapa natal, a propensão natural é indicada pelo Ascendente.
+fonte: Correspondências, Carta nº 6 (Sol, Ascendente e Propensão Natural)
+---
+Há no homem aquilo com que ele nasce e aquilo que ele alcança. A propensão natural é o primeiro elemento constituinte de uma personalidade humana: uma inclinação a certas atividades que vem da simples correspondência entre a natureza delas e a natureza de quem as faz. O psicólogo francês Maurice Pradines reserva o nome de propensão para esse pender a fazer certas coisas: o audaz propende a avançar; o tímido, a passar despercebido. A vontade é outra coisa. É o poder de dar-se fins e de ordenar a vida segundo um plano, e é por ela que o homem alcança a perfeição que pode alcançar. No mapa natal, a propensão natural é indicada pelo **Ascendente**, e a vontade, pelo **Sol**.
