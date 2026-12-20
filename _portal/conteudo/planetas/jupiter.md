@@ -63,3 +63,15 @@ O **Sol** tem uma nobreza, uma governança; Júpiter é essa nobreza e essa gove
 Júpiter vai reger os estudos superiores, a busca pela sabedoria. Por quê? Porque há aí a ideia de que você está incompleto e precisa de uma coisa que está fora de você, que é o conhecimento superior; e precisa se elevar a essa coisa e chegar a conhecê-la na sua essência. Essa disposição para você se elevar a um bem é uma coisa sagitariana, jupiterina. Júpiter é o senhor da fartura, do transbordamento, da magnanimidade, das coisas livres e leves. E, nas faculdades, rege a sua tendência a aferir as qualidades essenciais de uma coisa. Nesse sentido, a astrologia é uma arte de Júpiter, porque nela você está se relacionando com as formas essenciais das coisas.
 
 No mundo mineral, Júpiter rege a ametista, o topázio, a safira, e vai ter sempre um aspecto de magnanimidade e de realeza: são pedras muito luminosas, que remetem à vida espiritual, por assim dizer. Dos metais, o estanho. Do mundo vegetal, o carvalho, o figo, a noz-moscada e o dente-de-leão; todos esses são vegetais nobres: o carvalho, por exemplo, é uma madeira muito nobre. Do mundo animal, o elefante, a águia, o pavão, que também são animais que remetem à nobreza e à grandeza, principalmente o elefante. Das partes do corpo humano, o fígado, as coxas e os pés; das cores, o azul e o púrpura.
+
+## A falta e o excesso de Júpiter
+
+**Júpiter**, em deficiência, seria a estreiteza: a pessoa não tem capacidade de apreender aquilo que é a forma intelectual, a essência das coisas. Um excesso de Júpiter seria uma pessoa que quer abraçar o mundo. Tem uma coisa de prometer demais e não cumprir.
+
+## O tipo de padre
+
+O tipo de Júpiter rege o princípio de expansividade e plenitude. Tanto Júpiter quanto **Mercúrio** representam a imagem do que temos como sanguíneo. Mas Júpiter é ainda mais puro do que o sanguíneo, porque Mercúrio vai ter uma cerebralização da coisa, enquanto Júpiter vai ter uma expansividade no domínio de um alargamento mesmo da pessoa, que Mercúrio não tem tanto. É o tipo expansivo, o sanguíneo tradicional, que vai ter essa dinâmica do alargamento do ser.
+
+São essas pessoas que têm uma facilidade muito grande para dominar o espaço, que conquistam as pessoas pela bondade. Geralmente existe também um tipo de Júpiter no aspecto. Você já viu aquela pessoa que tem tipo de padre? Aquela pessoa meio gordinha, meio calva, alegre, sorridente, que parece ser padre, aquele tipo antigo do padre que não tinha cabelo. Esse é o tipo jupiteriano típico.
+
+Essa pessoa é justamente sociável. Júpiter, nesse sentido, parece bastante com **Vênus** também, só que vai ter um aspecto mais de abundância. Enquanto a pessoa de Vênus é a que frui do prazer, Júpiter é a pessoa que proporciona o prazer para os outros: em vez de ser a pessoa que vai estar beijando alguém numa festa, é a pessoa que está dando a festa. Nesse sentido parece um pouco o tipo solar, que também combina com isso: ser a pessoa que dá a festa, que causa a situação.

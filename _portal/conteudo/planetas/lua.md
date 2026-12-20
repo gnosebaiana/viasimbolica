@@ -137,3 +137,59 @@ O repolho é como a alface: é uma coisa bem úmida, e tem também essa coisa de
 O cérebro, aliás, é uma coisa curiosa. É contraintuitivo pensar na Lua como símbolo do cérebro, porque as pessoas associam o cérebro à razão, o que é uma coisa moderna. Os homens antigos nunca atribuíram a razão ao cérebro; sempre atribuíram a razão ao coração. O intelecto humano está no coração, não na cabeça. Por isso o homem inteligente é um homem humilde, e por isso o homem inteligente é um homem religioso. O que um homem religioso faz? Ele se prostra. Os muçulmanos, por exemplo, ainda fazem isso: põem os joelhos no chão e colocam a testa no chão. E por que você coloca a testa no chão? Porque, quando você coloca a testa no chão, o seu coração fica mais alto que a sua cabeça. Você vai tirar de cima as emoções, que estão na sua cabeça, e vai colocar no lugar aquilo que é mais estável em você, que é o seu coração. E é o que mais se identifica com Deus: o que mais se identifica com Deus no homem é o coração dele, é a liberdade dele.
 
 Por isso dizemos "saber de cor". *Cor*, em latim, é coração. Essa ideia de você decorar algo, de fazer algo seu, de saber aquilo tão de perto que você decorou, é a ideia de que o coração é a parte masculina e a parte racional do seu corpo, enquanto a sua cabeça é a parte emocional e a parte instável. Além de que a cabeça tem o cérebro, que é protegido pelo crânio: de novo essa relação de protetor e protegido.
+
+## O copo, a concha e a rede
+
+Que elementos espirituais você associaria a um copo? Em última instância, que verdade o copo encarna? O que um copo significa? Dentro do universo simbólico cristão, que coisas são como o copo, são da natureza do copo? O ventre materno, por exemplo. Em última instância, eu poderia dizer a mulher e, portanto, a Virgem Maria. O copo é um receptáculo: recebe coisas, é feito para receber. Se eu fosse categorizar o copo simbolicamente, talvez pusesse o copo no domínio simbólico da **Lua**, porque é da natureza da Lua receber.
+
+O que acabei de fazer? Disse que existe um conceito chamado receptividade, e que esse conceito se encarna nas coisas. Que coisas? O copo, o cálice, a flor, a mulher, o ventre materno, a concha, a casa, o quarto, a cama, o cesto, a rede. Todas essas coisas participam simbolicamente do mesmo ato, que é o ato de receber.
+
+Quando se vê no céu como a Lua é rápida, pode-se pensar no que acontece com o bebê desde a concepção até o primeiro ano de vida: ele dá um salto de desenvolvimento muito rápido, tanto na sua forma exterior quanto no seu desenvolvimento interno, como a Lua que muda de fase ao longo do mês. Quem tem filho sabe disso. Um dia o seu filho mama e não consegue respirar enquanto mama; um dia consegue pegar a mamadeira; um dia consegue virar; no outro dia está engatinhando. É uma coisa muito rápida. A associação entre a Lua e o bebê não é arbitrária: você vê na Lua coisas que vê no bebê. E não é preciso pensar num conceito, como se isso fosse um ponto metafísico. Isso significa bebês, mulheres grávidas, copos, conchas, água, o ciclo feminino.
+
+## Estar azul
+
+Parece que o sentimento não está dentro de nós, mas que nós é que estamos dentro do sentimento. Em inglês existe aquela expressão "I'm blue", "estou azul". É como se a tristeza modulasse tudo e fizesse com que tudo perdesse a cor, ficasse cinza, azulado. Tudo isso é do domínio da **Lua** e do senso comum: o modo como eu, subjetivamente, percebo a coisa que está na minha frente. A Lua é o astro mais próximo da Terra e se relaciona com a parte mais material das coisas. É ela quem reflete sobre as informações que os meus sentidos externos recebem.
+
+## A falta e o excesso da Lua
+
+Cada força pode faltar ou exceder. No domínio da **Lua**, ou do senso comum, quando falta, o sujeito é insensível: aquela pessoa meio atônita, catatônica, que não percebe as coisas muito bem, que não ouve, que não viu o que está passando na frente dela. O excesso da Lua seria uma hiperimpressionabilidade: uma pessoa que recebe tudo com muita força, com muita violência, que se assusta com tudo, que se empolga com tudo, que se deixa levar por toda impressão.
+
+## A órbita de um sol
+
+O que é a minha fé, pensando no senso comum e na Lua? A minha fé é a minha capacidade de, como a Lua, me permitir ser só a órbita de um sol que é Cristo. Se Cristo quer que eu seja como a lua cheia, que eu brilhe na noite, vou lá e faço o que Ele está pedindo. Mas, se Cristo me chamar para perto d'Ele e me chamar para ser uma pessoa que não tem nenhum poder de agência, que fica apagada na noite como a lua nova, vou ser como Ele está fazendo. Se Cristo quer me levantar como a lua cheia, vou permitir que Ele me levante. E, se Cristo quer me derrubar, quer me esvaziar como na lua minguante, vou ter fé de que Cristo vai fazer o que quer que seja.
+
+O que é a fé? A fé é uma inação diante de uma situação, não por indolência, não por preguiça, mas porque você sabe que existe um componente da realidade que pertence a Deus. Deus quis. Por que eu lancei e não vendi? Eu trabalhei, fiz tudo o que podia fazer, mas Deus, por algum motivo, frustrou os meus planos.
+
+Existe um tipo de gente que, diante da obrigação que surge (você tem um filho, tem uma obrigação, precisa se sustentar, precisa ganhar dinheiro), se mantém indolente na situação e não age, por uma tristeza em relação ao objetivo que tem de concluir. É como se Cristo chamasse você para fazer alguma coisa, e você dissesse: vai dar trabalho, vou ver o que acontece. Isso é o preguiçoso. A parte boa disso é uma capacidade de você se entregar, e ser como a Lua, e se permitir diminuir quando tem de ser diminuído.
+
+## O poeta e o eu lírico
+
+A Lua tem referência com o fato de que, nas esferas planetárias, ela é a mais próxima da Terra. Então a primeira coisa que temos de nota sobre o homem de tipo lunar é que ele é aquele que se relaciona especialmente com os bens presentes. Vai ter uma sensibilidade muito grande para aquilo que vê, ouve, cheira, prova e toca.
+
+No domínio da literatura, por exemplo, esses vão ser os escritores que escrevem desde a sua intimidade mais básica, por assim dizer: os poetas, que escrevem desde o eu lírico. Notamos que os romancistas têm um caráter de despersonalização muito grande. O que é a despersonalização? É uma distância do narrador em relação à história, em relação ao que está acontecendo, ao que está sendo posto ali. Enquanto no poeta, quando vemos uma poesia, temos acesso a um domínio muito íntimo de quem está produzindo. Isso se dá justamente por esse caráter da lunaridade. Quer dizer, o lunar vai se relacionar com o peso das coisas, com o gosto das coisas, com o cheiro das coisas.
+
+Quando for lidar com a palavra, vai lidar com a palavra no sentido do som que ela evoca. O poeta vai ser muito sensível à fluidez daquilo que está falando: é a imagem subjetiva que a palavra dele produz. Isso geralmente denota uma pessoa de tipo lunar. Os poetas, por assim dizer, podemos dizer que são de tipo lunar.
+
+## O mundo da Lua
+
+A fertilidade da terra úmida, que o céu negro da noite lembra, vai ser entendida simbolicamente como uma grande dotação para a imaginação: as pessoas lunares são bastante imaginativas. Isso está muito bem documentado no nosso vocabulário popular, quando dizemos que uma pessoa vive dentro da própria cabeça, vive nas próprias quimeras imaginativas. Falamos: o fulano é um lunático. O que seria uma pessoa lunática nesse sentido? Seria uma pessoa que vive no mundo da Lua. Mesmo o nosso vocabulário popular guarda essa noção de que a pessoa lunar é uma pessoa que tem uma imaginação muito fértil.
+
+É uma pessoa impressionável, o lunar. É uma pessoa que tende a ter o seu mundo interior muito mexido por aquilo que lhe acontece. Uma pessoa não ativa, que tende a deixar que a situação lhe traga uma resolução, em vez de tomar a decisão por si. E primária, ou seja, que tende a buscar um bem presente, agir diante de um bem presente e imediato, em vez de deixar que as coisas ressoem dentro de si.
+
+## O leite que talha
+
+As pedras da Lua, o cristal, a pérola, a selenita, a pedra da lua, têm todas o mesmo aspecto, esbranquiçado, leitoso. A Lua também rege o leite. E por quê? Isso é uma coisa boa de explorarmos simbolicamente.
+
+O leite não pode ficar exposto à luz do dia, porque senão talha. O leite precisa de um cuidado, porque estraga muito facilmente. Essa é a imagem da pureza, da alma pura: se ela for exposta a coisas que são aviltantes, por assim dizer, rapidamente se estraga. Isso poderia ser justamente um símbolo de todas as coisas que são puras.
+
+O leite é nutrição também. Mas pense o leite não em relação a nós, e sim em relação a si mesmo. Se você observar o leite só enquanto propriedade, vai ver que é muito perecível, estraga muito facilmente. É algo que não pode ser exposto ao ambiente externo; é muito facilmente afetável pelas influências externas. Por isso a pessoa lunar vai ter um certo caráter autístico, fechado em si.
+
+Daí, nas profissões, as pedagogas, as pediatras, e as que lidam com o público. O público também é regido pela Lua, porque o público é regido pelos sentimentos e pelas emoções, por assim dizer.
+
+## A memória e o boêmio
+
+Há uma discussão que dá pano para manga: se a memória e a imaginação deveriam estar separadas, e quem simboliza a memória e quem simboliza a imaginação. Há quem diga que **Vênus** simboliza as duas, a memória e a imaginação. Mas há muitas pessoas, entre as quais eu, que julgam que a Lua é o símbolo da memória, e que a manipulação desses dados da memória é simbolizada por Vênus.
+
+O Stiva, em *Anna Kariênina*, se relaciona de maneira primária com a própria memória. Quando está tentando lidar com o fato de que a esposa descobriu que ele a traiu, o que diz que tem de fazer? Viver os pormenores do dia, ou seja, esquecer: apagar aquilo da memória.
+
+Se a primaridade é uma marca do lunar, o lunar é um sujeito que está muito sujeito às impressões que tem, no momento em que as tem, mas não tem profundidade. Sente demais as coisas: é emotivo, impressiona-se muito facilmente com as experiências que lhe sucedem. É não ativo, então é moldado pela situação. E é primário: está no aqui e no agora, mas não é muito reflexivo. Daí também a vida de boêmio. O que é a vida do boêmio? É a vida do sujeito que vive tendo as impressões do momento, tomando uma cachacinha, uma cervejinha.

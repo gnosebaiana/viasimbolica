@@ -1,5 +1,5 @@
 resumo: As sete idades da vida, que **Ptolomeu** distribui pelos sete planetas no quarto livro do *Tetrabiblos* (IV, 10): a **Lua** rege a primeira infância, e **Saturno**, a velhice.
-fonte: Livro A Psicologia das 12 Casas, Cap. III; Ptolomeu, Tetrabiblos IV, 10; MPA 1, Aula II; MPA 1, Aula IV; MPA 1, Aula V
+fonte: Livro A Psicologia das 12 Casas, Cap. III; Ptolomeu, Tetrabiblos IV, 10; MPA 1, Aula II; MPA 1, Aula IV; MPA 1, Aula V; A Psicologia das 12 Casas, Aula III (20/10/2026)
 ---
 
 
@@ -32,3 +32,5 @@ A manhã é quente e úmida, a tarde é quente e seca, a noite é fria e seca, e
 É preciso decorar isso, e não é tão difícil quando você vai pensando no simbolismo. A primavera é o começo, a criança, o infante. Depois você tem o período de culminação, quando tem a máxima atividade e está mais empenhado no movimento, por assim dizer: é o fogo. Depois vai decaindo e chega ao momento de passividade, em que está retraído e já não aceita muito bem as coisas: é a velhice. E depois essa sua forma se dilui, há uma dissolução da sua forma, que é a morte.
 
 É daqui que vem o significado das quatro direções do espaço, das qualidades das direções. O leste corresponde à aurora; o sul corresponde ao meio-dia e à culminação do Sol; o oeste corresponde ao ocaso; e o norte corresponde à fleuma, à meia-noite, ao inverno.
+
+A própria narrativa de uma vida humana normal segue a ordem dos planetas na ordem caldaica, e o desenvolvimento de cada faculdade é proporcional e relativo a cada momento da vida. O bebê só tem **Lua**: nasce na Lua, como uma luazinha. A função nutritiva também é lunar, e é o que o bebê tem. Por isso o bebê tem de perceber as coisas de maneira adequada. A criança tem de nomear e classificar: **Mercúrio**. Ela aprende a falar, sabe ligar as coisas, mas não tem muita ligação emocional com nada, não tem muita impressão subjetiva; quer mais é saber as funções das coisas. O adolescente tem de desejar as coisas certas. O jovem tem de ter boas ideias. E depois o jovem, na época em que trabalha e batalha, tem de tomar boas decisões e ir atrás do que vale a pena.

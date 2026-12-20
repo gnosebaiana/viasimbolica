@@ -1,4 +1,4 @@
-fonte: MPA 1, Aula II; o texto anterior, leitura provisória pelo método (natureza, modo, condição); MPA 2, Aula 5 (24/03/2026); MPA 2, Aula 9 (09/04/2026)
+fonte: MPA 1, Aula II; o texto anterior, leitura provisória pelo método (natureza, modo, condição); MPA 2, Aula 5 (24/03/2026); MPA 2, Aula 9 (09/04/2026); A Psicologia das 12 Casas, Aula VIII (24/11/2026)
 ---
 Com **Saturno em Câncer**, a força que limita encontra a água que protege. Câncer é o signo cardinal da Água, o solstício de verão, a casa e a família: o limite tende a se pôr no afeto, e o dever pode tomar o lugar do carinho. Muitas vezes a responsabilidade pela casa chega cedo.
 
@@ -11,3 +11,5 @@ O primeiro homem pode ser o seguinte: tem problema com finanças porque não con
 Câncer é a dissolução pelo relaxamento, e por isso é um lugar péssimo para **Saturno**, que significa as estruturas fixas e sólidas. Saturno em Câncer significa ou o enrijecimento excessivo das instituições que deveriam ser fluidas, como a família, ou o contrário. De um lado, a pessoa que é autoritária com a família, que quer enrijecer os processos familiares. De outro, a pessoa que é muito mole, que se dissolve, muito relaxada com coisas que deveriam ser processuais: que trata, por exemplo, a empresa como se fosse uma família, que tem uma postura paternalista com os funcionários.
 
 Câncer é um signo que rege, por exemplo, as noções familiares. Então **Saturno** em **Câncer** é você agir com austeridade na família: ter uma dureza saturnina, um fechamento saturnino para a família. Ou pode ser, ao contrário, uma hiperdependência da família, um tipo de condescendência excessiva nos temas familiares. Napoleão Bonaparte, por exemplo, tinha Saturno em Câncer, e nomeou rei da Holanda o irmão, cujos dotes militares não justificavam o lugar que ele ocupava. Justamente por isso.
+
+Ter **Saturno em Câncer** é como se você levasse o Saturno na Casa IV para outra área da vida: essa carência emocional vai para a área da vida designada pela casa. Se você tem Saturno em Câncer na **Casa X**, a sua carência vai ser em relação à mãe, à autoridade, ao chefe, ao trabalho. Saturno em Câncer na **Casa VII**: ou vou ser um carente emocional, ou vou ser uma pessoa frígida, fechada para o outro. Sempre vai haver desequilíbrio, mas vai ser ou para você ser aberta demais ao outro, ou para ser fechada demais.

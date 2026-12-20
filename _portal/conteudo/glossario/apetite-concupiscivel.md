@@ -1,6 +1,10 @@
 resumo: A faculdade de **Vênus**: a de desejar o bem agradável. É ela que decide se você gosta ou não de uma coisa, e o move na direção dela.
-fonte: Livro A Psicologia das 12 Casas, Cap. III; Espelho de Vênus, Aulas 1 e 4
+fonte: Livro A Psicologia das 12 Casas, Cap. III; Espelho de Vênus, Aulas 1 e 4; A Psicologia das 12 Casas, Aula II (16/10/2026); LiterAstro, Anna Kariênina (16/07/2025)
 ---
 
 
 Vênus rege aquilo que se chama tradicionalmente de apetite concupiscível, que é a nossa tendência a nos mover na direção de objetos que percebemos como desejáveis. Dentre as faculdades que existem em você, existe um princípio de amor, de prazer, de beleza, de atração, de relação e de valor, e tudo isso é regido por **Vênus**. O signo em que Vênus está diz por que coisas você se inclina e o que em você faz os outros se inclinarem até você: uma Vênus em **Touro** vai se inclinar na direção de um restaurante bonito, com comida gostosa, cheiros gostosos, boa música num volume adequado.
+
+É assim que funciona basicamente o marqueteiro. O que o marqueteiro faz? Tenta fazer-lhe uma oferta em que vai levar você a se imaginar na posse do bem que ele está oferecendo, e a perceber isso como uma coisa boa para você. É como se ele dissesse: hoje você é um sujeito que tem X; amanhã pode ter X mais Y, e, se tiver isso, vai ter uma melhora na sua vida. Aí o sujeito começa a se sentir privado daquele bem, começa a desejá-lo, e vai lá e faz a compra. O marqueteiro mexe no apetite concupiscível da pessoa: tenta fazer com que o seu produto apareça para aquela pessoa como um bem agradável, como uma coisa na direção da qual ela deve se inclinar.
+
+Você percebeu que o livro é o livro, e não o maço de cigarros. Percebeu que com o livro você pode ler, e com o cigarro pode fumar. Agora você percebe o seguinte: eu gosto muito de fumar, mas gosto pouco de ler. Vou a tal encontro, mas lá vão ler um livro; não, então não vou, vou evitar esse desconforto. Ou, ao contrário: sei que lá vão fumar; então eu vou, porque quero fumar. Essa qualidade de você se atrair pelas coisas, de desejá-las, de querer se juntar a elas, querer trazê-las para si, é **Vênus** em você: o seu apetite concupiscível.

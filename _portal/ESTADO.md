@@ -228,3 +228,22 @@ Fazer:
   Virgem, Lua em Áries minguante, Vênus em Escorpião, Vênus na VI, Júpiter em Leão na III, Mercúrio retrógrado,
   Sol na IV, Alkaid, data de nascimento). Os exemplos hipotéticos em primeira pessoa ("se eu tenho ascendente em
   Libra…") ficam. Nos próximos lotes, o BRIEF manda tirar o mapa dele.
+
+## 12 Casas e módulos da LiterAstro (20/12/2026, noite)
+- Nove agentes, BRIEF em /home/claude/lote3/BRIEF.md (proíbe o mapa do Guiga e manda não repetir o livro, o MPA e o
+  Telegram). Fontes: A Psicologia das 12 Casas, Aulas I–VIII (Drive › transcrições .md e a VIII em .txt); LiterAstro:
+  Anna Kariênina I, Mapa Biográfico I (Tolstói, 09/07/2025), O Poderoso Chefão, Simbolismo nas Escrituras I,
+  Antropologia Metafísica I e II, Caracterologia II, aulas de AK de 16 e 23/07/2025 (a de 09/07 é a do Tolstói).
+- Entraram 292 trechos (≈78 mil palavras); 18 termos novos (dados.py, "# do lote 12 Casas e LiterAstro"): corpo,
+  alma e espírito; memória; imaginação; vício; virtude; psicologia da responsabilidade; psique; substância;
+  consciência; figura; emotividade; atividade; tipo planetário; caracterologia; caráter.
+- Cortes meus: o quadro de virtudes e vícios por planeta (questão em aberto); Hoppe e a autopropriedade (idem);
+  "Primeiro o céu, depois a terra" (a forma antes da coisa, questão marcada para confrontar com a abstração);
+  a comparação com o MC Cabelinho; mais duas falas do mapa dele ("Júpiter em Leão, como eu"; "tenho Peixes na Casa X",
+  virou hipótese) e as autodescrições de colérico em temperamento (viraram o caso geral).
+- Fora: Mapa Biográfico II (pessoa privada e cliente); o mapa-exemplo da Aula IV das 12 Casas (é o dele).
+- [CONFERIR]: memória e imaginação entraram sem planeta ("ficam nos signos", Aula II), mas o verbete de Vênus diz que
+  Vênus rege a imaginação; o tipo nervoso aparece ligado à Lua, a Virgem e a Capricórnio em aulas diferentes; Proust
+  "tudo em Câncer na Casa IV" e Napoleão "Sol na X" não conferidos; o resto está nas Notas de cada arquivo em
+  /home/claude/lote3/.
+- Próximo lote: as lives (#001–#025) e as Correspondências.

@@ -1,5 +1,9 @@
-fonte: Leitura provisória pelo método (natureza, modo, condição), a partir dos verbetes e do livro.
+fonte: LiterAstro, Anna Kariênina, Aula I; o texto anterior, leitura provisória pelo método (natureza, modo, condição).
 ---
 Com a **Lua em Escorpião**, a sensibilidade se fixa. Escorpião é o signo fixo da Água, o meio do outono, quando as folhas caem e apodrecem para virar adubo: as impressões não correm, ficam, e trabalham por dentro. Você sente com profundidade e com memória longa, e dificilmente esquece o que o feriu.
 
 Em **queda**, a força que recebe perde a sua leveza natural e tende a reter o que deveria escoar. O ressentimento é o risco; a constância e a lealdade, o fruto. A água que não corre pode virar pântano ou poço fundo, e a diferença está no que você faz com o que guarda.
+
+Na Dolly, de *Anna Kariênina*, você vai ver também por que a Lua está na própria queda em **Escorpião**. Escorpião é a traição, é a tensão, é o mau potencial. Uma situação de **Casa VIII** é a situação em que a Dolly está quando o Stiva entra no quarto: ela está com a mão no guarda-roupa, fingindo que escolhe alguma coisa. Ao ouvir os passos do marido, para, olhando para a porta, tentando inutilmente dar ao rosto uma expressão severa de desprezo. Sente que o teme e que teme o encontro iminente. Acabava de tentar fazer o que já tentara umas dez vezes naqueles três dias: separar as coisas suas e das crianças que levaria para a casa da mãe; e de novo não conseguia se decidir. Dizia a si mesma que aquilo não podia ficar assim, que devia tomar alguma medida, puni-lo, cobri-lo de vergonha, vingar ao menos uma pequena parte da dor que ele lhe causara. Continuava a dizer que iria embora, mas sentia que isso era impossível, porque não conseguia se desacostumar de considerá-lo seu marido e de amá-lo.
+
+Você vê que existe um movimento de agir diante de uma situação que é incerta: ela não sabe o que vai acontecer, e ela mesma já é instável. Quando a situação também é instável, acontece que ela não consegue agir justamente como a pessoa que conserva o calor e que promove a vida. Esse é o grande problema da Dolly.

@@ -1,5 +1,9 @@
-fonte: Leitura provisória pelo método (natureza, modo, condição), a partir dos verbetes e do livro.
+fonte: LiterAstro, Mapa Biográfico I, Liev Tolstói (09/07/2025); o texto anterior, leitura provisória pelo método (natureza, modo, condição).
 ---
 Com a **Lua em Virgem**, você recebe o mundo separando. Virgem é o signo mutável da Terra, o fim do verão, o tempo da ceifa, de contar e guardar o que se produziu: a impressão passa pela medida. Você tende a perceber o detalhe, o que está fora do lugar, o que falta para a coisa ficar certa, e o seu bem-estar depende de alguma ordem à volta.
 
 Sob **Mercúrio**, a sensibilidade fica próxima do juízo: sentir e examinar vêm juntos. Daí a utilidade e o cuidado com o corpo e com o trabalho; daí também a inquietação de quem nunca acha a coisa pronta. A medida serve à vida quando você sabe a hora de dar a ceifa por terminada.
+
+A Lua e Vênus são, de algum modo, algo em você passivamente úmido. Úmido significa sem consistência: você sem consistência, sendo moldado por alguma coisa, seja uma experiência (a Lua), seja um desejo (Vênus). Em Virgem, isso tem uma conotação que não é muito boa, porque tanto a ação lunar quanto a venusina têm um caráter de esperar que uma coisa seja boa. A Lua em Virgem denota a limitação da vida onírica: por exemplo, o problema com a fé, que vai permear a vida do Tolstói e a vida do Lióvin.
+
+Qual é a dificuldade do Lióvin, ao longo de *Anna Kariênina*, em obter uma fé? É o fato de que ele é um sujeito que não consegue crer, que não consegue se doar, se abandonar nas mãos de Deus. Só depende dele, dele, dele. Qual é o momento em que o Lióvin reza talvez mais fervorosamente? Quando o filho vai nascer: ele acha que o filho e a mulher vão morrer, precisa chamar um médico correndo, fica meio desesperado e reza muito. Mas, à parte disso, ele não consegue se abandonar nas mãos de Deus como um bebezinho. Ele quer ser um homem crescido, cheio de ideias. Ele é a estalagem cheia: não quer ser uma manjedoura, uma caminha de palha em que possa receber o Cristo humildemente.

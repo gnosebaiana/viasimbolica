@@ -1,0 +1,6 @@
+resumo: O lugar dentro de nós onde ficam armazenados os contornos das imagens confusas que a cogitativa decalca do senso comum, de modo que não é preciso ver a coisa de novo para fazer a operação de novo.
+fonte: A Psicologia das 12 Casas, Aula II (16/10/2026)
+---
+Chega um momento em que a coisa vai se tornando comum para você: você mais ou menos entende como as coisas reagem umas às outras, quais são as proporções das figuras umas em relação às outras. E, como já tem diversas figuras dentro de você, percebe que tem duas faculdades. A primeira é uma faculdade chamada memória. Uma vez que vi uma coisa, percebi-a com o meu senso comum e decalquei o que é aquela coisa ("ah, é um celular, serve para isto, para aquilo e para aquilo outro"), não preciso ver o celular de novo para fazer essa operação de novo. É como se isso ficasse armazenado em algum lugar dentro de mim, e esse lugar se chama memória. Ficam armazenados na memória os contornos das imagens confusas que a cogitativa decalca do senso comum.
+
+Quando olho para a montanha, o meu senso comum como que se impressiona com aquilo, a minha cogitativa decalca e a minha memória guarda a montanha. Quando olho para o ouro, o meu senso comum percebe, a cogitativa decalca e a minha memória guarda o ouro.
