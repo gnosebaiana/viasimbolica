@@ -19,8 +19,6 @@ E o modo do signo, cardinal, fixo ou mutável, diz o modo como a pessoa busca is
 
 Libra é um signo cardinal e masculino, e quem o tem no ascendente se relaciona com a realidade percebendo oportunidades para impor a sua vontade no mundo, para impor aquilo que é no mundo; e isso se dá pela expressão. A motivação primária é adquirir liberdade de expressão, e essa liberdade de expressão é cardinal. Não é o tipo de sujeito que vai procurar ser influenciado pelo ambiente, que seria **Gêmeos**, signo mutável, que quer ser mudado pelo ambiente a fim de ir se tornando uma pessoa cada vez mais capaz de expressar-se.
 
-Essa é a minha motivação primária: eu tenho ascendente em Gêmeos. Uma coisa que eu adoro fazer, por exemplo, é tirar um dia para pegar obras de arte de que eu gosto e ver como aquilo simboliza cada signo, cada símbolo astrológico. Eu sou um sujeito que constantemente se expõe a imagens, a figurinhas, e vai se deixando moldar por essas figurinhas; e depois comunico isso ao outro. Existe um componente de troca, e a troca é de **Mercúrio**. O libriano não tem isso: ele quer anunciar a palavra, quer levar a palavra ao outro.
-
 ## O regente do ascendente
 
 A natureza da motivação primária é dada pelo signo em que está o ascendente. O regente do ascendente vai modulá-la, no sentido de que mostra onde e como essa motivação primária se materializa na vida do nativo. O signo é a potência abstrata, o modo como a pessoa existe, e isso pode se materializar de muitas formas possíveis e imagináveis; a indicação de como isso se materializa na vida dela é dada pelo regente do ascendente, pela casa em que ele está e pelos aspectos que faz.

@@ -15,7 +15,7 @@ Se o avanço nas camadas depende de uma superação da camada anterior, como ama
 
 ## Uma casa muito cheia
 
-E quem tem muitos planetas numa casa específica, na V ou na VI, por exemplo? Vai ter mais dificuldade para avançar além dessa camada? Não. Eu diria que a realização de todas as camadas, para essa pessoa, vai passar pelos temas dessa casa. Talvez a casa mais proeminente do meu mapa seja a **Casa IV**. E quase tudo o que realizo na minha vida é feito em casa: trabalho de casa; prefiro ficar em casa; para as amizades, preciso trazer os meus amigos para a minha casa. Mesmo quando estou cumprindo a minha vocação, que é a Casa X, estou fazendo isso na Casa IV, que é a minha casa. Quando você vê uma pessoa que tem uma casa muito presente no mapa, o que geralmente acontece é que aquela era da vida vai ser muito proeminente para ela.
+E quem tem muitos planetas numa casa específica, na V ou na VI, por exemplo? Vai ter mais dificuldade para avançar além dessa camada? Não. Eu diria que a realização de todas as camadas, para essa pessoa, vai passar pelos temas dessa casa. Quando você vê uma pessoa que tem uma casa muito presente no mapa, o que geralmente acontece é que aquela era da vida vai ser muito proeminente para ela.
 
 ## O jejum do monge
 

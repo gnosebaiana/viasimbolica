@@ -17,7 +17,7 @@ Você tem de saber o que é a coisa antes de saber quais são as utilidades dela
 
 O Leste tem uma qualidade especial, porque é onde o Sol nasce, quando a luz expulsa as trevas do mundo, quando podemos ser, viver e existir no mundo. Por isso os antigos construíam as igrejas voltadas para o Leste, e os cristãos se voltam para o Leste para rezar. Se você entender isso, vai entender por que o Ascendente é tão importante. E não vai se perguntar o que é mais importante, o Ascendente ou o Sol: o Ascendente é importante porque é o lugar no qual o Sol nasce. Se o Sol não existisse, o Ascendente não seria importante, mas a recíproca não é verdadeira: a importância do Sol não depende do Ascendente.
 
-O momento em que você nasceu tem as suas qualidades simbólicas marcadas no seu Ascendente. Se o seu nascimento foi atormentado, doloroso, sangrento, perigoso, provavelmente você tem Ascendente em Áries ou Escorpião, ou tem Marte no Ascendente, ou Marte aspectando o Ascendente por oposição ou quadratura. Se demorou para nascer, provavelmente tem Capricórnio ou Aquário, Saturno no Ascendente ou maus aspectos de Saturno. Eu tenho Saturno na I e deveria ter nascido de um parto normal, pela manhã, mas "não queria sair", como a minha mãe costuma dizer, e só vim nascer à noite, de uma cesárea.
+O momento em que você nasceu tem as suas qualidades simbólicas marcadas no seu Ascendente. Se o seu nascimento foi atormentado, doloroso, sangrento, perigoso, provavelmente você tem Ascendente em Áries ou Escorpião, ou tem Marte no Ascendente, ou Marte aspectando o Ascendente por oposição ou quadratura. Se demorou para nascer, provavelmente tem Capricórnio ou Aquário, Saturno no Ascendente ou maus aspectos de Saturno.
 
 ## O alicerce
 
@@ -27,7 +27,7 @@ Qual é a diferença entre o seu Sol e o seu ascendente? O seu ascendente é aqu
 
 É o caso, por exemplo, de uma pessoa que tem ascendente em **Touro** e Sol em **Escorpião**. O ascendente a leva a ser uma pessoa que busca o conforto, a autossatisfação pessoal, enquanto a sua realização pessoal vem pela negação desse mesmo conforto e por atingir um estado de consciência no qual consegue, recorrentemente, expor-se a desconfortos que, malgrado a machuquem, fazem bem ao outro. Pela própria natureza, ela vai ser levada a buscar o conforto, mas vai sentir que a sua realização pessoal sempre passa por se expor a desconfortos.
 
-O Ascendente diz também sobre a mobilidade do nativo. Você vai ver, por exemplo, que pessoas com ascendente em **Capricórnio** tendem a ser mais lentas, a se mover mais lentamente. Eu, por exemplo, tenho ascendente em **Gêmeos**, e sempre tive os movimentos rápidos.
+O Ascendente diz também sobre a mobilidade do nativo. Você vai ver, por exemplo, que pessoas com ascendente em **Capricórnio** tendem a ser mais lentas, a se mover mais lentamente.
 
 ## Quem toca o ascendente
 

@@ -38,7 +38,7 @@ Mercúrio é o símbolo da razão humana, da capacidade de construir os processo
 
 ## O mercurino e as trocas
 
-Apesar de o mercurino ser naturalmente um tipo social, a troca do mercurino é sempre intelectual ou física: o mercurino é «comércio do espírito pelas ideias vestidas de palavras e comércio da matéria pelo sistema das trocas regulamentadas». Ou seja: o homem de Mercúrio não tem interesse em gente, mas em ideias, pensamentos, em assumir papéis, ser útil, levar e trazer etc. Eu tenho Gêmeos no Ascendente e odeio fazer parte de grupos (a menos que eu seja o dono).
+Apesar de o mercurino ser naturalmente um tipo social, a troca do mercurino é sempre intelectual ou física: o mercurino é «comércio do espírito pelas ideias vestidas de palavras e comércio da matéria pelo sistema das trocas regulamentadas». Ou seja: o homem de Mercúrio não tem interesse em gente, mas em ideias, pensamentos, em assumir papéis, ser útil, levar e trazer etc.
 
 ## O glifo
 
@@ -92,7 +92,7 @@ A Lua rege o recém-nascido. O recém-nascido muda muito rápido. Ele está com 
 
 ## Um combinador nato
 
-Mercúrio é, em nós, a nossa fala, a nossa comunicação, a nossa aprendizagem, a nossa disposição para ver e falar e transformar, e para pegar a ambiguidade das coisas. Eu, por exemplo, tenho o Ascendente em **Gêmeos**, Saturno em Gêmeos, Mercúrio regendo o meu Ascendente, o Sol em **Virgem** e Marte em Virgem. Sou uma pessoa extremamente mercurial. É por isso que tenho uma facilidade para entender o simbolismo das coisas, a ambiguidade das coisas, o que elas representam, para que elas servem. Sou um combinador nato: tenho habilidade natural para combinar as coisas, tanto para que sejam úteis quanto para que sejam belas. Essa disposição para falar, para exemplificar, para mostrar como funciona, tudo isso vem em mim do fato de que tenho muito Mercúrio no mapa. Mercúrio no mapa é muito importante.
+Mercúrio é, em nós, a nossa fala, a nossa comunicação, a nossa aprendizagem, a nossa disposição para ver e falar e transformar, e para pegar a ambiguidade das coisas. Mercúrio no mapa é muito importante.
 
 Mercúrio vai reger, geralmente, as coisas que aparecem múltiplas, pequenas, não categorizáveis, no sentido de não serem nem masculinas nem femininas. Tudo o que aparece como coisinha múltipla, que tem várias facetas. As flores, por exemplo, são regidas por Mercúrio, porque as flores podem ser brancas, ou amarelas, ou rosas, ou azuis, ou marrons. Os grãos são regidos por Mercúrio, porque são pequenos e múltiplos. Tudo o que pode ser contado assim, pequenininho, é regido por Mercúrio. Do mundo vegetal, as leguminosas, as nozes, o anis, o milefólio, a manjerona: todas essas são coisas pequenas. Dos animais, a raposa, que rouba com astúcia, que entra e sai do seu quintal com rapidez, sem que você a veja: a saída do ladrão é Mercúrio.
 

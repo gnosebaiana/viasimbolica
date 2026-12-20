@@ -129,7 +129,7 @@ O simbolismo da Páscoa, na Igreja Católica, é o simbolismo de **Áries**. O s
 
 A mesma coisa acontece com a Páscoa, que cai sempre mais ou menos entre o fim de março e o começo de abril, em Áries. E aí o Papa Bento pergunta: como fazer no Hemisfério Sul, onde tudo é trocado? Vamos então mover a Páscoa no Hemisfério Sul para setembro, que é quando seria teoricamente a primavera aqui? E a resposta que ele dá é não. Por que não? Porque a ordem terrestre espelha a ordem celeste, e não o contrário. Você precisa sempre se basear nos princípios superiores para aplicá-los aqui embaixo, e não se basear nas mutações aqui embaixo para regrar as coisas lá de cima. Tudo aquilo que diz respeito, por exemplo, ao calendário litúrgico precisa ser espelhado no princípio celeste. E existe uma visão de que o Hemisfério Norte é como que a forma, e o Hemisfério Sul é como que a matéria. Você precisa se basear nas coisas como elas acontecem lá para aplicá-las aqui.
 
-Tanto é que o simbolismo funciona perfeitamente. Eu nasci em 21 de setembro: sou virginiano. Teoricamente, eu seria de Peixes, porque 21 de setembro aqui não é o fim do verão, é o fim do inverno. Mas eu tenho todas as características de Virgem, e não de Peixes. Eu sou uma pessoa nada pisciana. Tenho uma incapacidade de lidar com as coisas de Peixes, inclusive.
+Tanto é que o simbolismo funciona perfeitamente.
 
 ## A ordem da realidade inteira
 

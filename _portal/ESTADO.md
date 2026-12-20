@@ -223,3 +223,8 @@ Fazer:
   - Terra = palavra, ar = pensamento (Aula 6), que ele chama de teoria dele: conferir se não saiu invertido.
   - O Sol ruim nos signos de outono e inverno, exceto Sagitário (Aula 1).
 - Próximo lote: 12 Casas (aulas I–VIII) e módulos da LiterAstro.
+- Decisões do Guiga (20/12, 19h30): Júpiter fica intelecto agente e Saturno paciente, como no portal. O mapa dele não
+  aparece no portal: tiradas todas as menções às posições dele (Ascendente e Saturno em Gêmeos, Sol e Marte em
+  Virgem, Lua em Áries minguante, Vênus em Escorpião, Vênus na VI, Júpiter em Leão na III, Mercúrio retrógrado,
+  Sol na IV, Alkaid, data de nascimento). Os exemplos hipotéticos em primeira pessoa ("se eu tenho ascendente em
+  Libra…") ficam. Nos próximos lotes, o BRIEF manda tirar o mapa dele.

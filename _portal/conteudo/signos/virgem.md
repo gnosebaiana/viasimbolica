@@ -21,7 +21,7 @@ Nos planetas, o ponto doloroso é o do amor. **[Vênus em Virgem](enciclopedia/p
 
 ## O dom virginiano
 
-Mas o dom virginiano, bem usado, é um serviço que nenhum outro signo presta tão bem — inclusive aos sonhadores. Sempre que se estiver sonhando com uma grande coisa, o remédio é virginianizar: quebrar a grande realização em pequenos passos simples e pô-los num papel — atenção: não vale pensar as tarefas, é preciso escrevê-las. O que no amor é cálculo indevido, no trabalho é exatidão que salva; a peneira que seca a paixão é a mesma que garante o celeiro cheio. Graças a Deus sou virginiano.
+Mas o dom virginiano, bem usado, é um serviço que nenhum outro signo presta tão bem — inclusive aos sonhadores. Sempre que se estiver sonhando com uma grande coisa, o remédio é virginianizar: quebrar a grande realização em pequenos passos simples e pô-los num papel — atenção: não vale pensar as tarefas, é preciso escrevê-las. O que no amor é cálculo indevido, no trabalho é exatidão que salva; a peneira que seca a paixão é a mesma que garante o celeiro cheio.
 
 ## O pão e o vinho
 
