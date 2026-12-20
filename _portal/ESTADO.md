@@ -150,3 +150,26 @@ Fazer:
   autor não identificado. Temperamento: o exemplo do colérico seco era dele ("eu sou colérico"); foi posto no geral,
   porque hoje ele se reconhece melancólico.
 - Os áudios (mais de 1.100) e o canal gnosebaiana ainda não entraram.
+
+## Espelho de Vênus (20/12/2026, noite)
+- Pedido do Guiga: despejar no portal tudo o que ele já fez (escrito ou transcrito), sem trocar o que já está;
+  o texto de antes fica. Ordem dos lotes: EDV → MPA 1 → MPA 2 → 12 Casas (aulas) → módulos LiterAstro → lives
+  → Correspondências (todas valem; ele revisou todas) → cartas pessoais (sem o interlocutor).
+- Fonte: Drive › Corpus transcrito, 13 transcrições TurboScribe do EDV (Aulas 01, 03–14; a 02 é só o tutorial do
+  Aspectarian). Cópia local em /home/claude/edv/ (some se o ambiente for trocado; o Drive é a fonte).
+- Entrou: os 12 cruzamentos Vênus em signo (texto dele antes do provisório em Gêmeos, Câncer, Capricórnio e
+  Aquário; depois, nos outros); Vênus (Toda mulher atrai, O princípio e o figurino, A Vênus boa e a Vênus
+  difícil); seções novas em 11 signos (Áries: A Páscoa, Prometeu; Touro: A vaca, O solo; Gêmeos: A borboleta,
+  O jornalismo; Câncer: Protetor e protegido, O satélite de um satélite; Leão: Mike Tyson e Putin; Virgem: O troco;
+  Libra: A sorveteria, O pôr do sol; Escorpião: A troca de pele; Sagitário: O que sobrevive; Capricórnio: Do menos
+  dez; Aquário: O ar fixo); glossário: termos novos equinocio e primariedade; acréscimos em apetite-concupiscivel,
+  sentidos-externos, exilio, queda.
+- Fica de fora de propósito: os trechos que ele lê do manual publicado (o "arquétipo do signo" e o "Vênus no
+  signo" lidos em voz alta, com o vocabulário do livro); as frases dos slides (charme/erros/conselho final em
+  fórmula, repetidas de aula para aula, que podem ter sido redigidas pelo Claude); o nome do autor do manual;
+  Plutão e Urano; o Trump (fica só o Putin no exemplo de Leão).
+- [CONFERIR] Vênus em Câncer: na aula ele diz "cancerianas ou que têm Vênus em Gêmeos… Ascendente em Gêmeos"
+  sobre a hora do almoço; parece lapso por Câncer, e entrou como "Câncer forte no mapa".
+- [CONFERIR] O EDV é produto pago; o Guiga mandou pôr tudo no portal, mas vale ele saber que o conteúdo das
+  aulas está agora aberto ali.
+- Próximo lote: MPA 1 (Drive › MPA transcrições, Aulas I–X, Google Docs revisados).

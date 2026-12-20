@@ -309,6 +309,9 @@ GLOSSARIO = [
     dict(slug='precessao', termo='Precessão dos equinócios', grupo='O mapa', tambem=['precessão'], veja=['estrelas-fixas', 'signo']),
     dict(slug='firmamento', termo='Firmamento', grupo='O mapa', tambem=[], veja=['estrelas-fixas']),
     dict(slug='sentidos-externos', termo='Sentidos externos', grupo='A alma', tambem=['sentido externo', 'cinco sentidos'], veja=['senso-comum', 'faculdade']),
+    # do Espelho de Vênus (dez/2026)
+    dict(slug='equinocio', termo='Equinócio e solstício', grupo='Os signos', tambem=['equinócio', 'equinócios', 'solstício', 'solstícios', 'equinócio de primavera', 'equinócio de outono', 'solstício de verão', 'solstício de inverno'], veja=['cardinal', 'signo']),
+    dict(slug='primariedade', termo='Primariedade e secundariedade', grupo='A alma', tambem=['primariedade', 'secundariedade', 'primário', 'secundário'], veja=['temperamento', 'fixo'], ambiguo=True),
 ]
 
 # Outros nomes do mesmo termo, para a linha "Também se diz" e para a busca (os plurais ficam em 'tambem').
