@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Escola LiterAstro · lista de espera</title>
-<meta name="description" content="Grandes romances lidos em conjunto, ao vivo e pela internet, com a Via Simbólica como chave. A Escola LiterAstro abre a primeira turma em 2027, com A Morte de Ivan Ilitch, de Tolstói. Entre na lista de espera.">
+<meta name="description" content="Grandes romances lidos em conjunto, ao vivo, pela internet, com a astrologia como chave. A Escola LiterAstro abre as inscrições em janeiro de 2027, com A Morte de Ivan Ilitch, de Tolstói. Entre na lista de espera.">
 <link rel="canonical" href="https://www.viasimbolica.com.br/escola/">
 <link rel="icon" href="/escola/img/simbolo-vinho.svg" type="image/svg+xml">
 <meta name="theme-color" content="#8f314c">
 <meta property="og:title" content="Escola LiterAstro · lista de espera">
-<meta property="og:description" content="Grandes romances lidos ao vivo, com a Via Simbólica como chave. Primeira turma em 2027.">
+<meta property="og:description" content="Grandes romances lidos ao vivo, com a astrologia como chave. Inscrições em janeiro de 2027.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.viasimbolica.com.br/escola/">
 <meta property="og:image" content="https://www.viasimbolica.com.br/escola/img/compartilhar.jpg">
@@ -59,7 +59,7 @@ a{color:inherit}
 
 /* Capa */
 .capa{position:relative;min-height:93svh;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--papel);overflow:hidden;padding:56px 24px}
-.capa .quadro{position:absolute;inset:-8% -12px 0;background:url("/escola/img/retabulo.webp") center 35%/cover;filter:blur(5px);will-change:transform}
+.capa .quadro{position:absolute;inset:-8% 0 0;background:url("/escola/img/retabulo.webp") center 35%/cover;will-change:transform}
 .capa .veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(143,49,76,.84),rgba(90,9,18,.96))}
 .capa .dentro{position:relative;display:flex;flex-direction:column;align-items:center;max-width:860px}
 .capa .marca{width:148px;height:148px;margin-bottom:22px}
@@ -95,17 +95,15 @@ a{color:inherit}
 .semana b{font-family:Cormorant,serif;font-weight:600;font-size:28px;line-height:1.15;color:var(--vinho)}
 .nota{margin-top:30px;color:var(--suave);text-wrap:balance}
 .semanas .botao,.ilitch .botao{margin-top:40px}
-.semanas .caso{border-top-color:var(--linha);text-align:left}
 
 /* Quem ensina */
 .mestre img{display:block;width:min(340px,78vw);height:auto;margin:0 auto 40px;border-radius:8px}
 
 /* Para quem */
 .quem-titulo{margin-top:64px}
-.quem{max-width:880px;margin:34px auto 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,1fr)}
-.quem li{padding:30px 34px;text-wrap:balance}
-.quem li:nth-child(2n){border-left:1px solid var(--linha)}
-.quem li:nth-child(n+3){border-top:1px solid var(--linha)}
+.quem{max-width:1040px;margin:34px auto 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr)}
+.quem li{padding:8px 34px;text-wrap:balance}
+.quem li+li{border-left:1px solid var(--linha)}
 .quem b{display:block;font-family:Cormorant,serif;font-weight:600;font-size:29px;line-height:1.12;margin-bottom:12px;text-wrap:balance}
 .paraquem{padding-bottom:70px}
 .paraquem .nota{max-width:620px;margin:48px auto 0}
@@ -222,8 +220,7 @@ html.lendo{overflow:hidden}
   .semana li{grid-template-columns:1fr;gap:6px;padding:20px 0}
   .quem{grid-template-columns:1fr;max-width:420px}
   .quem li{padding:26px 0}
-  .quem li:nth-child(2n){border-left:0}
-  .quem li+li{border-top:1px solid var(--linha)}
+  .quem li+li{border-left:0;border-top:1px solid var(--linha)}
   .paraquem{padding-bottom:44px}
   .paraquem .nota{margin-top:26px}
   .lista{padding:40px 20px 84px}
@@ -287,7 +284,6 @@ html.lendo{overflow:hidden}
     <div class="texto">
       <p>A literatura dá os casos: biografias inteiras, com começo, meio e fim. A astrologia dá as categorias: o que é marcial, venusiano, saturnino.</p>
       <p>Com as duas, examinamos as intenções, as virtudes e os vícios de cada personagem, para tirar dali juízo para a própria vida.</p>
-      <p>A Escola tem sete matérias: metafísica, cosmologia, simbolismo, astrologia, antropologia, psicologia e literatura. Em 2027, começamos por duas delas, Astrologia e Literatura.</p>
     </div>
     <div class="caso">
       <p class="rotulo">Um exemplo</p>
@@ -310,17 +306,8 @@ html.lendo{overflow:hidden}
       <li><b>Segunda</b><span>A leitura do Guilherme, ao vivo.</span></li>
       <li><b>Quarta</b><span>A discussão da turma, ao vivo.</span></li>
       <li><b>Toda semana</b><span>Um texto curto, escrito por você e trocado com os colegas.</span></li>
-      <li><b>No seu ritmo</b><span>Um curso completo de astrologia fica gravado, para você estudar no seu ritmo.</span></li>
     </ul>
-    <p class="nota">No sábado, a leitura é mais curta. O domingo é livre.</p>
-    <div class="caso">
-      <p class="rotulo">A turma</p>
-      <h3>Um lugar para fazer amigos</h3>
-      <div class="texto">
-        <p>A maior dor do leitor brasileiro é a solidão. Quem ama Dostoiévski, Tolstói, Cervantes e Manzoni raramente encontra com quem conversar sobre eles.</p>
-        <p>A Escola LiterAstro é um espaço de convivência, desenhado para que você tenha uma ocasião permanente para discutir, expor ideias e aprender a orientar a própria vida em torno de uma vocação.</p>
-      </div>
-    </div>
+    <p class="nota">O domingo é livre.</p>
     <a class="botao" href="#lista" data-abre="semana">Entrar na lista de espera</a>
   </div>
 </section>
@@ -350,7 +337,6 @@ html.lendo{overflow:hidden}
     <p class="rotulo quem-titulo">Para quem</p>
   </div>
   <ul class="quem">
-    <li><b>Quem gosta de astrologia</b>Quer estudá-la com ordem, desde os princípios.</li>
     <li><b>Quem lida com os dramas humanos</b>Psicólogos, professores, terapeutas.</li>
     <li><b>Pais e mães</b>Querem educar os filhos e firmar a família.</li>
     <li><b>Quem tem vocação para os estudos</b>Quer uma vida intelectual com ordem e constância.</li>
