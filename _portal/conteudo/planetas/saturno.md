@@ -43,3 +43,13 @@ O homem saturnino está voltado para bens de longo prazo, que vêm naturalmente 
 Existe uma objeção conhecida à oração: se Deus já sabe o que vai acontecer, por que rezar? Se a tia se cura ou não do câncer depende da vontade de Deus, que diferença faz uma Ave-Maria a mais? Teria uma oração humana o poder de alterar a vontade divina? Repare-se: essa disposição só surge diante de uma coisa de Saturno — o que é assim e não há como mudar. Diante das coisas imutáveis, uma postura possível é a revolta, o enlouquecimento, a negação radical da realidade que leva a todo tipo de maldade. Outra é a aceitação dócil e benigna do real — a postura de quem diz “seja feita a vossa vontade, e não a minha”.
 
 Ver também o Derramador, em [Aquário](enciclopedia/signos/aquario/).
+
+## A idade de ouro
+
+Até os pagãos sabiam que as estações não existiram desde sempre. Leia as *Metamorfoses*, de Ovídio, e ele já vai te dizer ali que "a primavera era eterna, e com tépidas brisas os plácidos zéfiros acariciavam as flores nascidas sem serem semeadas". Essa é a descrição da primeira idade, a idade de ouro, que era regida por Saturno, quando ainda não havia a iniquidade e, portanto, a primavera era eterna. As estações são uma consequência da queda (porque, sem a queda, a natureza não morreria, então não haveria outono e inverno, e também não variaria entre o seco e o úmido, o que também exclui o verão).
+
+Sobre a imobilidade de Saturno, que não é a da **[Lua](enciclopedia/planetas/lua/)**, veja o verbete dela.
+
+## Kariênin
+
+O que Anna Kariênina carecia era da figura de um superego: uma figura saturnina que lhe impusesse limites. O Aleksei Aleksandrovitch era uma figura saturnina (mais especificamente capricorniana), mas que só tem os aspectos negativos de Saturno: a covardia, o retraimento, o sistematismo acabrunhante, a paralisia melancólica etc. O problema dele era que tinha uma dureza, uma inadaptação em relação à vida, que fazia com que quisesse lidar com tudo como se estivesse lidando com um sistema fechado e matemático. Quando suspeita que a Anna poderia estar traindo-o, quase escreve um tratado teológico para convencê-la sistematicamente de que não era uma boa ideia, quando tudo o que deveria ter feito era aplicar esse sistema que já conhecia bem, a despeito da vontade dela: era só proibi-la de ir à casa da Betsy. O Vrônski, por sua vez, é claramente uma figura escorpiana.

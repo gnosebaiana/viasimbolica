@@ -25,3 +25,13 @@ Mas ter planetas na XII não quer dizer que a vida será necessariamente ruim. P
 O [Sol em Leão](enciclopedia/planetas-nos-signos/sol-em-leao/) na casa 12 dá alta capacidade de realização — mas que fica oculta, fora dos holofotes. A vida não será uma sucessão de acontecimentos lineares e inteligíveis, racionalizáveis, mas um fluxo inconstante e impreciso, quase incognoscível, pelo qual se navega sem dominar as rédeas; daí nasce um gosto natural pelo oculto, um prazer em desvendar o que está coberto e trazer à tona o que está enterrado — boa disposição para a psicóloga, a psiquiatra, a astróloga: mexer com o que está debaixo dos panos é como respirar.
 
 [Júpiter em Sagitário](enciclopedia/planetas-nos-signos/jupiter-em-sagitario/) na casa 12 leva a liberdade ao seu caso-limite: a vontade de permanecer livre de tudo, de viver uma vida sem limites — entendendo-se por “limite” qualquer coisa que implique um compromisso, um “você disse que faria, agora terá de fazer”. É o desejo de ser livre até da necessidade de decidir: não basta poder escolher — é preciso poder escolher se escolhe. Há quem ache o máximo viver assim, como os que resolvem mudar de país do nada; para o temperamento oposto, isso é a morte.
+
+## A estalagem vazia
+
+A Casa XII é **[Peixes](enciclopedia/signos/peixes/)**, que é a pobreza completa, o esvaziamento completo. É Nossa Senhora e o Cristo na manjedoura. Veja: quando a Virgem precisa dar o Cristo à luz, ela não consegue se estabelecer nas estalagens, porque elas estão cheias. A estalagem cheia é análoga ao coração humano cheio de ideias, de gostos, de preferências, e que, portanto, não está aberto a receber o Cristo, que não tolera, como o Sol, concorrentes; o Cristo queima tudo o mais e precisa, para estabelecer-se, estar sozinho. Peixes, a Casa XII, é a estalagem vazia, a dissolução completa do ser no mar da Verdade, pronto a receber o Cristo sem concorrentes.
+
+## Soterrado
+
+A sensação de Casa XII é semelhante à de estar soterrado, preso, isolado, como submerso sob um monte de pedras de que não se pode desvencilhar; como definitivamente perdido, desenganado do caminho de volta, irremediavelmente abandonado etc. Alguém, numa sensação de dor emocional extrema, pode sentir-se exatamente assim, sem ter ideia do que fazer para se livrar da situação atemorizante e aparentemente irreversível.
+
+Há também a autossabotagem de Casa XII: a pessoa que, todas as vezes que repete que é fracassada, que é isso e aquilo, se afunda ainda mais numa areia movediça de que não consegue sair. Ela é o próprio inimigo oculto.

@@ -296,6 +296,19 @@ GLOSSARIO = [
     dict(slug='apetite-irascivel', termo='Apetite irascível', grupo='A alma', tambem=['irascível'], veja=['apetite-concupiscivel', 'vontade']),
     dict(slug='intelecto-agente', termo='Intelecto agente', grupo='A alma', tambem=[], veja=['intelecto-paciente', 'cogitativa']),
     dict(slug='intelecto-paciente', termo='Intelecto paciente', grupo='A alma', tambem=[], veja=['intelecto-agente']),
+    # da Comunidade LiterAstro (dez/2026)
+    dict(slug='nodos', termo='Nodos', grupo='O mapa', tambem=['nodo', 'nodo norte', 'nodo sul', 'cabeça do dragão', 'cauda do dragão', 'nodos lunares'], veja=['luminares', 'aspecto']),
+    dict(slug='retrogradacao', termo='Retrogradação', grupo='A condição', tambem=['retrógrado', 'retrógrada', 'retrógrados', 'retrógradas', 'retrogradação'], veja=['condicao', 'dignidade']),
+    dict(slug='estrelas-fixas', termo='Estrelas fixas', grupo='O mapa', tambem=['estrela fixa', 'estrelas reais', 'estrela real'], veja=['planeta', 'aspecto']),
+    dict(slug='combustao', termo='Combustão', grupo='A condição', tambem=['combusto', 'combusta', 'combustos', 'combustas'], veja=['condicao', 'luminares']),
+    dict(slug='dominante', termo='Dominante', grupo='O mapa', tambem=['planeta dominante', 'a dominante'], veja=['regente', 'dignidade'], ambiguo=True),
+    dict(slug='recepcao', termo='Recepção', grupo='A condição', tambem=['recepções', 'recebe', 'recebido'], veja=['domicilio', 'regente'], ambiguo=True),
+    dict(slug='casas-derivadas', termo='Casas derivadas', grupo='As casas', tambem=['casa derivada'], veja=['casa', 'significador']),
+    dict(slug='planetas-modernos', termo='Planetas modernos', grupo='Os planetas', tambem=['Urano', 'Netuno', 'Plutão'], veja=['planeta']),
+    dict(slug='melotesia', termo='Melotesia', grupo='Os signos', tambem=['signos e partes do corpo'], veja=['signo']),
+    dict(slug='precessao', termo='Precessão dos equinócios', grupo='O mapa', tambem=['precessão'], veja=['estrelas-fixas', 'signo']),
+    dict(slug='firmamento', termo='Firmamento', grupo='O mapa', tambem=[], veja=['estrelas-fixas']),
+    dict(slug='sentidos-externos', termo='Sentidos externos', grupo='A alma', tambem=['sentido externo', 'cinco sentidos'], veja=['senso-comum', 'faculdade']),
 ]
 
 # Outros nomes do mesmo termo, para a linha "Também se diz" e para a busca (os plurais ficam em 'tambem').

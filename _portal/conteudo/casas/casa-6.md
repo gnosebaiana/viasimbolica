@@ -25,3 +25,11 @@ O signo da cúspide dá o tom das obrigações e da saúde; o senhor da VI, onde
 A Casa VI se entende pela sua oposta, a **Casa XII**. As duas falam de males, mas de modos diferentes: os da VI são os que acontecem com você sem que você tenha culpa, como uma gripe ou uma garganta inflamada; os da XII são os que vêm de você mesmo.
 
 A casa mostra onde estará o esforço. Não decide o que você fará com ele.
+
+## O túnel
+
+A vida prática, imediata, é a Casa VI; e existe uma vida para além da vida, um Além-Mundo que abarca e transcende esta vida, de modo que, não importa o quão desgastante seja a sua situação atual (Casa VI), você sempre pode ver uma luz no fim do túnel, uma ilha maravilhosa que faz o trabalho penoso atual valer a pena (**[Casa XII](enciclopedia/casas/casa-12/)**). Esse é o fundamento da depressão. A pessoa deprimida é uma pessoa presa na matéria. O que é que te faz aguentar toda a chatice burocrática para abrir uma empresa, preencher a papelada e preencher planilhas? É a imagem que você tem da Além-Empresa, da coisa maravilhosa que ela se tornará quando tudo estiver feito. Então você resiste, persiste, insiste e diz: não vou desistir; no fim, vai valer a pena.
+
+A pessoa deprimida é como uma pessoa obrigada a preencher a papelada, fazer a burocracia, mas que não consegue imaginar a empresa pronta. É como se ela estivesse num túnel escuro cujo fim fosse incapaz de ver, então pensa: "andar para quê? O túnel não tem fim". A pessoa deprimida não consegue enxergar a razão para além da coisa que está na sua frente, como se a vida fosse uma sucessão de tarefas sem finalidade clara; como se você fosse um tipo de escravo de um deus mau, que te obrigou a ficar cumprindo tarefas como um rato num labirinto que não leva a lugar nenhum.
+
+Uma precisão: a saúde é a **[Casa I](enciclopedia/casas/casa-1/)**; a doença é a Casa VI.

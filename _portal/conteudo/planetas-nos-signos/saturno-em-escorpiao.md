@@ -1,5 +1,7 @@
-fonte: Leitura provisória pelo método (natureza, modo, condição), a partir dos verbetes e do livro.
+fonte: Comunidade LiterAstro (Telegram), 16/04/2025 e 16/04/2026
 ---
-Com **Saturno em Escorpião**, a força que limita vai ao fundo. Escorpião é o signo fixo da Água, o meio do outono, as folhas que caem e a matéria que se transforma: o limite, aqui, tende a se exercer na resistência, no segredo, na capacidade de atravessar a crise sem ceder.
+Saturno em Escorpião na Casa I dá um retraimento ainda maior do que em Gêmeos (como é o meu caso). Saturno em Gêmeos na I dá uma necessidade mortal de criar uma personalidade intelectual; Saturno em Escorpião traz esse mesmo aspecto, mas na vida espiritual, mística, psíquica, ou na vida instintiva, corporal.
 
-No ritmo de **Marte**, há persistência, seriedade diante da morte e das perdas, força para suportar. O risco é a dureza, o rancor guardado, o medo que se esconde. A terra que recebe a folha morta a transforma em adubo, e é isso que a força deste signo pode fazer com o que pesa.
+Então é a pessoa naturalmente inibida, retraída, disciplinada, autocontrolada, metódica, investigadora etc. Quando não isso, dá uma personalidade fanática, obsessiva (Lutero), uma personalidade catártica ou trágica (Goethe, Werther), ou uma visão orientada no sentido do mal, do sujo, do mau, do feio e da morte (Barbey d'Aurevilly, Bruegel, Dupuytren).
+
+É a autodestruição ou a destruição: o escorpião que pica a si mesmo ou que pica os outros. Eu preferiria ter Saturno em Sagitário a ter Saturno em Escorpião. Mil vezes.

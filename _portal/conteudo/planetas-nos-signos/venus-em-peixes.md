@@ -1,5 +1,5 @@
-fonte: Leitura provisória pelo método (natureza, modo, condição), a partir dos verbetes e do livro.
+fonte: Comunidade LiterAstro (Telegram), 23/05/2025
 ---
-Com **Vênus em Peixes**, o desejo se alarga em compaixão. Peixes é o signo mutável da Água, o fim do inverno, o degelo em que as águas se misturam: o que agrada a você tende a ser a união sem barreiras, a música, a beleza que comove, o amor que se doa. Você ama com ternura e com imaginação.
+A esperança é uma virtude feminina por excelência, e é a imagem de Vênus em Peixes. Pense numa canção em que a mulher espera o homem que está longe: o inverno está acabando (aqui simbolizado pelo Sol, o homem, que estava longe) e o calor, simbolizado pelo homem, está voltando a se aproximar. Malgrado ela já possa vislumbrar a sua volta, e por isso já não mais sofra ([Vênus em Capricórnio](enciclopedia/planetas-nos-signos/venus-em-capricornio/)), ela agora só pode sonhar com ele; então fala sobre como será bom quando estiver nos seus braços.
 
-**Exaltada**, Vênus sobe com o signo: o amor se eleva acima do interesse e toca a caridade. O risco é a ilusão, amar a imagem que se faz do outro e não o outro, e a entrega sem discernimento. O mar que não se mede é belo; quem navega nele precisa de uma estrela.
+Novamente, é evocada a imagem da mulher vazia e fria (Lua) que precisa de uma fonte de luz e calor (Sol) que lhe preencha e dê vida. Por isso ela sonha ardentemente com a volta do ser amado, imagina como será bom estar no seu abraço (o abraço esquenta e conforta). É estranho como coisas que parecem tão pequenas podem nos mudar tanto. É a esperança: virtude simbolizada por Vênus no momento da sua máxima fecundidade, simbolizado por Peixes.

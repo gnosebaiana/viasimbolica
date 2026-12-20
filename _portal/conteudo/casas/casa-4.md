@@ -27,3 +27,15 @@ De onde você vem não se escolhe. O que você faz com isso é obra da liberdade
 ## Exemplos
 
 A casa 4 em [Gêmeos](enciclopedia/signos/gemeos/) dá um ambiente familiar móbil, instável, com possíveis muitas mudanças ao longo da vida: uma vida familiar baseada no diálogo, na troca, na fala — as ideias vindas da família, e uma forte ligação entre a casa natal e a educação básica.
+
+## O pai e a linhagem
+
+Pensa-se: "a Casa IV é a casa natural de Câncer, que é um signo maternal". Mas isso é não considerar a essência, e sim um acidente fortuito. Essa associação é vulgar, no sentido de que é feita pelo senso comum, mas não é o que define a Casa IV. A Casa IV é o fundo do céu, isto é, a "raiz" do mapa, e significa justamente o que é anterior a você, a sua ascendência. E a família é fundada sempre em torno do patriarca, não da mãe: um homem toma uma mulher para si e assim nasce uma família, então quem define a sua raiz é o seu pai. Você nota isso facilmente na Rússia, em que todo nome tem um patronímico: Anna Arkádievna Kariênina; Anna, filha de Arkádi, esposa de Kariênin. Então a IV simboliza as suas raízes, aquilo que veio antes de você e que te deu a fundação, o "clã" em que você nasceu etc.
+
+A Casa X significar a mãe, aliás, não tem nenhum significado radical: o é tão somente por ser a VII a partir da IV, a esposa do pai. A relação entre a X e a mãe é acidental, não radical.
+
+Na natureza, as mães colocam os filhotes na toca e saem para caçar, e depois trazem a comida para o filhote que estava "enterrado". É, novamente, a dinâmica canceriana dual de protetor e protegido.
+
+## Machado
+
+O Machado é um simbolista primoroso. É difícil entender o simbolismo ali porque ele não usa o simbolismo como recurso estilístico, mas como linguagem ocasional, cotidiana: Machado pressupõe simbolismo o tempo todo. Se quer falar de uma experiência mística, sempre remete ao alto (montanhas, picos, Alpes etc.) ou a ambientes de tentação (florestas, desertos, ilhas isoladas etc.). Mas você nem percebe, porque ele não usa isso como metáfora: às vezes só coloca a ilha lá como cenário, como é uma casa num mapa. Aí você acaba "olhando para os planetas nos signos" (o alferes de "O Espelho" é um Saturno em Câncer, a "alma exterior" etc.) e não vê que a própria circunstância já é uma situação perfeita de Casa IV: o homem na casa da tia que o chama por um título e que lhe confere uma identidade desde fora, à qual ele se agarra e da qual depende.

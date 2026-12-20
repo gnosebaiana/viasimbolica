@@ -29,3 +29,13 @@ A ação da [casa 2](enciclopedia/casas/casa-2/) é a disposição diante da sit
 ## Um exemplo literário
 
 A casa VIII é oposta à II, e a situação de casa VIII é o oposto da de casa II: é a ação potencial diante de uma situação que está para acontecer, o vulcão desativado prestes à erupção, a cobra armada e tensa, pronta para dar o bote. É, por exemplo, o Aleksei Aleksandrovitch, de Anna Kariênina, depois de ter voltado do jantar na casa da Betsy e ter percebido que a conversa da Anna com o Vrônski havia escandalizado os presentes: andando tenso pela casa e ensaiando um discurso de reprovação, esforçando-se para antever e aplacar as possíveis objeções — e também os mesmos planos caindo por terra diante da própria Anna que, hirta, desmonta-os todos de um só golpe.
+
+## O ponto-limite
+
+Uma definição da Casa VIII: «é quando sentimos o medo de saber que nunca mais seremos os mesmos, sem fazer ideia alguma do que o porvir reserva». Essa vida no ponto-limite, no ponto de inflexão entre a morte e a vida, o bem e o mal, o verdadeiro e o falso, o lógico e o absurdo etc., é a sina do escorpiano, da pessoa com a Casa VIII forte no mapa.
+
+Uma coisa que tenho observado: quando a pessoa não tem pontos de escoamento bons para as coisas "ruins" do mapa, ela sempre direciona essa energia para uma coisa maléfica, destrutiva, degradante. Quem trabalha com pacientes à beira da morte e tem o regente da I na VIII "carrega a morte dentro de si", mas isso "sai dela" todos os dias no trabalho: o seu ofício é, literalmente, esse rito de passagem da vida para a morte.
+
+## Atrás da porta
+
+Depois que você estuda os simbolismos de **[Escorpião](enciclopedia/signos/escorpiao/)** e da Casa VIII, isso fica bem claro. Eu nunca, por exemplo, entro num cômodo sem olhar o que tem atrás da porta, ou me sento de costas para a porta. Essa sensação de que sempre pode dar errado é uma característica distintiva dos escorpianos. Sempre que faço compras e pego um carro de volta para casa, levo as compras todas de uma vez só, porque penso que posso levar as primeiras e o motorista arrancar com o carro e ficar com as minhas compras. É sempre pensar no "e se eu subir e ele sumir com as minhas compras?", no que pode dar errado, num ponto cego que está sendo ignorado etc.

@@ -30,3 +30,7 @@ Os defeitos do tipo são o preço das suas qualidades. O geminiano é o relativi
 Já o **[Sol em Gêmeos na casa 7](enciclopedia/planetas-nos-signos/sol-em-gemeos/)** pede que se desenvolva a linguagem no mais alto grau e que se a ponha a serviço de um arranjo social, de uma parceria ou de parcerias em que se está sempre numa altercação bilateral: ora compreende-se, ora é-se compreendido; ora influencia-se, ora é-se influenciado. É dominar a dança da vida social pelo domínio da palavra — dizer a coisa certa, na hora certa, à pessoa certa, incorporando, para cada um, a persona adequada ao trato.
 
 E a **[casa 4 em Gêmeos](enciclopedia/casas/casa-4/)** dá um ambiente familiar móbil, instável, com possíveis muitas mudanças ao longo da vida: uma vida familiar baseada no diálogo, na troca, na fala — as ideias vindas da família, e uma forte ligação entre a casa natal e a educação básica.
+
+## O macaquinho
+
+Macaquinhos pequenos são figuras muito geminianas. São fugazes, vivem pulando de galho em galho (como o geminiano muda rapidamente de interesse), estão em todos os lugares ao mesmo tempo, são irritantes, sabem imitar (Gêmeos e a máscara, a fantasia) etc. O macaco grande, como o gorila, já remete a **Marte**: é um bicho musculoso, forte, briguento, territorialista etc. É preciso aprender a pensar os símbolos assim, ou nunca se vai conseguir raciocinar simbolicamente.

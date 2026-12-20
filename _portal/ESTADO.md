@@ -131,3 +131,22 @@ Fazer:
 - Ir ao ar quando ele mandar (ver "De volta ao site antigo"); conferir o formulário e os redirecionamentos no ar;
   registrar o sitemap no Google.
 - À parte: a Vercel pede verificação em duas etapas na conta até 20/01/2027 (é ele quem ativa).
+
+## Acervo do Telegram (20/12/2026)
+- Fonte: exportação da Comunidade LiterAstro (result.json, 129 mil mensagens). Pente fino e mapa de destinos aprovados pelo Guiga.
+- Regras dele para a adaptação: o texto entra como se tivesse sido escrito para o portal, preservando ao máximo a voz, o estilo
+  e as estruturas sintáticas dele; só se corrigem gramática e digitação e saem os coloquialismos, gírias, "kk" etc.; adapta-se
+  apenas o que seria impossível entender sem o contexto do Telegram. Sem seção de horária. Mapas de figuras públicas entram.
+- Ficaram de fora: política, figuras do crime, mapas de alunos e clientes com nome, vida pessoal, polêmicas religiosas,
+  brigas da comunidade, saúde, suicídio e temas sexuais pessoais; citações longas de livros e letras de música.
+- Cruzamentos (fonte: "Comunidade LiterAstro (Telegram), datas"): 24 planetas nos signos e 13 planetas nas casas. Onde o
+  provisório era genérico, o texto dele o substitui; onde já havia texto dele, o novo foi acrescentado.
+- Seções novas: 11 signos, 5 planetas (Lua, Saturno, Mercúrio, Sol, Vênus), 8 casas (II, III, IV, V, VI, VIII, IX, XII);
+  índices da Enciclopédia e dos Signos (os três eixos; o zodíaco como biografia).
+- Glossário: 12 termos novos (nodos, retrogradação, estrelas fixas, combustão, dominante, recepção, casas derivadas,
+  planetas modernos, melotesia, precessão, firmamento, sentidos externos) e acréscimos em maléficos, angular, sucedente,
+  cadente, ascendente e temperamento. "Melotesia" é nome do portal.
+- [CONFERIR] Mercúrio em Peixes: a frase em inglês ("trying to write on water") é de um livro que ele lia em 29/06/2025;
+  autor não identificado. Temperamento: o exemplo do colérico seco era dele ("eu sou colérico"); foi posto no geral,
+  porque hoje ele se reconhece melancólico.
+- Os áudios (mais de 1.100) e o canal gnosebaiana ainda não entraram.

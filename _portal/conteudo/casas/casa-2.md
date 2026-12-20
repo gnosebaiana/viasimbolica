@@ -33,3 +33,7 @@ A casa II, a casa de Touro, representa o deleite de uma situação dada, materia
 [Sagitário](enciclopedia/signos/sagitario/) na casa 2 dá otimismo para lidar com os bens materiais, independência do espírito em relação à matéria, magnanimidade no dar — filantropia, caridade.
 
 [Saturno em Aquário](enciclopedia/planetas-nos-signos/saturno-em-aquario/) na casa 2 mostra o regente aplicado à matéria: ganhos lentos e constantes, probidade ao lidar com dinheiro, boa capacidade de planejar a própria vida material.
+
+## O reter e o expulsar
+
+Os complexos oral e anal, conforme os psicanalistas os entendem, são um bom modo de entender a Casa II e a **[Casa VIII](enciclopedia/casas/casa-8/)**, Vênus e Marte, Saturno e Júpiter. Touro relaciona-se com o reter, com o captar, com o conservar, com o adquirir: é justamente você botando para dentro aquilo que considera vital para você. Escorpião relaciona-se com o expulsar, o decompor, o contrair para repelir, a dissolução. Diz-se, por exemplo, que o homem saturnino é o homem que se relacionou mal com o estádio oral, o mal desmamado ou o sujeito que teve restrições alimentares na infância, principalmente restrições em relação ao contato com a mãe. Daí o desdobramento nos dois tipos saturninos: o ávido (Saturno-Capricórnio) e o desapegado (Saturno-Aquário).

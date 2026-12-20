@@ -35,3 +35,11 @@ No seu mapa, Mercúrio mostra como você liga as coisas: como compara, raciocina
 ## A razão humana
 
 Mercúrio é o símbolo da razão humana, da capacidade de construir os processos pelos quais se chega ao conhecimento, e está bem nos três signos de ar: [Gêmeos](enciclopedia/planetas-nos-signos/mercurio-em-gemeos/) (o melhor dos três), [Libra](enciclopedia/planetas-nos-signos/mercurio-em-libra/) e [Aquário](enciclopedia/planetas-nos-signos/mercurio-em-aquario/). Mercúrio, que rege [Gêmeos](enciclopedia/signos/gemeos/) de dia, rege [Virgem](enciclopedia/signos/virgem/) à noite; e a faceta noturna de Mercúrio é exatamente Virgem.
+
+## O mercurino e as trocas
+
+Apesar de o mercurino ser naturalmente um tipo social, a troca do mercurino é sempre intelectual ou física: o mercurino é «comércio do espírito pelas ideias vestidas de palavras e comércio da matéria pelo sistema das trocas regulamentadas». Ou seja: o homem de Mercúrio não tem interesse em gente, mas em ideias, pensamentos, em assumir papéis, ser útil, levar e trazer etc. Eu tenho Gêmeos no Ascendente e odeio fazer parte de grupos (a menos que eu seja o dono).
+
+## O glifo
+
+O glifo de Mercúrio tem três elementos: a meia-lua, o círculo e a cruz, o que respeita a tradição do homem como uma unidade dividida em três partes (corpo, alma e espírito). Nesse esquema, a cruz simboliza o corpo; a meia-lua, a alma; o círculo, o espírito. E isso se repete na ideia dos gregos e dos escolásticos quanto à visão tripartida da alma: a alma irracional (*álogon*, meia-lua), a alma racional (*lógos*, cruz) e a alma espiritual (*noûs*, círculo), para os gregos; e alma sensitiva (meia-lua), alma ativo-passiva (cruz) e alma racional (círculo).

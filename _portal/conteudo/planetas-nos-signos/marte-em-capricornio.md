@@ -1,5 +1,5 @@
-fonte: Leitura provisória pelo método (natureza, modo, condição), a partir dos verbetes e do livro.
+fonte: Comunidade LiterAstro (Telegram), 14/06/2025
 ---
-Com **Marte em Capricórnio**, a força é paciente. Capricórnio é o signo cardinal da Terra, o solstício de inverno, o arado que abre a terra dura: o **apetite irascível**, aqui, tende a se pôr a serviço de um objetivo de longo prazo, com disciplina, resistência e economia de esforço.
+Marte em Capricórnio é a imagem do soldado marchando muito marcadamente em direção a um objetivo. É a impessoalidade da junta militar (no exército, você não tem um nome, mas um número). É a impulsividade voltada a um grande objetivo (como ganhar uma guerra), dada ao escrutínio do detalhe, ao passo curto: avançar o terreno, vencer pequenas batalhas até chegar ao topo da montanha, a conquista final.
 
-**Exaltado**, Marte é forte aqui, e nas matérias de Marte tende-se a agir bem. A ambição é o risco, a força que esmaga quem atrapalha a subida. A cabra chega ao alto porque sobe passo a passo, e é essa a virtude que o signo oferece.
+É a disciplina, o autodomínio, a ambição controlada e minuciosa; a submissão perfeita do apetite a um objetivo maior.

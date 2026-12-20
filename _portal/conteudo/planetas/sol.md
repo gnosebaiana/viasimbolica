@@ -37,3 +37,11 @@ O Sol se levanta todos os dias e traz consigo o dia — a luz e o calor. Com a l
 ## O Sol e o ascendente
 
 O Sol é o símbolo daquilo que já nasce com você e que você tende a fazer naturalmente, e é isso que tem de transbordar de você para os outros; e você vai ser tanto mais capaz de realizar isso na sua vida quanto mais livre for a sua vontade em direção a esses impulsos mais altos. Dito de outro modo: o que se espera numa personalidade harmônica é que o nativo, que quando criança e adolescente é “escravo” do ascendente, passe a se parecer, conforme envelhece, mais e mais com as qualidades do próprio signo solar.
+
+## As quatro estações do Sol
+
+As quatro estações manifestam quatro possibilidades ontológicas solares. O Sol como aquele que traz a luz e a vida, que aquece e não queima, que vivifica e embeleza (a primavera, a Páscoa, o Cristo que ressuscita e nos dá a possibilidade de nos juntarmos ao Pai). O Sol como o gerador efetivo de abundâncias no mundo, como fonte nutridora e geradora, como o que dá o que precisamos para que amadureçamos e nos tornemos aquilo para que fomos feitos (o Cristo na eucaristia, exposto no ostensório, que lembra o próprio Sol). O Sol como aquele que precisa nos deixar para que não nos destrua (se o dia durasse 24 horas, a terra ficaria tão seca e árida que não haveria senão desertos pelo mundo), como o que nos ensina a pesar os nossos atos, sublimar a vida sensível e afirmar a vida do espírito (o Cristo sendo crucificado, morto, sepultado e vencendo a morte; a Paixão do Cristo). E, por fim, o Sol como uma força oblíqua que esconde as formas exteriores numa brancura absoluta, e que nos mostra que a vida mesma está dentro, e não fora (o Cristo que nasce; a angústia advinda da dúvida de se aquela Criança é ou não o filho de Deus; Nossa Senhora tendo de fugir das forças opressivas do mundo para um lugar vazio e humilde; a manjedoura).
+
+## O chefe e os soldados
+
+Você nota muito claramente por que o Sol está exaltado em **[Áries](enciclopedia/signos/aries/)**: porque o chefe (o Sol) só conquista (Marte) um novo território por meio do avanço (Marte) dos soldados (Áries).

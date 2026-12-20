@@ -25,3 +25,7 @@ O mapa mostra para onde a inteligência de alguém tende a se elevar. Se ela sob
 ## A casa IX e a casa III
 
 A casa IX é a casa oposta à casa III, e é o oposto dela: se a III representa os conhecimentos básicos de que você precisa para viver, a IX representa os conhecimentos desnecessários para o dia a dia, aquilo que você estuda para ser mais do que alguém que acorda, come, trabalha, bebe e dorme. É a religião, a filosofia, a teologia e os estudos superiores. Também nos caminhos: se o pequeno caminho até a academia é casa III, o longo caminho até a casa de férias na praia é casa IX.
+
+## As instituições
+
+As instituições, em sentido lato, são representadas pela **[Casa X](enciclopedia/casas/casa-10/)**; mas, em sentido estrito, isto é, as instituições religiosas e de ensino, são regidas pela Casa IX, casa oposta à **[Casa III](enciclopedia/casas/casa-3/)**.

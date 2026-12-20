@@ -22,3 +22,13 @@ O tipo ariano é a marcialidade que se desdobra num impulso na direção de um �
 ## O Marte sem governo
 
 E há o Marte sem governo, que é preciso conhecer para evitar. O pior de Marte é a raiva em estado puro: o ódio até a cegueira, o morticínio, a maldade fermentada, a perturbação da alma, o grito dos condenados. O ariano que não dá à sua força uma causa termina servido por ela — e a mesma explosão que abria a primavera passa a abrir apenas feridas. A diferença entre um e outro destino não está na força, que é a mesma: está naquilo a que ela serve.
+
+## O guerreiro
+
+Se Áries é o primeiro signo, e a primeira casa significa o próprio corpo, sendo Áries um signo de fogo, a perfeição do signo de Áries se dá no pleno domínio das próprias ações e dos próprios movimentos corporais. Por isto o protótipo ariano é o guerreiro: o guerreiro é, justamente, aquele que se domina a si mesmo tão perfeitamente que pode, num campo de batalha, matar sem ser morto; acertar sem ser acertado; cortar sem ser cortado.
+
+## Pela frente
+
+A diferença entre Áries e **[Escorpião](enciclopedia/signos/escorpiao/)** é que Escorpião é para dentro o que Áries é para fora. É a diferença entre a raiva masculina e o ódio feminino; entre o animal que vai te matar pela frente (o carneiro, o chifre, a espada) e o que vai te matar pelas costas (o escorpião, o arpão, o veneno).
+
+Quem é capaz de fazer as coisas por si é objetivamente superior a quem fica choramingando e precisa dos outros (tanto que este precisa ser ajudado; se fosse o superior, ajudaria, e não seria ajudado). Quando se reclama disso no ariano, a questão já não é mais o ariano ser assim, mas atribuir um valor negativo a essa qualidade. Isso não é um dado da realidade: é uma nota pessoal de quem reclama.

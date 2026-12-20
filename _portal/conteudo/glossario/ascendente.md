@@ -1,5 +1,5 @@
 resumo: O ponto em que o horizonte leste, onde o Sol nasce, corta a eclíptica no instante do nascimento. É o começo da **Casa I**, e o signo que está ali diz a natureza com que você nasce, o seu modo de ser um.
-fonte: Livro A Psicologia das 12 Casas, Cap. V.
+fonte: Livro A Psicologia das 12 Casas, Cap. V.; Comunidade LiterAstro (Telegram), 18/01/2026 e 12/03/2026
 ---
 As casas se contam a partir dele, em sentido anti-horário. Se o Ascendente está, digamos, a treze graus de Capricórnio, o Ascendente é **Capricórnio**; e, como quem governa Capricórnio é Saturno, **Saturno** é o **regente** do Ascendente.
 
@@ -10,3 +10,11 @@ O ascendente é um lugar no espaço: é o ponto em que o Sol nasce, o Leste. Iss
 ## O corpo, a alma e o espírito
 
 Diz-se às vezes que o ascendente é a constituição corporal e o Sol, a alma. Não: a alma é mais como o céu; o Sol é análogo ao espírito. Isso, aliás, é fundamental: quando dizemos que o Sol “é” o espírito, estamos nos comunicando por meio de uma figura de linguagem, uma metonímia. Você tem uma força-motriz, algo dentro de você que é uma força geradora que move todas as outras, a vontade, que é análoga ao Sol. Essa força geradora projeta num plano um desenho, uma forma, e este plano é análogo à alma. Essa força e esse plano se entrecruzam em relação a um ponto, e o plano parece ser o “ponto de contato” entre a força e o ponto, análogo ao horizonte leste. Então o horizonte leste (ou o ascendente) é como que o resumo desse ponto de contato (o Sol, o céu e a terra; o espírito, a alma e o corpo), e por isso significa você.
+
+## O lugar em que o Sol nasce
+
+Você tem de saber o que é a coisa antes de saber quais são as utilidades dela. O Ascendente não é nem um agente nem um efeito (pelo menos não em sentido estrito), mas é uma coisa, um lugar no espaço. A sua causa material é o ponto da eclíptica que é cortado pela linha imaginária traçada a leste do lugar e no momento em que você nasceu; mas as coisas são significadas pela sua forma, não pela sua matéria. O Ascendente é o ponto no espaço em que o Sol, o céu e a terra se encontravam, no momento e no lugar em que você nasceu. Os três são uma analogia perfeita da estrutura humana: espírito (Sol), alma (céu) e corpo (terra).
+
+O Leste tem uma qualidade especial, porque é onde o Sol nasce, quando a luz expulsa as trevas do mundo, quando podemos ser, viver e existir no mundo. Por isso os antigos construíam as igrejas voltadas para o Leste, e os cristãos se voltam para o Leste para rezar. Se você entender isso, vai entender por que o Ascendente é tão importante. E não vai se perguntar o que é mais importante, o Ascendente ou o Sol: o Ascendente é importante porque é o lugar no qual o Sol nasce. Se o Sol não existisse, o Ascendente não seria importante, mas a recíproca não é verdadeira: a importância do Sol não depende do Ascendente.
+
+O momento em que você nasceu tem as suas qualidades simbólicas marcadas no seu Ascendente. Se o seu nascimento foi atormentado, doloroso, sangrento, perigoso, provavelmente você tem Ascendente em Áries ou Escorpião, ou tem Marte no Ascendente, ou Marte aspectando o Ascendente por oposição ou quadratura. Se demorou para nascer, provavelmente tem Capricórnio ou Aquário, Saturno no Ascendente ou maus aspectos de Saturno. Eu tenho Saturno na I e deveria ter nascido de um parto normal, pela manhã, mas "não queria sair", como a minha mãe costuma dizer, e só vim nascer à noite, de uma cesárea.

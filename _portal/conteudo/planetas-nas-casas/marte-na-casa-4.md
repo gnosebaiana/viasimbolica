@@ -1,5 +1,7 @@
-fonte: Leitura provisória pelo método (natureza, modo, condição), a partir dos verbetes e do livro.
+fonte: Comunidade LiterAstro (Telegram), 04/08/2026; o restante, leitura provisória pelo método.
 ---
+Marte na Casa IV (ou o planeta, ou os seus signos) pode significar violência (Marte) no contexto familiar (Casa IV), mas esse elemento de violência costuma ser vivenciado na sua faceta positiva sempre que Marte está bem dignificado (por exemplo, domiciliado). É o pai de quem se diz que "ninguém lhe faltava ao respeito": tem os aspectos positivos, bons de Áries (primeiro signo da primavera, portanto significando alegria, energia, jovialidade), mas sem a parte brutal, violenta, selvagem.
+
 Com **Marte na Casa IV**, a força desce às raízes. A Casa IV é a família, o pai, a casa natal, a terra: você tende a viver o lar com intensidade, às vezes com conflito, e a ter energia para construir, reformar, defender a casa.
 
 A relação com o pai pode ter algo de combate. A força posta nas raízes pode abrir a terra para plantar ou para cavar trincheira. O que se faz com ela no lar é decisão de cada dia.

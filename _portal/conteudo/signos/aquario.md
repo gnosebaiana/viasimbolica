@@ -28,3 +28,7 @@ Mas o símbolo do signo é um homem derramando água num rio — em francês, ve
 **[Mercúrio em Aquário](enciclopedia/planetas-nos-signos/mercurio-em-aquario/)** está bem — Mercúrio, símbolo da razão humana, está bem nos três signos de ar: Gêmeos (o melhor dos três), Libra e Aquário. Os astrólogos modernos dizem que Mercúrio se exalta em Aquário; não é para tanto, mas é mesmo um bom Mercúrio: dá uma orientação natural para o fluxo das ideias, para o fio condutor da história e da circunstância — e o próprio desejo de extravasar o Eu é uma emancipação da inteligência, uma libertação dos seus entraves.
 
 E **[Saturno em Aquário na casa 2](enciclopedia/planetas-nos-signos/saturno-em-aquario/)** mostra o regente aplicado à matéria: ganhos lentos e constantes, probidade ao lidar com dinheiro, boa capacidade de planejar a própria vida material.
+
+## A cultura que dilata
+
+Saturno rege as estruturas e as coisas duráveis, e portanto aquilo que passa de geração em geração. Aquário é a cultura geracional, enquanto **[Capricórnio](enciclopedia/signos/capricornio/)** é a própria estrutura social, e a sua alma é "dilatada" pela cultura, no sentido de que, quanto mais culto você se torna, menos preso na sua individualidade e mais humano você se torna (no sentido de subir na escala individualidade, masculinidade ou feminilidade, humanidade). Então a própria cultura e o arranjo social já são notas dessa "comunidade que dilata o outro no seu ser".
