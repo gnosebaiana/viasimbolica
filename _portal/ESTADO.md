@@ -172,6 +172,45 @@ Ele faz a curadoria depois. Meta: os 204 verbetes, em várias sessões; os 36 de
   - fundamentos/cosmos, "O piano sem a orquestra": digressão com lista de intérpretes de Rachmaninoff, gosto pessoal
   - fundamentos/simbolo, "O quadro aponta para o artista": fala pessoal ('sou um homem do quotidiano'), tom de texto de rede
 
+## Revisão do texto, os 13 lotes (21/12/2026)
+
+Todo o conteúdo do portal passou por revisão de texto em 13 lotes, pelas regras da voz (cortar rastro de aula, vida pessoal, polêmica, repetição interna; "sempre" vira "tende a"; corrigir fato, nunca doutrina; não acrescentar). 307 arquivos, de 333.932 para 314.056 palavras. Cabeçalhos e partes intactos (conferido por script); links ok; nenhum [CONFERIR] nem nota de trabalho no HTML (saiu uma "Nota para a costura" que tinha vazado em Delineação).
+
+Seções apagadas inteiras: "O Sol que não cessa" (Sol), "A órbita de um sol" (Lua), "A mulher como ilusão" (Casa VII), "O sexo e a Casa V", "A casa IX e a casa III", "Duas aplicações práticas" (Sagitário), "O melancólico e o fleumático" (Temperamento), "É olho" (Fundamentos, leitura). Saturno na Casa I ficou sem corpo (era carta pessoal) e aparece "em preparo".
+
+Correções de fato: Prometeu titã; Júlio César não foi imperador; Aquiles não morre na Ilíada; mártir vem de "testemunha"; Cristo nasce junto do solstício; mês lunar ~29,5 dias; Saturno em Gêmeos 2001–2003; Vênus até 47°; Le Senne filósofo; Ortega, Estudos sobre o Amor; Frankl (visto dos EUA); Ronnie Coleman ~360 kg; "Todas as cartas de amor são ridículas" é de Álvaro de Campos; resumos de nodos, planetas modernos, peregrino (cinco dignidades) e psicologia da responsabilidade.
+
+### Decisões do Guiga (pendentes)
+
+1. Pessoas vivas: Tallis Gomes (Áries), BRTT (Câncer), Nicole Kidman (Escorpião), Ícaro de Carvalho (Aquário, glossário, 6 cruzamentos), Ítalo Marsili (Casa XII, Ascendente, glossário, 2 cruzamentos). Ficam, saem ou viram exemplo sem nome?
+2. Hitler como exemplo (Angular, Delineação, Dominante, 5 planetas nas casas, 4 planetas nos signos); Goebbels; Hitler Speaks (autenticidade contestada) em Sol em Touro.
+3. Tom sobre mulheres que ficou: Touro, Áries, Libra (esposa que se anula), Escorpião, Sagitário, Analogia ("cachorra"), Sentidos externos, Sol na XI, Vênus em Áries ("Maria-macho"), Vênus em Sagitário (terras aradas), juízos de gênero nos verbetes de planeta.
+4. Exemplos que podem ser mapas reais (dele, de alunos ou clientes): dois mapas de Temperamento; "A parceira que não lê"; Marte em Câncer na X (Artes); "sou um educador", "meu filho", caneta do pai (Casas X, VI, IV); tia com câncer (Saturno); Cúspide; Significador; Ascendente em Escorpião (Fundamentos, leitura); Vênus na X.
+5. Saturno: uniformizar "cerca de 29 anos e meio" / "cerca de 27 dias" (o verbete de Saturno ainda tem as duas versões).
+6. Saturno na Casa I: reescrever sem o mapa pessoal ou deixar em preparo.
+7. Doutrina que se contradiz (só a fonte resolve):
+   - quem distingue uma coisa da outra: Lua/senso comum ou intelecto; Mercúrio "não julga" contra o livro;
+   - memória e imaginação: Lua ou Vênus (o livro diz que não são de Vênus);
+   - Júpiter/Saturno agente e paciente invertidos em Saturno, Significador, Peixes;
+   - Sol como intelecto (Cosmos, Qualidade sensível, Vontade);
+   - estimativa contra cogitativa (Psicologia, Cogitativa);
+   - natural no Ascendente ou no Sol (Ascendente, Sol);
+   - Mercúrio sanguíneo ou melancólico; "tudo o que é frio é de mulher, exceto Mercúrio";
+   - emotividade de Le Senne contra as qualidades (Caracterologia, Emotividade);
+   - melancólico triste ou não (Temperamento);
+   - Saturno na IX bom ou fanático; oposição "desgraça" ou contrapeso; horária em tom de certeza;
+   - Libra: terra ou ar como palavra; "sétimo dia, domingo";
+   - Capricórnio e a cabra que sobe; Câncer "período mais quente"; Gêmeos e Virgem "piores para Júpiter";
+   - rankings "o pior Marte", "a pior Vênus";
+   - Sistema de casas: "sempre Placidus" e signo inteiro como vaidade; termos de Lilly em Senhor da natividade;
+   - Algol "provável que morra assassinado" (Estrelas fixas).
+8. Fatos a conferir: Poderoso Chefão (Leão, Marte); máfia "medieval"; crânio em Câncer; Ascendente de Tolstói; Leonard Cohen Saturno na II; Napoleão 20h; Lilly "astrólogo das festas"; Ares "não escolhe lado"; Dolly "nunca diz vou embora"; Mercúrio visível "45 minutos"; Platão/Galeno e o cérebro; direito romano acusatório; Freud fazia astrologia; Kyrie "harmônico"; "casas coléricas".
+9. Repetições entre arquivos: angular/cadente ("O tempo e a distância" idêntica); Aquário igual nas Casas V e XI; marte-em-leao e venus-em-leao com parágrafo igual; teatro duas vezes em leitura; Mercúrio e Vênus repetindo amostras do livro.
+10. Provisórios fracos demais para ir ao ar: 23 planetas nos signos e 22 planetas nas casas (lista nos relatórios).
+11. Títulos que não descrevem mais a seção: "A playlist da academia" (Artes), "A brasa, a passagem e a nota no bolso" (Liberdade); seções fracas: "Os dois botões" (Casa IV), "O garçom e a cadeira" e "Um bicho meio cruel" (Casa III), "O mínimo" e o ensaio da autoestima (Casa I), "Esquecido, não destruído" (símbolo).
+
+Os relatórios completos, arquivo por arquivo, ficaram fora do repositório (citam o texto pessoal que saiu).
+
 ## A fazer (lista completa, 19/12)
 Decisões do Guiga:
 - Rever os textos provisórios (36 de base, 168 cruzamentos, biografias, introduções, Tetrabiblos I, 1) e fazer a curadoria.

@@ -2,7 +2,7 @@ fonte: LiterAstro, Mapa Biográfico I, Liev Tolstói (09/07/2025); o texto anter
 ---
 Com a **Lua em Virgem**, você recebe o mundo separando. Virgem é o signo mutável da Terra, o fim do verão, o tempo da ceifa, de contar e guardar o que se produziu: a impressão passa pela medida. Você tende a perceber o detalhe, o que está fora do lugar, o que falta para a coisa ficar certa, e o seu bem-estar depende de alguma ordem à volta.
 
-Sob **Mercúrio**, a sensibilidade fica próxima do juízo: sentir e examinar vêm juntos. Daí a utilidade e o cuidado com o corpo e com o trabalho; daí também a inquietação de quem nunca acha a coisa pronta. A medida serve à vida quando você sabe a hora de dar a ceifa por terminada.
+Sob **Mercúrio**, a sensibilidade fica próxima do juízo: sentir e examinar vêm juntos. Daí a utilidade e o cuidado com o corpo e com o trabalho; daí também a inquietação de quem nunca acha a coisa pronta.
 
 A Lua e Vênus são, de algum modo, algo em você passivamente úmido. Úmido significa sem consistência: você sem consistência, sendo moldado por alguma coisa, seja uma experiência (a Lua), seja um desejo (Vênus). Em Virgem, isso tem uma conotação que não é muito boa, porque tanto a ação lunar quanto a venusina têm um caráter de esperar que uma coisa seja boa. A Lua em Virgem denota a limitação da vida onírica: por exemplo, o problema com a fé, que vai permear a vida do Tolstói e a vida do Lióvin.
 

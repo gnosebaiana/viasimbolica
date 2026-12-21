@@ -7,7 +7,7 @@ fonte: Livro A Psicologia das 12 Casas, Cap. IV; MPA 1, Aula V
 
 A mutabilidade é a daquele cuja ação, cujo poder, está sempre se alterando e se transmutando em outra coisa. No fogo, é **Sagitário**: a ideia da ação transformadora, por assim dizer.
 
-Depois você tem o signo mutável da terra, que é **Virgem**. Ou seja, um ímpeto direcionado à matéria e que está sempre mudando a matéria, alterando a matéria. É um aperfeiçoamento da mesma coisa. Você tem um dado material que está sempre mudando, e mudando, e mudando: construiu uma coisa e depois a aperfeiçoa, e aperfeiçoa, e aperfeiçoa. É Virgem.
+Depois você tem o signo mutável da terra, que é **Virgem**. Ou seja, um ímpeto direcionado à matéria e que está sempre mudando a matéria, alterando a matéria. É um aperfeiçoamento da mesma coisa. Você tem um dado material que está sempre mudando: construiu uma coisa e depois a aperfeiçoa. É Virgem.
 
 Depois você tem a mutabilidade do ar, que é **Gêmeos**: a ideia de estar sempre aprendendo uma coisa nova, sempre mudando de ideia, sempre mudando a imagem com que se está tendo contato, sempre mudando o seu discurso. Daí, por exemplo, a associação de Gêmeos com o mentiroso.
 

@@ -17,7 +17,7 @@ Gêmeos é o último mês da primavera no hemisfério norte. A planta que irromp
 
 ### A borboleta
 
-O final da primavera é a multiplicação das folhas nas árvores, o espalhamento da primavera pelo ar. Em Áries, há o derretimento do gelo do inverno; em Touro, a fixação de todo aquele trabalho; em Gêmeos, esse espalhamento, que acontece também pela polinização: agora que as flores já brotaram, os pássaros levam o pólen das flores pelo ar. A imagem do pássaro indo de flor em flor, e das flores múltiplas, coloridas, remete a uma curiosidade e a uma liberdade, porque o ar penetra todos os lugares. Na vida humana, o nascimento é simbolizado por Áries; os gostos (começar a mamar, gostar de uma papinha ou de outra) são Touro; começar a falar, descobrir as coisas e os nomes das coisas, é o terceiro período da vida, simbolizado por Gêmeos, que rege os braços, a etapa em que a criança começa a pegar as coisas e a aprender a falar. Gêmeos é o signo da comparação: o ar tem relação com o intelecto, com a apreensão da realidade pela capacidade de aprender uma coisa comparando-a com outra, descobrindo o mundo como uma borboleta, que vai pousando sobre uma coisa e outra e coletando informações.
+O final da primavera é a multiplicação das folhas nas árvores, o espalhamento da primavera pelo ar. A imagem do pássaro indo de flor em flor, e das flores múltiplas, coloridas, remete a uma curiosidade e a uma liberdade, porque o ar penetra todos os lugares. Gêmeos é o signo da comparação: o ar tem relação com o intelecto, com a apreensão da realidade pela capacidade de aprender uma coisa comparando-a com outra, descobrindo o mundo como uma borboleta, que vai pousando sobre uma coisa e outra e coletando informações.
 
 ## Os regentes
 
@@ -25,9 +25,9 @@ O final da primavera é a multiplicação das folhas nas árvores, o espalhament
 
 **[Mercúrio em Gêmeos](enciclopedia/planetas-nos-signos/mercurio-em-gemeos/)** é uma das melhores posições possíveis para Mercúrio, que é o símbolo da razão humana, da capacidade de construir os processos pelos quais se chega ao conhecimento. Aqui essa capacidade está muito bem dignificada: a atenção e a inteligência movem-se pelos objetos com rapidez e curiosidade, num jogo de coleção de figurinhas. Um bom símbolo para a posição é o advogado, que precisa olhar a mesma situação por muitos prismas, analisar ângulos, buscar detalhes, interpelar acusações, achar brechas: a extrema mobilidade e vivacidade da inteligência, o talento de dizer todas as coisas, a fala e a escrita bem desenvolvidas.
 
-Já o **[Sol em Gêmeos na casa 7](enciclopedia/planetas-nos-signos/sol-em-gemeos/)** pede que se desenvolva a linguagem no mais alto grau e que se a ponha a serviço de um arranjo social, de uma parceria ou de parcerias em que se está sempre numa altercação bilateral: ora compreende-se, ora é-se compreendido; ora influencia-se, ora é-se influenciado. É dominar a dança da vida social pelo domínio da palavra — dizer a coisa certa, na hora certa, à pessoa certa, incorporando, para cada um, a persona adequada ao trato.
+Já o **[Sol em Gêmeos na Casa VII](enciclopedia/planetas-nos-signos/sol-em-gemeos/)** pede que se desenvolva a linguagem no mais alto grau e que se a ponha a serviço de um arranjo social, de uma parceria ou de parcerias em que se está sempre numa altercação bilateral: ora compreende-se, ora é-se compreendido; ora influencia-se, ora é-se influenciado. É dominar a dança da vida social pelo domínio da palavra — dizer a coisa certa, na hora certa, à pessoa certa, incorporando, para cada um, a persona adequada ao trato.
 
-E a **[casa 4 em Gêmeos](enciclopedia/casas/casa-4/)** dá um ambiente familiar móbil, instável, com possíveis muitas mudanças ao longo da vida: uma vida familiar baseada no diálogo, na troca, na fala — as ideias vindas da família, e uma forte ligação entre a casa natal e a educação básica.
+E a **[Casa IV em Gêmeos](enciclopedia/casas/casa-4/)** dá um ambiente familiar móbil, instável, com muitas mudanças possíveis ao longo da vida: uma vida familiar baseada no diálogo, na troca, na fala — as ideias vindas da família, e uma forte ligação entre a casa natal e a educação básica.
 
 ## O tipo
 

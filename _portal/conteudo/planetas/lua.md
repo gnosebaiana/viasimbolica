@@ -18,7 +18,7 @@ Imagine alguém que estudou anos para um concurso e, no dia do resultado, empres
 
 ### As emoções
 
-Você já percebeu que as emoções não estão dentro de nós — nós é que estamos dentro delas? Em certo sentido elas estão em nós, porque nós as sentimos; mas estar emocionado é estar dentro da emoção — tanto que, vendo um amigo sofrer, dizemos: “relaxa, você vai sair dessa”. Ter a [Lua em Capricórnio](enciclopedia/planetas-nos-signos/lua-em-capricornio/) é estar sempre fora e acima das emoções.
+Você já percebeu que as emoções não estão dentro de nós — nós é que estamos dentro delas? Em certo sentido elas estão em nós, porque nós as sentimos; mas estar emocionado é estar dentro da emoção — tanto que, vendo um amigo sofrer, dizemos: “relaxa, você vai sair dessa”. Quem tem a [Lua em Capricórnio](enciclopedia/planetas-nos-signos/lua-em-capricornio/) tende a estar fora e acima das emoções.
 
 ### Duas imobilidades
 
@@ -28,7 +28,7 @@ A imobilidade lunar é a imobilidade do preguiçoso (o sujeito que quer ficar pa
 
 ### A preguiça e a fé
 
-A preguiça é um pecado capital, a atrofia de uma parte da alma. A preguiça é a indolência, é a imobilidade de quem se deixa ao deus-dará. E a preguiça é um pecado de natureza lunar (é o contrário da fé, que é esta mesma imobilidade, mas que se abandona nas mãos de Deus, e não do mero acaso). A Lua é um astro mole e informe, que não tem uma forma fixa, mas cuja forma é definida na medida em que reflete a luz solar. Ter fé é isso: é aceitar que não é você quem se move, mas que é Deus quem te move, e que você não tem uma substância individual independente, mas que só "aparece" na medida em que Ele, o Sol, te dá o seu Ser. O preguiçoso é o bicho que também não se move, que não faz nada, mas não faz isso porque aceita que não pode agir sobre tudo: faz porque fica triste diante do vislumbre do esforço que vai ter de fazer para alcançar um determinado fim. Então fica parado e vive na base do "o que for, será".
+A preguiça é um pecado capital, a atrofia de uma parte da alma. A preguiça é a indolência, é a imobilidade de quem se deixa ao deus-dará. E a preguiça é um pecado de natureza lunar (é o contrário da fé, que é esta mesma imobilidade, mas que se abandona nas mãos de Deus, e não do mero acaso). A Lua é um astro mole e informe, que não tem uma forma fixa, mas cuja forma é definida na medida em que reflete a luz solar. Ter fé é isso: é aceitar que não é você quem se move, mas que é Deus quem o move, e que você não tem uma substância individual independente, mas que só "aparece" na medida em que Ele, o Sol, lhe dá o seu Ser. O preguiçoso é o bicho que também não se move, que não faz nada, mas não faz isso porque aceita que não pode agir sobre tudo: faz porque fica triste diante do vislumbre do esforço que vai ter de fazer para alcançar um determinado fim. Então fica parado e vive na base do "o que for, será".
 
 O problema é que se conclui daí que todo canceriano ou pisciano é preguiçoso. A preguiça é uma manifestação degenerada da qualidade lunar, canceriana, como o orgulho é a manifestação degenerada do aspecto solar, leonino. Mas não é normal que cancerianos sejam preguiçosos e leoninos orgulhosos. O homem que é leonino e é orgulhoso não é orgulhoso porque é leonino, mas apesar de ser leonino. É uma proeza, mesmo. É como se todo mundo precisasse de muletas para andar, mas, para você, Ele tivesse dado duas pernas funcionais; aí você as joga no chão e decide que não vai andar.
 
@@ -48,25 +48,15 @@ A Lua vai sempre significar o princípio de gestação, de nutrição e de cresc
 
 Como funciona a Lua, a sensibilidade? Pense que o corpo do ser humano é como uma garrafa d'água. Todas as vezes que você tem uma experiência, todas as vezes que se depara com alguma coisa, você é afetado (afeto vem de afetar) pela coisa que está fora de você; e essa experiência balança, e a água que está dentro de você balança. Essa água é a sua sensibilidade, a sua alma. Quando você ouve uma música, quando vê um ente querido, quando faz algo de que gosta muito, sente que, dentro de você, foi movido na direção de alguma coisa: fica balançado com aquilo que aconteceu e se envolve com aquilo. É como se você não conseguisse se diferenciar da coisa que está vivendo.
 
-E nas esferas planetárias o céu da Lua é o mais baixo, o mais próximo da Terra, isto é, do corpo; o de **Saturno** é o mais longe dela.
-
 ### O galho e o tronco
 
-A Lua é, em primeiro lugar, o satélite de um satélite: gira em torno da Terra, e a Terra gira em torno do Sol. A Lua tem uma vocação para ser uma coisa que não se basta em si mesma, mas que precisa de algo de fora que a complete, algo de fora que a preencha. Eu gosto sempre de pensar naquela imagem do galho. Você tem um tronco, e o tronco é o que está sustentando tudo; e tem um galho, que precisa do tronco. A Lua tem esse significado de satélite: é o galho que, sem o tronco, não é nada, não tem uma identidade por si mesmo. E, do mesmo modo, isso vai acontecer em relação à pessoa de **Câncer**. A pessoa de Câncer tende a funcionar nessa dinâmica de dependência: de estar sempre na periferia de um sistema de que outra pessoa é o centro.
+A Lua tem uma vocação para ser uma coisa que não se basta em si mesma, mas que precisa de algo de fora que a complete, algo de fora que a preencha. Eu gosto sempre de pensar naquela imagem do galho. Você tem um tronco, e o tronco é o que está sustentando tudo; e tem um galho, que precisa do tronco. A Lua tem esse significado de satélite: é o galho que, sem o tronco, não é nada, não tem uma identidade por si mesmo. E, do mesmo modo, isso vai acontecer em relação à pessoa de **Câncer**. A pessoa de Câncer tende a funcionar nessa dinâmica de dependência: de estar sempre na periferia de um sistema de que outra pessoa é o centro.
 
 A Lua sempre vai trazer uma outra coisa. A Lua não existe em si mesma: sempre existe em função de outra coisa. Para sustentar ou para ser sustentada; para proteger ou para ser protegida. Por isso a Lua é como a mulher enquanto consorte do homem, a mulher enquanto par de alguém, a mulher enquanto mãe, a mulher enquanto esposa. Mas a mulher enquanto mulher, a mulher quando não é nada disso, nem mãe, nem esposa, nem irmã, nem tia, nem avó, é **Vênus**.
 
 ### Estar azul
 
-Parece que o sentimento não está dentro de nós, mas que nós é que estamos dentro do sentimento. Em inglês existe aquela expressão "I'm blue", "estou azul". É como se a tristeza modulasse tudo e fizesse com que tudo perdesse a cor, ficasse cinza, azulado. Tudo isso é do domínio da **Lua** e do senso comum: o modo como eu, subjetivamente, percebo a coisa que está na minha frente. A Lua é o astro mais próximo da Terra e se relaciona com a parte mais material das coisas. É ela quem reflete sobre as informações que os meus sentidos externos recebem.
-
-### A órbita de um sol
-
-O que é a minha fé, pensando no senso comum e na Lua? A minha fé é a minha capacidade de, como a Lua, me permitir ser só a órbita de um sol que é Cristo. Se Cristo quer que eu seja como a lua cheia, que eu brilhe na noite, vou lá e faço o que Ele está pedindo. Mas, se Cristo me chamar para perto d'Ele e me chamar para ser uma pessoa que não tem nenhum poder de agência, que fica apagada na noite como a lua nova, vou ser como Ele está fazendo. Se Cristo quer me levantar como a lua cheia, vou permitir que Ele me levante. E, se Cristo quer me derrubar, quer me esvaziar como na lua minguante, vou ter fé de que Cristo vai fazer o que quer que seja.
-
-O que é a fé? A fé é uma inação diante de uma situação, não por indolência, não por preguiça, mas porque você sabe que existe um componente da realidade que pertence a Deus. Deus quis. Por que eu lancei e não vendi? Eu trabalhei, fiz tudo o que podia fazer, mas Deus, por algum motivo, frustrou os meus planos.
-
-Existe um tipo de gente que, diante da obrigação que surge (você tem um filho, tem uma obrigação, precisa se sustentar, precisa ganhar dinheiro), se mantém indolente na situação e não age, por uma tristeza em relação ao objetivo que tem de concluir. É como se Cristo chamasse você para fazer alguma coisa, e você dissesse: vai dar trabalho, vou ver o que acontece. Isso é o preguiçoso. A parte boa disso é uma capacidade de você se entregar, e ser como a Lua, e se permitir diminuir quando tem de ser diminuído.
+Em inglês existe aquela expressão "I'm blue", "estou azul". É como se a tristeza modulasse tudo e fizesse com que tudo perdesse a cor, ficasse cinza, azulado. Tudo isso é do domínio da **Lua** e do senso comum. É ela quem reflete sobre as informações que os meus sentidos externos recebem.
 
 ## No céu
 
@@ -78,15 +68,15 @@ Daí vem a inconstância lunar. A mobilidade da Lua não é a de Mercúrio, que 
 
 ### A esfera mais próxima
 
-Na imagem da cosmologia antiga, a Terra está ao centro — nós, o nosso corpo —, e a esfera mais próxima é a lunar: a Lua é o planeta mais próximo da Terra. As coisas são, em suma, duas: o mundo físico (a Terra) e as impressões imediatas que temos dele (a Lua).
+Na imagem da cosmologia antiga, a Terra está ao centro — nós, o nosso corpo —, e a esfera mais próxima é a lunar. As coisas são, em suma, duas: o mundo físico (a Terra) e as impressões imediatas que temos dele (a Lua).
 
 ### A Lua nova, a crescente e a cheia
 
-O que é a Lua nova? Por que a Lua nova some do céu? Porque, quando está na eclíptica, ela está tão próxima do **Sol**, está conjunta ao Sol; e, quando está próxima do Sol, não é visível no céu para nós. No período em que estaria visível, ela está conjunta ao Sol, e não conseguimos vê-la. É por isso que se fala em combustão. O que é a combustão? É um planeta que está muito próximo do Sol, tão próximo que fica invisível para nós. É como se aquilo que o planeta representa no seu mapa fosse invisível: está apagado na sua vida.
+O que é a Lua nova? Por que a Lua nova some do céu? Porque, na eclíptica, ela está tão próxima do **Sol**, conjunta a ele, que não é visível no céu para nós. É por isso que se fala em combustão. O que é a combustão? É um planeta que está muito próximo do Sol, tão próximo que fica invisível para nós. É como se aquilo que o planeta representa no seu mapa fosse invisível: está apagado na sua vida.
 
-E o que acontece com a Lua? Quanto mais o tempo passa, mais ela anda. Passou um dia, ela andou um pouquinho; passou outro dia, andou mais um pouquinho. A partir desse momento, sempre que o Sol se puser, você já vai ver a Lua crescente, aquele filetezinho de Lua: a Lua começa a se afastar do Sol. No dia seguinte, está um pouco mais afastada; depois, um pouco mais; depois, um pouco mais. Ela vai enchendo para você. Você tem um astro que emite luz, e a Lua vai se afastando dele; conforme se afasta do Sol, vai se evidenciando no céu.
+E o que acontece com a Lua? Quanto mais o tempo passa, mais ela anda. Passou um dia, ela andou um pouquinho; passou outro dia, andou mais um pouquinho. A partir desse momento, sempre que o Sol se puser, você já vai ver a Lua crescente, aquele filetezinho de Lua: a Lua começa a se afastar do Sol. No dia seguinte, está um pouco mais afastada; depois, um pouco mais. Ela vai enchendo para você. Você tem um astro que emite luz, e a Lua vai se afastando dele; conforme se afasta do Sol, vai se evidenciando no céu.
 
-Até que chega à Lua cheia. O que é a Lua cheia? É a Lua oposta ao Sol. Quando há uma oposição entre a Lua e o Sol, a Lua fica cheia para nós: fica perfeitamente visível no céu. E, quando chega a esse pico de luz, volta de novo a se ocultar, volta a se aproximar do Sol; e, quando volta a se aproximar, a sua luz volta a se apagar. Esse movimento de sístole e diástole, de expansão e retração, também se repete no ciclo lunar. Ela está nova, crescente, cheia, minguante. Nova, crescente, cheia, minguante.
+Até que chega à Lua cheia. O que é a Lua cheia? É a Lua oposta ao Sol. Quando há uma oposição entre a Lua e o Sol, a Lua fica cheia para nós: fica perfeitamente visível no céu. E, quando chega a esse pico de luz, volta de novo a se ocultar, volta a se aproximar do Sol; e, quando volta a se aproximar, a sua luz volta a se apagar. Esse movimento de sístole e diástole, de expansão e retração, também se repete no ciclo lunar. Ela está nova, crescente, cheia, minguante.
 
 Os estágios da Lua obedecem à mesma coisa que as estações. A Lua crescente é sanguínea: é quente e úmida. A Lua cheia é colérica: quente e seca. A Lua minguante é melancólica: fria e seca. E a Lua nova é fleumática: fria e úmida. Isso é muito importante, porque, na hora de calcular o temperamento, é preciso saber a estação do Sol e a fase da Lua.
 
@@ -104,7 +94,7 @@ Ou pense no simbolismo da cocção, de quando vamos cozinhar. Se temos uma coisa
 
 ### O sereno
 
-Por que o **Sol** e a Lua são os planetas mais importantes? Porque são os mais visíveis, porque são os maiores, e porque governam as duas horas do dia, a noite e o dia: o Sol governa o dia, a Lua governa a noite. O Sol traz o calor, enquanto a Lua traz a umidade. Percebemos que, quando anoitece, a coisa fica úmida. Não sei como falam no seu estado, mas na Bahia é muito comum que os velhos, quando anoitece, digam: olha, menino, sai da rua, porque você vai pegar sereno; sai do sereno. O sereno é justamente essa umidade que pode nos gripar, que pode nos adoecer. E também conhecemos o orvalho: o orvalho é aquela aguinha que fica nas plantas ao amanhecer. Então a noite é úmida.
+Por que o **Sol** e a Lua são os planetas mais importantes? Porque são os mais visíveis, porque são os maiores, e porque governam as duas horas do dia, a noite e o dia: o Sol governa o dia, a Lua governa a noite. O Sol traz o calor, enquanto a Lua traz a umidade. Percebemos que, quando anoitece, a coisa fica úmida. É muito comum que os velhos, quando anoitece, digam: olha, menino, sai da rua, porque você vai pegar sereno; sai do sereno. O sereno é justamente essa umidade que pode nos gripar, que pode nos adoecer. E também conhecemos o orvalho: o orvalho é aquela aguinha que fica nas plantas ao amanhecer. Então a noite é úmida.
 
 E o que acontece quando o dia chega? O Sol esquenta aquilo que a noite umedeceu, e vai secando conforme esquenta. Outra nota muito evidente é o fato de que de dia somos ativos e de noite nos recolhemos. A atividade acontece durante o dia, e durante a noite nos colocamos no repouso. Isso se dá em decorrência do fato de que, durante o dia, a luz permite que nos movimentemos com liberdade, enquanto a escuridão vai diminuindo o nosso espaço vivencial.
 
@@ -118,7 +108,7 @@ No seu mapa, a Lua mostra como as coisas chegam até você. A Lua em Áries rece
 
 ### A falta e o excesso da Lua
 
-Cada força pode faltar ou exceder. No domínio da **Lua**, ou do senso comum, quando falta, o sujeito é insensível: aquela pessoa meio atônita, catatônica, que não percebe as coisas muito bem, que não ouve, que não viu o que está passando na frente dela. O excesso da Lua seria uma hiperimpressionabilidade: uma pessoa que recebe tudo com muita força, com muita violência, que se assusta com tudo, que se empolga com tudo, que se deixa levar por toda impressão.
+Cada força pode faltar ou exceder. No domínio da **Lua**, ou do senso comum, quando falta, o sujeito é insensível: aquela pessoa meio atônita, que não percebe as coisas muito bem, que não ouve, que não viu o que está passando na frente dela. O excesso da Lua seria uma hiperimpressionabilidade: uma pessoa que recebe tudo com muita força, com muita violência, que se assusta com tudo, que se empolga com tudo, que se deixa levar por toda impressão.
 
 ## As imagens
 
@@ -148,7 +138,7 @@ A própria vida familiar só é possível se houver uma casca que proteja a cois
 
 Imagine a Lua. O que é a Lua? A Lua é como uma mãe. Uma mãe é aquela mulher que ficou por nove meses frágil, que precisou viver por outra pessoa, que estava sendo gerada dentro de si mesma, e que se percebeu frágil, inconstante, instável. E percebeu: eu preciso de alguém estável, que seja fora de mim, que me ponha num lugar estável e protegido, que tenha uma fortaleza em torno de mim, senão eu não vou conseguir lidar com isto. Hoje estou chorando, amanhã quero comer melancia com mostarda, amanhã estou sentindo uma dor muito forte, depois estou muito pensativa sobre a vida, depois quero muito namorar com o meu marido. A coisa muda muito frequentemente. Se eu não estiver dentro de um lugar onde estou protegida, sou muito facilmente assaltada, muito facilmente agredida, estou exposta ao risco. Então a mãe precisa estar num ambiente quente, envolvente, harmônico, livre de conflitos, e isso tudo é simbolizado por **Câncer**.
 
-Quando a Lua está em Câncer, a mãe está dentro da sua casa confortável, com o seu bebezinho, cuidando do seu bebezinho. A Lua em Câncer está no seu domicílio. O que é domicílio? É a casa do planeta, é onde ele mora; ali ele governa. No caso da mãe, seria o quê? O berço do bebê dela, o quarto do bebê dela, as coisas do bebê. Ali ela está bem. E onde a mãe está muito, muito infeliz? Em **Capricórnio**: no escritório no qual precisa ficar doze horas por dia longe do bebê. Essa é uma imagem análoga à da Virgem Maria aos pés da cruz, vendo o Cristo crucificado.
+Quando a Lua está em Câncer, a mãe está dentro da sua casa confortável, com o seu bebezinho, cuidando do seu bebezinho. A Lua em Câncer está no seu domicílio. O que é domicílio? É a casa do planeta, é onde ele mora; ali ele governa. No caso da mãe, seria o quê? O berço do bebê dela, o quarto do bebê dela, as coisas do bebê. Ali ela está bem. E onde a mãe está muito infeliz? Em **Capricórnio**: no escritório no qual precisa ficar doze horas por dia longe do bebê. Essa é uma imagem análoga à da Virgem Maria aos pés da cruz, vendo o Cristo crucificado.
 
 ### A concessionária
 
@@ -178,7 +168,7 @@ A Lua tem referência com o fato de que, nas esferas planetárias, ela é a mais
 
 No domínio da literatura, por exemplo, esses vão ser os escritores que escrevem desde a sua intimidade mais básica, por assim dizer: os poetas, que escrevem desde o eu lírico. Notamos que os romancistas têm um caráter de despersonalização muito grande. O que é a despersonalização? É uma distância do narrador em relação à história, em relação ao que está acontecendo, ao que está sendo posto ali. Enquanto no poeta, quando vemos uma poesia, temos acesso a um domínio muito íntimo de quem está produzindo. Isso se dá justamente por esse caráter da lunaridade. Quer dizer, o lunar vai se relacionar com o peso das coisas, com o gosto das coisas, com o cheiro das coisas.
 
-Quando for lidar com a palavra, vai lidar com a palavra no sentido do som que ela evoca. O poeta vai ser muito sensível à fluidez daquilo que está falando: é a imagem subjetiva que a palavra dele produz. Isso geralmente denota uma pessoa de tipo lunar. Os poetas, por assim dizer, podemos dizer que são de tipo lunar.
+Quando for lidar com a palavra, vai lidar com a palavra no sentido do som que ela evoca. O poeta vai ser muito sensível à fluidez daquilo que está falando: é a imagem subjetiva que a palavra dele produz. Isso geralmente denota uma pessoa de tipo lunar. Os poetas, por assim dizer, são de tipo lunar.
 
 ### O mundo da Lua
 
@@ -192,7 +182,7 @@ As pedras da Lua, o cristal, a pérola, a selenita, a pedra da lua, têm todas o
 
 O leite não pode ficar exposto à luz do dia, porque senão talha. O leite precisa de um cuidado, porque estraga muito facilmente. Essa é a imagem da pureza, da alma pura: se ela for exposta a coisas que são aviltantes, por assim dizer, rapidamente se estraga. Isso poderia ser justamente um símbolo de todas as coisas que são puras.
 
-O leite é nutrição também. Mas pense o leite não em relação a nós, e sim em relação a si mesmo. Se você observar o leite só enquanto propriedade, vai ver que é muito perecível, estraga muito facilmente. É algo que não pode ser exposto ao ambiente externo; é muito facilmente afetável pelas influências externas. Por isso a pessoa lunar vai ter um certo caráter autístico, fechado em si.
+O leite é nutrição também. Mas pense o leite não em relação a nós, e sim em relação a si mesmo. Se você observar o leite só enquanto propriedade, vai ver que é muito perecível, estraga muito facilmente. É algo que não pode ser exposto ao ambiente externo; é muito facilmente afetável pelas influências externas. Por isso a pessoa lunar tende a ter um certo caráter fechado em si.
 
 Daí, nas profissões, as pedagogas, as pediatras, e as que lidam com o público. O público também é regido pela Lua, porque o público é regido pelos sentimentos e pelas emoções, por assim dizer.
 
@@ -204,4 +194,4 @@ Há uma discussão que dá pano para manga: se a memória e a imaginação dever
 
 O Stiva, em *Anna Kariênina*, se relaciona de maneira primária com a própria memória. Quando está tentando lidar com o fato de que a esposa descobriu que ele a traiu, o que diz que tem de fazer? Viver os pormenores do dia, ou seja, esquecer: apagar aquilo da memória.
 
-Se a primaridade é uma marca do lunar, o lunar é um sujeito que está muito sujeito às impressões que tem, no momento em que as tem, mas não tem profundidade. Sente demais as coisas: é emotivo, impressiona-se muito facilmente com as experiências que lhe sucedem. É não ativo, então é moldado pela situação. E é primário: está no aqui e no agora, mas não é muito reflexivo. Daí também a vida de boêmio. O que é a vida do boêmio? É a vida do sujeito que vive tendo as impressões do momento, tomando uma cachacinha, uma cervejinha.
+Se a primaridade é uma marca do lunar, o lunar é um sujeito que está muito sujeito às impressões que tem, no momento em que as tem, mas não tem profundidade. Daí também a vida de boêmio. O que é a vida do boêmio? É a vida do sujeito que vive tendo as impressões do momento, tomando uma cachacinha, uma cervejinha.

@@ -16,7 +16,7 @@ Dois planetas conjuntos agem da mesma maneira. Imagine dois personagens com uma 
 
 ## A conjunção no mapa
 
-Por isso a natureza da conjunção depende dos planetas que se juntam, e da condição de cada um. Se você tem a Lua e Mercúrio conjuntos na Casa X, a sua sentimentalidade e a sua racionalidade vão agir juntas em função do trabalho.
+Por isso a natureza da conjunção depende dos planetas que se juntam, e da condição de cada um. Se você tem a Lua e Mercúrio conjuntos na Casa X, a sua sentimentalidade e a sua racionalidade tendem a agir juntas em função do trabalho.
 
 As duas forças vão juntas. Para onde elas vão, nada disso decide sozinho.
 
