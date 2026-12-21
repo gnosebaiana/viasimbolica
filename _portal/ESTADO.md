@@ -211,6 +211,8 @@ Correções de fato: Prometeu titã; Júlio César não foi imperador; Aquiles n
 
 Os relatórios completos, arquivo por arquivo, ficaram fora do repositório (citam o texto pessoal que saiu).
 
+Respostas do Guiga (21/12): 1 a 4 ficam como estão (pessoas vivas, Hitler, tom sobre mulheres e exemplos que podem ser mapas reais; um dia haverá um lugar próprio para mapas de vivos e mortos). 5: ajustado ao dado canônico em todo o portal (Saturno cerca de 29 anos e meio; Lua pouco mais de 27 dias na eclíptica, 29 dias e meio de fase a fase). Posição das faculdades, por enquanto: Lua, senso comum; Vênus, memória e imaginação; Júpiter, intelecto agente; Saturno, intelecto paciente (alinhados Lua, Saturno, Peixes e Significador). 7: os provisórios fracos ficam no ar, marcados como "Leitura provisória" na fonte, até serem reescritos.
+
 ## A fazer (lista completa, 19/12)
 Decisões do Guiga:
 - Rever os textos provisórios (36 de base, 168 cruzamentos, biografias, introduções, Tetrabiblos I, 1) e fazer a curadoria.

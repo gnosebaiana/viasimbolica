@@ -190,7 +190,7 @@ Daí, nas profissões, as pedagogas, as pediatras, e as que lidam com o público
 
 ### A memória e o boêmio
 
-Há uma discussão que dá pano para manga: se a memória e a imaginação deveriam estar separadas, e quem simboliza a memória e quem simboliza a imaginação. Há quem diga que **Vênus** simboliza as duas, a memória e a imaginação. Mas há muitas pessoas, entre as quais eu, que julgam que a Lua é o símbolo da memória, e que a manipulação desses dados da memória é simbolizada por Vênus.
+Há uma discussão que dá pano para manga: se a memória e a imaginação deveriam estar separadas, e quem simboliza a memória e quem simboliza a imaginação. Há quem julgue que a Lua é o símbolo da memória, e que a manipulação desses dados da memória é simbolizada por Vênus. Aqui fica a outra leitura: **Vênus** simboliza as duas, a memória e a imaginação, e à Lua cabe o **senso comum**, a impressão da coisa presente.
 
 O Stiva, em *Anna Kariênina*, se relaciona de maneira primária com a própria memória. Quando está tentando lidar com o fato de que a esposa descobriu que ele a traiu, o que diz que tem de fazer? Viver os pormenores do dia, ou seja, esquecer: apagar aquilo da memória.
 
