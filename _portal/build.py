@@ -89,6 +89,8 @@ def ativo(origem, secao):
 # ---------------------------------------------------------------- markdown mínimo
 def inline(txt, origem, eu=None):
     t = esc(txt).replace('&quot;', '"').replace('&#x27;', "'")
+    if not PREVIA:
+        t = re.sub(r'\s*\[CONFERIR[^\]]*\]', '', t)
     def negrito(m):
         nome = m.group(1)
         alvo = ALVOS.get(nome)
@@ -112,16 +114,45 @@ def md(corpo, origem, eu=None):
     partes = []
     for bloco in re.split(r'\n\s*\n', corpo.strip()):
         b = bloco.strip()
-        if b.startswith('## '):
+        if b.startswith('### '):
+            titulo = b[4:].strip()
+            partes.append(f'<h3 id="{ancora(titulo)}">{inline(titulo, origem, eu)}</h3>')
+        elif b.startswith('## '):
             titulo = b[3:].strip()
-            ident = re.sub(r'[^a-z0-9]+', '-', titulo.lower().translate(str.maketrans('áàâãéêíóôõúüç', 'aaaaeeiooouuc'))).strip('-')
-            partes.append(f'<h2 id="{ident}">{inline(titulo, origem, eu)}</h2>')
+            partes.append(f'<h2 id="{ancora(titulo)}">{inline(titulo, origem, eu)}</h2>')
         else:
             partes.append(f'<p>{inline(" ".join(b.split()), origem, eu)}</p>')
     return '\n'.join(partes)
 
+def ancora(titulo):
+    return re.sub(r'[^a-z0-9]+', '-', titulo.lower().translate(str.maketrans('áàâãéêíóôõúüç', 'aaaaeeiooouuc'))).strip('-')
+
 def secoes(corpo):
     return [l[3:].strip() for l in corpo.splitlines() if l.startswith('## ')]
+
+def sumario_de(corpo):
+    """Lista "Neste verbete": as partes (##) e, dentro de cada uma, as seções (###)."""
+    arvore = []
+    for l in corpo.splitlines():
+        if l.startswith('## '):
+            arvore.append((l[3:].strip(), []))
+        elif l.startswith('### ') and arvore:
+            arvore[-1][1].append(l[4:].strip())
+    def li(t, filhos):
+        sub = ''.join(f'<li><a href="#{ancora(f)}">{esc(f)}</a></li>' for f in filhos)
+        return f'<li><a href="#{ancora(t)}">{esc(t)}</a>{f"<ul>{sub}</ul>" if sub else ""}</li>'
+    return ''.join(li(t, f) for t, f in arvore)
+
+def layout_com_quadro(artigo, quadro, sumario, chamada, rotulo_sumario='Neste verbete'):
+    """Texto à esquerda; à direita, o quadro, o sumário e a chamada. No celular, o quadro e o sumário vêm antes do texto."""
+    return f'''<div class="caixa verbete com-quadro">
+<article>{artigo}</article>
+<aside>
+<div class="lado-quadro"><p class="rotulo azul">Quadro</p><dl class="quadro">{quadro}</dl></div>
+<details class="lado-sumario" open><summary class="rotulo azul">{rotulo_sumario}</summary><ul class="lista-links sumario">{sumario}</ul></details>
+<div class="lado-chamada">{chamada}</div>
+</aside></div>
+'''
 
 def contar(corpo):
     return len(re.findall(r"[\wÀ-ÿ'-]+", corpo))
@@ -163,6 +194,7 @@ def cabeca(origem, titulo, descricao, ld=None, imagem='assets/portal/compartilha
 <link rel="icon" href="{link(origem, 'assets/portal/favicon.svg')}" type="image/svg+xml">
 {fontes}
 <link rel="stylesheet" href="{css}">
+<script>document.documentElement.classList.add('js')</script>
 {ld_txt}
 </head>
 <body>
@@ -177,14 +209,15 @@ def topo(origem):
     return f'''{faixa}<a class="isca" href="#conteudo">Pular para o conteúdo</a>
 <header class="topo"><div class="caixa">
 <a class="marca" href="{link(origem, '')}" aria-label="Via Simbólica, página inicial"><img src="{link(origem, 'assets/marcas/principal-azul.svg')}" alt="Via Simbólica" width="122" height="74"></a>
-<nav aria-label="Seções do portal">{nav}</nav>
+<button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-portal"><span class="tracos" aria-hidden="true"></span><span>Menu</span></button>
+<nav id="menu-portal" aria-label="Seções do portal">{nav}</nav>
 </div></header>
 <main id="conteudo">
 '''
 
 def rodape(origem):
     itens = [('enciclopedia/', 'Enciclopédia'), ('enciclopedia/planetas/', 'Os sete planetas'), ('enciclopedia/signos/', 'Os doze signos'),
-             ('enciclopedia/casas/', 'As doze casas'), ('enciclopedia/aspectos/', 'Os cinco aspectos'), ('enciclopedia/glossario/', 'Glossário'), ('biblioteca/', 'Biblioteca'), ('biblioteca/autores/', 'Autores'),
+             ('enciclopedia/casas/', 'As doze casas'), ('enciclopedia/aspectos/', 'Os cinco aspectos'), ('enciclopedia/fundamentos/', 'Fundamentos'), ('enciclopedia/glossario/', 'Glossário'), ('biblioteca/', 'Biblioteca'), ('biblioteca/autores/', 'Autores'),
              ('enciclopedia/planetas-nos-signos/', 'Planetas nos signos'), ('enciclopedia/planetas-nas-casas/', 'Planetas nas casas'),
              (CARTAS, 'Correspondências'), ('aulas/', 'Aulas'), ('a-casa/', 'A casa'), ('sobre/', 'Sobre a Via Simbólica'),
              ('busca/', 'Busca'), ('mapa-do-site/', 'Mapa do portal'), ('privacidade/', 'Privacidade')]
@@ -322,15 +355,7 @@ def pagina_verbete(tipo, slug, nome_secao, itens, quadro_fn, chamada):
     passos_html += f'<a href="{link(origem, caminho_verbete(tipo, ant["slug"]))}">← {esc(ant.get("titulo", ant["nome"]))}</a>' if ant else '<span></span>'
     passos_html += f'<a href="{link(origem, caminho_verbete(tipo, seg["slug"]))}">{esc(seg.get("titulo", seg["nome"]))} →</a>' if seg else '<span></span>'
     passos_html += '</nav>'
-    sumario = ''.join(f'<li><a href="#{re.sub(r"[^a-z0-9]+", "-", s.lower().translate(str.maketrans("áàâãéêíóôõúüç", "aaaaeeiooouuc"))).strip("-")}">{esc(s)}</a></li>' for s in secoes(corpo))
-    out += f'''<div class="caixa verbete">
-<article>{md(corpo, origem, (tipo, slug))}{passos_html}</article>
-<aside>
-<div><p class="rotulo azul">Quadro</p><dl class="quadro">{quadro_fn(item, origem)}</dl></div>
-<div><p class="rotulo azul">Neste verbete</p><ul class="lista-links">{sumario}</ul></div>
-{chamada(item, origem)}
-</aside></div>
-'''
+    out += layout_com_quadro(md(corpo, origem, (tipo, slug)) + passos_html, quadro_fn(item, origem), sumario_de(corpo), chamada(item, origem))
     if tipo == 'planetas':
         out += f'<section class="secao branco cruzamentos"><div class="caixa">{grades_do_planeta(origem, item)}</div></section>'
     elif tipo == 'signos':
@@ -538,15 +563,8 @@ def em_preparo(titulo_secao):
     return f'<h2 id="{ident}">{esc(titulo_secao)}</h2>\n<div class="em-preparo">{txt}</div>'
 
 def layout_cruzamento(origem, tipo, slug, corpo_html, secs, quadro_html, chamada_html, passos_html, grades_html):
-    sumario = ''.join(f'<li><a href="#{re.sub(r"[^a-z0-9]+", "-", s.lower().translate(str.maketrans("áàâãéêíóôõúüç", "aaaaeeiooouuc"))).strip("-")}">{esc(s)}</a></li>' for s in secs)
-    return f'''<div class="caixa verbete">
-<article>{corpo_html}{passos_html}</article>
-<aside>
-<div><p class="rotulo azul">Quadro</p><dl class="quadro">{quadro_html}</dl></div>
-<div><p class="rotulo azul">Neste verbete</p><ul class="lista-links">{sumario}</ul></div>
-{chamada_html}
-</aside></div>
-<section class="secao branco cruzamentos"><div class="caixa">{grades_html}</div></section>
+    sumario = ''.join(f'<li><a href="#{ancora(s)}">{esc(s)}</a></li>' for s in secs)
+    return layout_com_quadro(corpo_html + passos_html, quadro_html, sumario, chamada_html) + f'''<section class="secao branco cruzamentos"><div class="caixa">{grades_html}</div></section>
 '''
 
 def pagina_planeta_signo(p, s):
@@ -806,7 +824,6 @@ def pagina_enciclopedia():
     out += capa(origem, 'Enciclopédia', 'As letras do céu',
                 'Sete planetas, doze signos, doze casas, cinco aspectos. Com eles se lê qualquer mapa. Cada verbete explica uma coisa só, do que se vê no céu ao que ela significa na sua vida.',
                 'mulher-lendo')
-    out += secao_texto(origem, texto_indice('enciclopedia'))
     blocos = [
         ('planetas', 'Os sete planetas', '7', 'As forças que movem o homem, da Lua a Saturno, cada uma com o seu verbo.'),
         ('signos', 'Os doze signos', '12', 'As doze maneiras que uma força tem de ser, tiradas das estações do ano.'),
@@ -816,6 +833,7 @@ def pagina_enciclopedia():
     cards = ''.join(f'<a class="cartao" href="{link(origem, f"enciclopedia/{t}/")}"><span class="num">{n}</span><h3>{nome}</h3><p>{txt}</p><span class="mais">Abrir</span></a>' for t, nome, n, txt in blocos)
     out += f'<section class="secao"><div class="caixa"><p class="rotulo azul">Por onde começar</p><h2>Quatro partes</h2><p class="intro">Os planetas são as forças; os signos, o modo de cada uma; as casas, o campo da vida em que ela age; os aspectos, a relação entre elas.</p><div class="grade">{cards}</div></div></section>'
     out += secao_verbos(origem)
+    out += secao_fundamentos(origem)
     cruz = [('enciclopedia/planetas-nos-signos/', 'Planetas nos signos', '84', 'Cada força em cada maneira: a Lua em Áries, Vênus em Touro, Saturno em Libra.'),
             ('enciclopedia/planetas-nas-casas/', 'Planetas nas casas', '84', 'Cada força em cada campo da vida: o Sol na Casa X, Marte na Casa VII.')]
     cards2 = ''.join(f'<a class="cartao" href="{link(origem, d)}"><span class="num">{n}</span><h3>{nome}</h3><p>{txt}</p><span class="mais">Abrir</span></a>' for d, nome, n, txt in cruz)
@@ -843,6 +861,76 @@ def secao_verbos(origem, titulo='Sete forças, sete verbos'):
     return f'''<section class="secao branco"><div class="caixa"><p class="rotulo azul">A escada dos planetas</p><h2>{titulo}</h2>
 <p class="intro">A Lua recebe, Mercúrio liga, Vênus une, o Sol ordena, Marte corta, Júpiter expande, Saturno limita. Quem aprende a escada dos planetas aprende, sem perceber, a ordem das faculdades do homem.</p>
 <div class="verbos">{itens}</div></div></section>'''
+
+# ---------------------------------------------------------------- fundamentos
+def arquivo_fundamento(slug):
+    return os.path.join(AQUI, 'conteudo', 'fundamentos', slug + '.md')
+
+def caminho_fundamento(slug):
+    return f'enciclopedia/fundamentos/{slug}/'
+
+def meta_fundamento(slug):
+    return ler_md(arquivo_fundamento(slug))[0]
+
+def cartoes_fundamentos(origem, atual=None):
+    return ''.join(
+        f'<a class="cartao" href="{link(origem, caminho_fundamento(f))}"{" aria-current=\"page\"" if f == atual else ""}>'
+        f'<span class="num">{k}</span><h3>{esc(meta_fundamento(f)["titulo"])}</h3><p>{esc(meta_fundamento(f)["resumo"])}</p><span class="mais">Ler</span></a>'
+        for k, f in enumerate(D.FUNDAMENTOS, 1))
+
+def secao_fundamentos(origem):
+    return f'''<section class="secao"><div class="caixa"><p class="rotulo azul">Fundamentos</p><h2>Antes dos verbetes</h2>
+<p class="intro">O que é o símbolo, como o céu se liga ao homem e ao ano, como se julga um mapa e o que ele não decide. Os textos de base, em {len(D.FUNDAMENTOS)} partes.</p>
+<div class="grade">{cartoes_fundamentos(origem)}</div></div></section>'''
+
+def pagina_fundamentos():
+    origem = 'enciclopedia/fundamentos/'
+    passos = [('enciclopedia/', 'Enciclopédia'), (origem, 'Fundamentos')]
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', 'name': 'Fundamentos da astrologia tradicional', 'url': DOMINIO + '/' + origem, 'inLanguage': 'pt-BR', 'publisher': EDITORA},
+        ld_trilha(passos)]}
+    out = cabeca(origem, 'Fundamentos da astrologia tradicional · Via Simbólica',
+                 'O símbolo, o homem e o cosmos, o ano e as estações, a leitura do mapa, a liberdade, a psicologia, a fé e as artes: os textos de base da Via Simbólica.', ld) + topo(origem)
+    out += trilha(origem, passos)
+    out += capa(origem, 'Enciclopédia · Fundamentos', 'Antes dos verbetes',
+                'O que é o símbolo, como o céu se liga ao homem e ao ano, como se julga um mapa e o que ele não decide.', 'sibila-eritreia')
+    out += f'<section class="secao"><div class="caixa"><div class="grade">{cartoes_fundamentos(origem)}</div></div></section>'
+    out += inscricao(origem)
+    out += rodape(origem)
+    escrever(origem, out)
+
+def pagina_fundamento(slug):
+    meta, corpo = ler_md(arquivo_fundamento(slug))
+    origem = caminho_fundamento(slug)
+    titulo = meta['titulo']
+    passos = [('enciclopedia/', 'Enciclopédia'), ('enciclopedia/fundamentos/', 'Fundamentos'), (origem, titulo)]
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'Article', 'headline': titulo, 'description': meta['resumo'], 'inLanguage': 'pt-BR',
+         'author': AUTOR, 'publisher': EDITORA, 'mainEntityOfPage': DOMINIO + '/' + origem, 'dateModified': HOJE,
+         'wordCount': contar(corpo), 'isPartOf': {'@type': 'CreativeWorkSeries', 'name': 'Enciclopédia Via Simbólica'}},
+        ld_trilha(passos)]}
+    out = cabeca(origem, f'{titulo} · Fundamentos · Via Simbólica', meta['resumo'], ld, tipo='article') + topo(origem)
+    out += trilha(origem, passos)
+    k = D.FUNDAMENTOS.index(slug)
+    out += capa(origem, f'Fundamentos · {k + 1} de {len(D.FUNDAMENTOS)}', esc(titulo), esc(meta['resumo']), meta.get('figura'))
+    ant = D.FUNDAMENTOS[k - 1] if k > 0 else None
+    seg = D.FUNDAMENTOS[k + 1] if k + 1 < len(D.FUNDAMENTOS) else None
+    passos_html = '<nav class="passos" aria-label="Outros fundamentos">'
+    passos_html += f'<a href="{link(origem, caminho_fundamento(ant))}">← {esc(meta_fundamento(ant)["titulo"])}</a>' if ant else '<span></span>'
+    passos_html += f'<a href="{link(origem, caminho_fundamento(seg))}">{esc(meta_fundamento(seg)["titulo"])} →</a>' if seg else '<span></span>'
+    passos_html += '</nav>'
+    lista = ''.join(f'<li><a href="{link(origem, caminho_fundamento(f))}"{" aria-current=\"page\"" if f == slug else ""}>{esc(meta_fundamento(f)["titulo"])}</a></li>' for f in D.FUNDAMENTOS)
+    sumario = ''.join(f'<li><a href="#{ancora(x)}">{esc(x)}</a></li>' for x in secoes(corpo))
+    out += f'''<div class="caixa verbete com-quadro">
+<article>{md(corpo, origem, ('fundamentos', slug))}{passos_html}</article>
+<aside>
+<details class="lado-sumario" open><summary class="rotulo azul">Neste texto</summary><ul class="lista-links sumario">{sumario}</ul></details>
+<div class="lado-chamada"><p class="rotulo azul">Os fundamentos</p><ul class="lista-links">{lista}</ul></div>
+</aside></div>
+'''
+    out += inscricao(origem)
+    out += rodape(origem)
+    escrever(origem, out)
 
 def pagina_planetas():
     origem = 'enciclopedia/planetas/'
@@ -1525,6 +1613,9 @@ def corpus():
             m, c = meta_de(tipo, it['slug'])
             if c:
                 _CORPUS.append((caminho_verbete(tipo, it['slug']), m.get('titulo', it['slug']), c))
+    for f in D.FUNDAMENTOS:
+        m, c = ler_md(arquivo_fundamento(f))
+        _CORPUS.append((caminho_fundamento(f), m['titulo'], c))
     for p in D.PLANETAS:
         for s in D.SIGNOS:
             c = meta_de('planetas-nos-signos', slug_ps(p, s))[1]
@@ -1575,7 +1666,7 @@ def ocorrencias(formas, so_negrito=False, caixa=False, fora=()):
     for destino, titulo, bruto in corpus():
         if destino in fora:
             continue
-        texto = plano(re.sub(r'^## .*$', '', bruto, flags=re.M))
+        texto = plano(re.sub(r'^#{2,3} .*$', '', bruto, flags=re.M))
         texto = ' '.join(texto.split())
         if so_negrito:
             negr = [m.group(1) for m in re.finditer(r'\*\*(.+?)\*\*', bruto) if m.group(1).lower() in formas_min]
@@ -1952,6 +2043,7 @@ def pagina_mapa():
     enc += lista([('enciclopedia/signos/', 'Os doze signos', True)] + [(caminho_verbete('signos', s['slug']), s['nome'], existe('signos', s['slug'])) for s in D.SIGNOS])
     enc += lista([('enciclopedia/casas/', 'As doze casas', True)] + [(caminho_verbete('casas', f'casa-{c["n"]}'), f'Casa {D.ROMANOS[c["n"] - 1]}', existe('casas', f'casa-{c["n"]}')) for c in D.CASAS])
     enc += lista([('enciclopedia/aspectos/', 'Os cinco aspectos', True)] + [(caminho_verbete('aspectos', a['slug']), a['nome'], existe('aspectos', a['slug'])) for a in D.ASPECTOS])
+    enc += lista([('enciclopedia/fundamentos/', 'Fundamentos', True)] + [(caminho_fundamento(f), meta_fundamento(f)['titulo'], True) for f in D.FUNDAMENTOS])
     ps = ''.join(f'<div class="linha-cruz"><b>{p["nome"]}</b>' + lista([(caminho_ps(p, s), s['nome'], existe('planetas-nos-signos', slug_ps(p, s))) for s in D.SIGNOS]) + '</div>' for p in D.PLANETAS)
     pc = ''.join(f'<div class="linha-cruz"><b>{p["nome"]}</b>' + lista([(caminho_pc(p, n), f'Casa {D.ROMANOS[n - 1]}', existe('planetas-nas-casas', slug_pc(p, n))) for n in range(1, 13)]) + '</div>' for p in D.PLANETAS)
     bib = lista([('biblioteca/', 'A estante', True)] + [(caminho_obra(b), f'{b["titulo"]}, de {b["autor"]}', os.path.exists(arquivo_obra(b))) for b in D.BIBLIOTECA])
@@ -1991,6 +2083,9 @@ def main():
     pagina_inicio()
     pagina_enciclopedia()
     pagina_planetas(); pagina_signos(); pagina_casas(); pagina_aspectos()
+    pagina_fundamentos()
+    for f in D.FUNDAMENTOS:
+        pagina_fundamento(f)
     for p in D.PLANETAS:
         if existe('planetas', p['slug']):
             pagina_verbete('planetas', p['slug'], 'Planetas', D.PLANETAS, quadro_planeta, chamada_mapa)

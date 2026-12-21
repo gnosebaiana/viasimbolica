@@ -196,7 +196,7 @@ PRODUTOS = [
     dict(nome='Mapa Natal Infantil', frase='O céu do seu filho, num livro escrito para você.', link='mapa-infantil', destaque=False,
          texto='O mapa de uma criança de até 12 anos, escrito para os pais: o temperamento, as forças e os cuidados de cada idade, sem diagnóstico e sem rótulo.'),
     dict(nome='Escola LiterAstro', frase='Grandes romances, lidos para entender a vida.', link='escola', destaque=False,
-         texto='A escola da Via Simbólica. Em 2027, astrologia e literatura: as bases da astrologia como sistema simbólico, e Seminários em que se lê um grande romance por vez, com as ferramentas do símbolo.'),
+         texto='Grandes romances lidos juntos, ao vivo, pela internet, com a astrologia como chave. Inscrições em janeiro de 2027, com A Morte de Ivan Ilitch, de Tolstói.'),
     dict(nome='Correspondências', frase='Uma carta por dia, no seu e-mail, às 18h. Gratuitas.', link='correspondencias', destaque=False,
          texto='Cartas sobre astrologia, literatura e a vida, escritas todos os dias. Você pode responder a cada uma, e a conversa continua.'),
 ]
@@ -399,3 +399,7 @@ MODO_FRASE = {
     'Mutável': 'o modo **mutável** é o do fim da estação, que faz a passagem de uma a outra e se ajusta',
 }
 ORDINAL = ['primeira', 'segunda', 'terceira', 'quarta', 'quinta', 'sexta', 'sétima', 'oitava', 'nona', 'décima', 'décima primeira', 'décima segunda']
+
+# Fundamentos: os textos de base que saíram do índice da Enciclopédia (21/12/2026), na ordem de leitura.
+# Cada um fica em conteudo/fundamentos/<slug>.md (titulo, resumo, figura; seções com ##).
+FUNDAMENTOS = ['simbolo', 'pensar', 'cosmos', 'ano', 'leitura', 'liberdade', 'psicologia', 'fe', 'artes']

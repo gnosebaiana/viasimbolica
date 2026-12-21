@@ -1,4 +1,14 @@
-/* Via Simbólica · portal: inscrição nas Correspondências e player do YouTube. */
+/* Via Simbólica · portal: menu do celular, sumário dos verbetes, inscrição nas Correspondências e player do YouTube. */
+(function () {
+  var botao = document.querySelector('.menu-botao'), menu = document.getElementById('menu-portal');
+  if (botao && menu) botao.addEventListener('click', function () {
+    var aberto = botao.getAttribute('aria-expanded') !== 'true';
+    botao.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+    menu.classList.toggle('aberto', aberto);
+  });
+  if (window.matchMedia && matchMedia('(max-width: 900px)').matches)
+    document.querySelectorAll('.lado-sumario[open]').forEach(function (d) { d.removeAttribute('open'); });
+})();
 (function () {
   var PLANILHA = 'https://script.google.com/macros/s/AKfycbzlSehDlHXqCe-Wgx02_WAEtPvBhAuPBYfOpXM03Th8-OWeOS0ZXRS2SvNGPxpQSDgd/exec';
   var EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;

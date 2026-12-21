@@ -47,8 +47,27 @@ h1,h2,h3{font-family:var(--titulo);font-weight:500;letter-spacing:-.015em;line-h
 .topo nav a{font:500 12.5px/1 var(--texto);letter-spacing:.18em;text-transform:uppercase;color:var(--tinta);text-decoration:none;padding:12px 0;border-bottom:2px solid transparent}
 .topo nav a:hover{color:var(--azul)}
 .topo nav a[aria-current]{color:var(--azul);border-bottom-color:var(--azul)}
-@media (max-width:760px){.topo .caixa{justify-content:center}.topo nav{justify-content:center;gap:0 18px}.topo nav a{font-size:11.5px;letter-spacing:.14em}.topo .marca img{height:64px}}
-@media (max-width:460px){.topo nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:0 16px;width:100%;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent)}.topo nav::-webkit-scrollbar{display:none}.topo nav a{flex:none;font-size:11px;letter-spacing:.1em}}
+.menu-botao{display:none}
+@media (max-width:760px){
+  .topo .marca img{height:58px}
+  .topo nav{justify-content:center;gap:0 18px}
+  .topo nav a{font-size:11.5px;letter-spacing:.14em}
+  /* com JavaScript, o menu vira um botão; sem ele, os links ficam à vista */
+  .js .topo .caixa{flex-wrap:wrap;justify-content:space-between}
+  .js .menu-botao{display:inline-flex;align-items:center;gap:10px;background:none;border:1px solid var(--linha);border-radius:999px;padding:10px 16px;font:500 12px/1 var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--tinta);cursor:pointer}
+  .js .menu-botao .tracos,.js .menu-botao .tracos::before,.js .menu-botao .tracos::after{display:block;width:16px;height:1.5px;background:currentColor;position:relative;transition:transform .2s}
+  .js .menu-botao .tracos::before,.js .menu-botao .tracos::after{content:"";position:absolute;left:0}
+  .js .menu-botao .tracos::before{top:-5px}.js .menu-botao .tracos::after{top:5px}
+  .js .menu-botao[aria-expanded=true] .tracos{background:transparent}
+  .js .menu-botao[aria-expanded=true] .tracos::before{transform:translateY(5px) rotate(45deg)}
+  .js .menu-botao[aria-expanded=true] .tracos::after{transform:translateY(-5px) rotate(-45deg)}
+  .js .topo nav{display:none;width:100%;flex-direction:column;gap:0;padding:4px 0 10px}
+  .js .topo nav.aberto{display:flex}
+  .js .topo nav a{font-size:13px;letter-spacing:.16em;padding:15px 0;border-bottom:1px solid var(--linha)}
+  .js .topo nav a:last-child{border-bottom:0}
+  .js .topo nav a[aria-current]{border-bottom-color:var(--linha);box-shadow:inset 3px 0 0 var(--azul);padding-left:12px}
+}
+@media (max-width:460px){html:not(.js) .topo nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;gap:0 16px;width:100%;scrollbar-width:none}html:not(.js) .topo nav a{flex:none;font-size:11px;letter-spacing:.1em}}
 
 /* trilha */
 .trilha{font-size:13px;color:var(--suave);padding-block:16px 0}
@@ -368,3 +387,30 @@ a.termo{text-decoration-style:dotted;text-decoration-thickness:1.5px;text-underl
 sup.ref{font-size:.7em;line-height:0;vertical-align:super;margin-left:1px}
 sup.ref a{text-decoration:none;font-weight:500}
 ol.notas li:target{background:rgba(79,102,161,.08)}
+
+/* verbete com quadro: partes (h2) e seções (h3); no celular, quadro e sumário antes do texto */
+.verbete article h3{font:500 22px/1.25 var(--titulo);margin:34px 0 12px}
+.verbete article h2 + h3{margin-top:10px}
+.verbete .lado-sumario summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.verbete .lado-sumario summary::-webkit-details-marker{display:none}
+.verbete .lado-sumario summary::after{content:"+";font-size:18px;letter-spacing:0;line-height:1}
+.verbete .lado-sumario[open] summary::after{content:"−"}
+.lista-links.sumario > li > a{font-weight:600}
+.lista-links.sumario ul{list-style:none;margin:0 0 10px;padding:0 0 0 14px;border-left:1px solid var(--linha)}
+.lista-links.sumario ul li{border:0}
+.lista-links.sumario ul a{padding:5px 0;font-size:14.5px;color:var(--suave)}
+@media (min-width:901px){.verbete.com-quadro aside{position:relative}}
+@media (max-width:900px){
+  .verbete.com-quadro{flex-direction:column;gap:26px;padding-top:28px}
+  .verbete.com-quadro aside{display:contents}
+  .verbete.com-quadro .lado-quadro{order:-2}
+  .verbete.com-quadro .lado-sumario{order:-1;border-bottom:1px solid var(--linha);padding-bottom:4px}
+  .verbete.com-quadro .lado-sumario summary{margin:0;padding:6px 0 12px}
+  .verbete.com-quadro article{order:0;flex:none;max-width:none}
+  .verbete.com-quadro .lado-chamada{order:1}
+  .verbete.com-quadro .lado-chamada:empty{display:none}
+}
+/* a parte (h2 seguida de h3) é um marco, não um título de seção */
+.verbete article h2:has(+ h3){font:500 13px/1.3 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--azul);border-top:1px solid var(--linha);padding-top:22px;margin:60px 0 6px}
+.verbete article h2:has(+ h3):first-child{margin-top:0}
+.verbete article h2:has(+ h3) + h3{margin-top:6px}

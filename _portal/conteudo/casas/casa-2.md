@@ -2,19 +2,43 @@ titulo: Casa II
 resumo: A Casa II é o que é meu: os bens, o dinheiro, o sustento, o mundo tomado pelas mãos e levado à boca. A casa do segundo termo, depois do eu.
 figura: ourives
 ---
-## Depois de ser, ter
+## O campo
+
+### Depois de ser, ter
 
 Uma vez que o sujeito existe e começa a se perceber como um, a primeira coisa que ele percebe fora de si são coisas: objetos, o mundo material que está imediatamente à sua volta. É desse encontro que trata a Casa II. Olhe para um pano no chão. Não tenho nenhuma expectativa sobre o movimento dele, porque sei que ele não sou eu; só o movo se o pegar e o usar como objeto. Há dois termos nessa ação, o sujeito e o objeto, e a Casa II é, por assim dizer, a casa do segundo termo.
 
 A ordem tem razão de ser: ninguém tem nada antes de ser alguém. Primeiro você é alguma coisa, na Casa I; depois pode usar esse eu para se apossar das coisas, e ter.
 
-## A boca antes das mãos
+### A situação dada
 
-A segunda camada vai mais ou menos dos seis meses aos dois anos. É quando a criança quer pôr o mundo para dentro: prova tudo, leva tudo à boca. É a casa da oralidade, não no sentido de falar, mas no de incorporar o mundo, comê-lo, prová-lo. A Casa II corresponde a Touro, signo de terra, e é a casa da corporalidade propriamente dita, do corpo como massa e peso. Por isso é nela que se leem a compleição e o temperamento.
+A casa II, a casa de Touro, representa o deleite de uma situação dada, materializada, feita e estável. É, por exemplo, você, depois de ter recebido o 13º, decidindo se passa as férias em Angra dos Reis ou em Acapulco.
 
-Chega então a palavra que resume a casa: **meu**. A criança percebe que existe uma extensão do seu corpo nas coisas que são suas. Na vida adulta, os análogos disso são as posses móveis, tudo o que é seu e que se pode mudar de lugar: o carregador, a caneta, o caderno. Um terreno já é da Casa IV. Por extensão, todos os recursos de que você dispõe para agir são da Casa II, e também o valor que você dá a si mesmo e às coisas.
+### O reter e o expulsar
 
-## A Casa II no mapa
+Os complexos oral e anal, conforme os psicanalistas os entendem, são um bom modo de entender a Casa II e a **[Casa VIII](enciclopedia/casas/casa-8/)**, Vênus e Marte, Saturno e Júpiter. Touro relaciona-se com o reter, com o captar, com o conservar, com o adquirir: é justamente você botando para dentro aquilo que considera vital para você. Escorpião relaciona-se com o expulsar, o decompor, o contrair para repelir, a dissolução. Diz-se, por exemplo, que o homem saturnino é o homem que se relacionou mal com o estádio oral, o mal desmamado ou o sujeito que teve restrições alimentares na infância, principalmente restrições em relação ao contato com a mãe. Daí o desdobramento nos dois tipos saturninos: o ávido (Saturno-Capricórnio) e o desapegado (Saturno-Aquário).
+
+### O guerreiro e os ossos densos
+
+A Casa II é o conhecimento do real em termos concretos, a primeira entrada do mundo físico. Por isso a casa II é a casa de um signo de terra, que é **Touro**: a entrada no mundo físico é marcada por Touro e pela segunda camada da personalidade. Muitas pessoas vão dizer que a Casa II é o dinheiro, as posses, o mundo material, a relação com a matéria, o peso, a densidade das coisas, as texturas, os tamanhos, os sabores, os cheiros. A Casa II diz isso, e diz por tudo aquilo que se viu sobre a passagem da primeira para a segunda camada.
+
+O mundo dos objetos inclui o próprio corpo: o corpo do sujeito como imagem e como densidade. A diferença fundamental entre a Casa I e a Casa II é que, na Casa I, você se relaciona com você como um eu, como uma unidade, enquanto na Casa II você se relaciona consigo como um ser que tem um contorno, um peso específico. Numa descrição de Casa I, eu digo: esse sujeito é muito forte, tem uma aparência que dá a entender que é alguém bravo, parece um guerreiro, tem as formas pontudas. Mas, se digo que ele tem os braços longos, um corpo pesado, os ossos densos, essa é uma descrição de Casa II.
+
+A Casa I marca a sua consciência, por exemplo a consciência de que, quando você dá um comando para mexer o braço, quem mexeu o braço foi você. Mas essa consciência age sobre um corpo, sobre uma matéria, sobre um mundo físico real. E esse mundo físico é determinado por aquilo que chamamos de hereditariedade: a minha existência real e concreta, que veio da minha família, os traços que vêm da minha compleição, a minha constituição física, o meu temperamento, a minha estrutura pulsional. É aqui que as tipologias, no geral, vão existir. As tipologias são aquelas que tentam separar os homens em tipos de acordo com instâncias muito elementares: existe um tipo ambicioso, um tipo apaixonado, um tipo amorfo; ou um tipo colérico, um sanguíneo, um melancólico, um fleumático; ou ainda uma tipologia que vai determinar o modo de as pessoas serem ativas ou passivas, com um tipo ativo e um não ativo, um emotivo e um não emotivo, um secundário e um primário. As tipologias versam sobre isto: sobre aquilo que herdei enquanto corpo, enquanto constituição física, da minha hereditariedade, e em relação ao que tendo a reproduzir certos pensamentos e comportamentos.
+
+Nessa camada começo a receber influências externas, como o calor, o frio, o incômodo físico, a fome. Não que elas surjam aqui, porque já existem para mim como realidade desde a primeira camada; mas é só aqui que essas coisas se tornam realidades inteligíveis para mim, fatos, dados do real. E, portanto, aquilo que herdei dos meus antepassados também entra aqui. Psicólogos como Léopold Szondi estudam fundamentalmente essas influências.
+
+### A cadeira de madeira
+
+Aquilo que é seu é aquilo a que você misturou o seu trabalho, e que, portanto, se tornou seu. Se você pegou uma árvore na natureza, arrancou, tirou a madeira e fez uma cadeira, a cadeira é sua, porque você misturou o seu trabalho àquela matéria-prima e a tornou sua. Ou, se alguém fez isso primeiro e depois você comprou aquilo da pessoa, você se tornou o dono legítimo: ela passou a posse daquilo para você. O dinheiro é justamente uma extensão desses domínios. Você pode possuir uma coisa por misturar o seu trabalho a ela, ou por adquiri-la, das mãos de quem a fez, por meio de alguma coisa que tenha valor, que é o dinheiro.
+
+Por extensão, todos os seus recursos também são significados pela Casa II, aquilo de que você dispõe para agir; e, por fim, aquilo que sustenta o seu corpo. Em questões horárias, por exemplo, um advogado vai ser a Casa II, porque está sustentando você, está auxiliando você; está literalmente fazendo uma sustentação para mantê-lo de pé, poderíamos dizer. É muito importante notar que a Casa II é um elemento de terra: marca uma entrada na vida material, no mundo físico. Na **Casa VI**, que é a próxima casa de terra, vamos ver esse mesmo elemento acontecer, essa entrada também no mundo físico.
+
+Se eu tenho Áries na Casa II, a Casa II é o meu modo de ter, de possuir, de me relacionar com os bens: um modo violento, impulsivo, colérico, que tende à disputa. E como isso se materializa na minha vida? Vou olhar para onde Marte está. Se Marte está na Casa V, em Câncer, o meu dinheiro e as minhas posses, que busco com afinco, com um certo impulso, vêm por meio das obras e criações que produzo, provavelmente na direção de proteger ou de defender alguma coisa, que é o que tem Câncer. Se tenho Virgem na Casa II, o meu trato com as coisas, as posses, os bens tende a ser meticuloso, detalhado; e, se Mercúrio está em Peixes na Casa VIII, tendo a ganhar e a gastar como que por meio de me relacionar de algum modo com a infinitude, com a perda dos limites, do dinheiro dos outros.
+
+## No mapa
+
+### A Casa II no mapa
 
 A pergunta da Casa II se resume em duas: como eu ganho, e como eu gasto? O signo da cúspide dá o tom. Com Áries, o modo de ter tende a ser impulsivo, à disputa; com Virgem, meticuloso, detalhado. O senhor da Casa II leva o dinheiro para a casa em que está: na Casa I, o dinheiro vem do próprio esforço; na própria Casa II, dos próprios bens; na III, dos irmãos, das conversas, das trocas, do ensino; na IV, da família, da terra, dos imóveis.
 
@@ -24,21 +48,27 @@ A Casa II se entende pela sua oposta, a **Casa VIII**: se a II é o que é meu, 
 
 O mapa não diz que o mundo é hostil para ninguém; diz por onde a amizade com o mundo custa mais. Quem recebeu uma relação difícil com a matéria pode tornar-se o ávido que agarra, ou quem aprendeu, devagar e com custo, que o mundo é bom, e que dá. Quem recebeu uma relação fácil pode desperdiçá-la. O que cada um faz com ela é obra da liberdade.
 
-## A situação dada
-
-A casa II, a casa de Touro, representa o deleite de uma situação dada, materializada, feita e estável. É, por exemplo, você, depois de ter recebido o 13º, decidindo se passa as férias em Angra dos Reis ou em Acapulco.
-
-## Exemplos
+### Exemplos
 
 [Sagitário](enciclopedia/signos/sagitario/) na casa 2 dá otimismo para lidar com os bens materiais, independência do espírito em relação à matéria, magnanimidade no dar — filantropia, caridade.
 
 [Saturno em Aquário](enciclopedia/planetas-nos-signos/saturno-em-aquario/) na casa 2 mostra o regente aplicado à matéria: ganhos lentos e constantes, probidade ao lidar com dinheiro, boa capacidade de planejar a própria vida material.
 
-## O reter e o expulsar
+### Os planetas plásticos
 
-Os complexos oral e anal, conforme os psicanalistas os entendem, são um bom modo de entender a Casa II e a **[Casa VIII](enciclopedia/casas/casa-8/)**, Vênus e Marte, Saturno e Júpiter. Touro relaciona-se com o reter, com o captar, com o conservar, com o adquirir: é justamente você botando para dentro aquilo que considera vital para você. Escorpião relaciona-se com o expulsar, o decompor, o contrair para repelir, a dissolução. Diz-se, por exemplo, que o homem saturnino é o homem que se relacionou mal com o estádio oral, o mal desmamado ou o sujeito que teve restrições alimentares na infância, principalmente restrições em relação ao contato com a mãe. Daí o desdobramento nos dois tipos saturninos: o ávido (Saturno-Capricórnio) e o desapegado (Saturno-Aquário).
+Os piores planetas para estarem na casa das posses, na casa do dinheiro, que é a Casa II, são **Saturno**, **Marte** e depois o **Sol**, porque todos eles dão um tipo de inadaptação na vida financeira. Já **Júpiter** e **Vênus** na Casa II são muito benéficos. E o que Júpiter e Vênus têm em comum? O fato de serem plásticos: Júpiter e Vênus são úmidos, são adaptáveis. As pessoas que se darão melhor na vida financeira serão aquelas que tiverem uma plasticidade maior para se mover dentro da situação material sem sofrer muito pelas mudanças que vão ocorrendo.
 
-## A papinha de maçã
+A vida material não é a totalidade do cumprimento da vocação, mas é parte constituinte do cumprimento da vocação; e a inadequação em relação à vida material é um defeito, um vício, e não uma virtude. Há pessoas que creem que ter dinheiro é sinônimo de ser dinheirista, de ser devoto do dinheiro; que, se se dedicarem às técnicas de vendas, vão estar se igualando às pessoas que enganam os outros. Pressupõem que, se tiverem dinheiro, vão ser avarentas. Por que, sendo uma pessoa que tem dinheiro, você não pode ser o sujeito caridoso, o que ajuda os outros, e não o que pisa nos outros? A vida prática acontece com dinheiro. Quando você quiser ser virtuoso, ser caridoso, ajudar alguém numa situação, pode ser a pessoa mais bondosa do mundo, pode ter muitas ave-marias para rezar; mas, se o sujeito estiver devendo dinheiro, ele não precisa da sua ave-maria, precisa do seu dinheiro, do seu empréstimo. Você escolhe estar inapto para ajudar, para estender a mão a essas pessoas, porque pressupõe que, se tiver dinheiro, vai ser corrupto, vai ser mau.
+
+## As imagens
+
+### A boca antes das mãos
+
+A segunda camada vai mais ou menos dos seis meses aos dois anos. É quando a criança quer pôr o mundo para dentro: prova tudo, leva tudo à boca. É a casa da oralidade, não no sentido de falar, mas no de incorporar o mundo, comê-lo, prová-lo. A Casa II corresponde a Touro, signo de terra, e é a casa da corporalidade propriamente dita, do corpo como massa e peso. Por isso é nela que se leem a compleição e o temperamento.
+
+Chega então a palavra que resume a casa: **meu**. A criança percebe que existe uma extensão do seu corpo nas coisas que são suas. Na vida adulta, os análogos disso são as posses móveis, tudo o que é seu e que se pode mudar de lugar: o carregador, a caneta, o caderno. Um terreno já é da Casa IV. Por extensão, todos os recursos de que você dispõe para agir são da Casa II, e também o valor que você dá a si mesmo e às coisas.
+
+### A papinha de maçã
 
 Todo pai, toda mãe percebe: tudo o que você dá para o seu filho comer, ele come. Por quê? Porque o bebê é alguém para quem ainda não existe história. Se você faz papa de maçã e papa de mamão e dá ao bebê, ele come sempre como se fosse a primeira vez. Para o bebê, é sempre como a primeira vez. Ele come tudo, come tudo.
 
@@ -56,7 +86,7 @@ A sua passagem pelo estágio da segunda camada vai ser matizada pelas qualidades
 
 Suponha alguém com **Escorpião** na Casa II, isto é, com o Ascendente em Libra. A Casa II vai ter a característica de Escorpião, e o regente de Escorpião, que é **Marte**, é quem significa o dinheiro nesse mapa. Se esse Marte está em **Touro**, na **Casa VIII**, o signo oposto, então o dinheiro significa Marte no próprio detrimento, na casa do dinheiro dos outros, na casa da morte, das crises, das perdas. Se Marte está em Touro, provavelmente essa pessoa não vai ser muito rica na vida, porque Marte está no próprio detrimento: é um Marte fraco. Provavelmente não vai ser uma pessoa muito independente financeiramente; vai sempre depender do dinheiro dos outros de alguma maneira, porque Marte está na Casa VIII. Talvez seja uma pessoa que perca muito dinheiro ao longo da vida, e que tenha uma vida financeira marcada por dívidas. Aí você já vai tirando vários significados.
 
-## A mamadeira
+### A mamadeira
 
 Um bebê recém-nascido, mesmo que veja o peito da mãe e já entenda que o peito da mãe é, de algum modo, aquele lugar agradável, seguro, desejável (você nota que existe fisicamente uma diferença na postura quando o bebê está perto do peito da mãe e quando não está), ao mesmo tempo não tem a capacidade de se dirigir ele mesmo na direção do peito e se alimentar. Ele não é capaz de entender que essas duas coisas, a primeira chamada braço esquerdo, a segunda chamada braço direito, são ambas ele: que esses braços são eu, no sentido de que sou eu quem determina como eles se movem, e que, portanto, posso, por meio desses braços, segurar o seio da minha mãe e, trazendo-o à minha boca, me alimentar. Ainda não faz parte do conjunto de possibilidades do bebê fazer isso, precisamente porque ele ainda não é capaz de, por uma ação deliberada e propositada sua, instrumentalizar objetos no mundo por meio do seu corpo.
 
@@ -64,7 +94,7 @@ O bebê abre e fecha as mãos; mas, se você coloca uma mamadeira na mão dele, 
 
 Essa é a ação que se espera de um sujeito adulto. O adulto vai entender que existe uma relação entre aqueles corpos, o fluido dentro da mamadeira e a própria mamadeira. Eu, enquanto adulto, sei que aquele fluido sempre tende para baixo, de modo que, conforme o volume de líquido diminui, preciso sempre aumentar a inclinação da mamadeira para que o líquido continue a se derramar. O bebê, por uns quatro, cinco, seis meses, já consegue pegar a mamadeira: ele nota que a mamadeira precisa estar na boca dele. Mas ainda não entende que, porque os líquidos tendem para baixo, porque os líquidos são corpos graves, ele precisa aumentar a inclinação da mamadeira, torná-la cada vez mais perpendicular ao corpo. Quanto mais paralela a mamadeira estiver em relação ao corpo dele, mais difícil fica o ato de mamar.
 
-## A falta com barreira
+### A falta com barreira
 
 Conforme o sujeito vai entrando na segunda camada, ele vai tendo uma possibilidade cada vez maior de perceber que, por meio de dominar-se, pode dominar algumas coisas fora de si. Antes a minha mão era estranha a mim, e eu não conseguia controlá-la muito; o bebê fica com os braços balançando para um lado e para o outro. Chega um momento no qual ele percebe que, se estica o braço para a frente e fecha a mão, consegue pegar um celular, por exemplo. Existe um movimento causado por uma deliberação pessoal dele, esse movimento tem uma consequência real, e essa consequência tem uma certa extensão na realidade. Se eu faço um comando em que o meu braço sobe, o meu braço vai subir; se faço um comando em que o meu braço desce, o meu braço vai descer.
 
@@ -74,7 +104,7 @@ Existe um comercial em que Ronaldinho Gaúcho chuta uma bola várias vezes: a bo
 
 O impulso de controlar os movimentos do meu corpo nunca cessa. Quando aprendo a lavar um prato, o que estou aprendendo é a controlar os braços e as mãos em relação à bucha, em relação ao prato, em relação ao objetivo específico de tornar o prato limpo. Quando aprendo um certo jogo, estou aprendendo a controlar o movimento dos dedos, se o jogo é online, para clicar nos botões certos no momento certo, quando uma dada situação se desenrolar. Tudo isso é uma capacidade de Casa I sobre a Casa II. A sua capacidade de controle dos movimentos do corpo é **Áries**, a sua capacidade de ação, fogo. Mas a própria situação material dentro da qual você age com o seu corpo é significada pela casa de **Touro**. Os bens, as coisas, as posses são indicados por Touro.
 
-## O peso do corpo
+### O peso do corpo
 
 A situação existencial, universal, prototípica da passagem da Casa I para a Casa II é a relação que a criança tem com o peso, com a gravidade e com os seus próprios músculos. Com dois, três meses de idade, a criança sequer pode ficar sentada. Por quê? Porque ainda não tem a consciência de que precisa firmar a postura. A criança deixa o corpo lasso, e todo o peso do corpo cai sobre a espinha, sobre a coluna, o que é um risco para ela. Ela ainda não consegue produzir, psicologicamente, um comando que lhe dê domínio sobre os elementos que estão em jogo: o fato de que o seu corpo pende para baixo e de que, portanto, precisa haver nela o impulso, a disposição interna de erguer-se, de manter-se erguida em relação ao fato de que o corpo tende a cair. E, mais do que isso, o fato de que o corpo não só cai, mas cai em alguma direção, conforme a posição em que está. Se eu coloco a criança sentada e um pouco inclinada para trás, a tendência é que ela caia para trás. Se a coloco de bruços, a tendência é que ela caia para a frente, com o queixo no chão.
 
@@ -82,13 +112,13 @@ Pense no controle que ela tem sobre os movimentos do pescoço. Com dois meses, s
 
 Com seis meses, se você coloca a criança sentada, um pouquinho tendendo para trás, de modo que ela cairia para trás, percebe que ela já compensa com o abdômen, conscientemente: faz uma força com o abdômen para vir para a frente e não cair para trás. E, quando a inclina um pouco para a frente, a força que ela faz é com as pernas: empurra as pernas para a frente, e usa também a região lombar nesse movimento. Ela vai tendo, aos poucos, um domínio da mecânica do corpo. E é com base nesse domínio que depois vai se apossar das coisas do mundo, porque é com base nesse primeiro movimento que vai perceber que pode chegar a ter coisas, sejam elas quais forem. Primeiro há esse movimento de briga com a realidade, de não saber operar no mundo material; depois, vai se introduzindo cada vez mais um componente de harmonia entre mim e as coisas fora de mim, entre mim e o mundo. O ato de aprender a andar também é a mesma coisa: você aprende a controlar como a gravidade, o peso do seu corpo e a sua resistência muscular se comportam uns em relação aos outros.
 
-## Você é o que você come
+### Você é o que você come
 
 A harmonia entre mim e o mundo vai se cristalizar maximamente na introdução alimentar, quando consigo efetivamente, por meio da boca, tornar as coisas em mim. Tanto não há atrito entre mim e as coisas que estão fora de mim que essas coisas agora são eu, literalmente. Temos até uma frase, um lugar-comum, que diz: você é o que você come. Porque, de fato, no ato de comer temos esse movimento de incorporar o mundo a mim, de modo que, se eu só como porcaria, adoeço, torno-me um corpo doente; e, se tenho uma boa alimentação, vou adquirindo uma robustez de compleição.
 
 Você percebe como existe na realidade uma ordem natural do crescimento, que repete depois uma ordem maior? O automatismo espasmódico da criança recém-nascida é, depois, o mesmo automatismo sofisticado com que você reproduz um vício corporal, como o de pôr alguma coisa entre os dedos porque é fumante. E o impulso de incorporação, de tornar uma coisa em mim mesmo, que a criança tem quando come uma maçãzinha amassada pela mamãe, é depois o mesmo impulso de incorporação e de harmonização que o artista tem quando faz com que o seu corpo e o mundo se harmonizem, quando não existe mais uma briga entre uma coisa e outra. Esse impulso começa no bebê, dos seis meses aos dois anos de idade, de maneira muito primitiva, quando ele está aprendendo a comer, ou aprendendo que gosta de maçã e não de melancia, que gosta de uva e não de maçã. Só que isso vai acontecer pressupondo sempre essa imagem de eu: é à medida que estabilizo a minha primeira camada que consigo entrar na segunda.
 
-## Chorar ou estar calmo
+### Chorar ou estar calmo
 
 Por que, do primeiro dia de vida até mais ou menos os seis meses, o bebê ainda não podia formar os seus gostos? Porque existe para ele um caráter de novidade fundamental em relação a tudo o que existe. Tudo, para o bebê recém-nascido, é a primeira vez. Por que ele não consegue decidir que gosta ou que não gosta de alguma coisa? Faça este exercício. Você nunca comeu na vida: chegou ao mundo e nunca comeu. Mas percebe que, num dado momento, num certo lugar (entre aspas, porque você também não sabe muito bem o que é o conceito de lugar, não sabe que algumas coisas acontecem aqui e outras acontecem lá), sente uma coisa chamada dor, que também não sabe muito bem o que é. E, portanto, ainda não sabe que o estado normal da sua vida não é sentir dor.
 
@@ -96,13 +126,13 @@ O normal é um estado no qual existe um tipo de homeostase: é como se o meu cor
 
 Tudo para ele é uma grande novidade. Hoje senti fome, então estou sentindo dor, e essa dor me impele a chorar; o choro faz a minha cabeça e a minha garganta doerem; e de repente a minha mãe me toma no colo, e isso me acalma, mas também não sei o que é esse estado de calmaria. De repente alguma coisa acontece e volto a chorar, mas não entendo se o meu normal é estar chorando e eu estava anormalmente calmo, ou se o normal é estar calmo e estou anormalmente chorando; e, portanto, se, calmo, devo voltar a chorar ou se, chorando, devo voltar a ficar calmo. Para o bebê, isso ainda não existe como realidade.
 
-## Mamar e respirar
+### Mamar e respirar
 
 Isto aqui é uma observação minha, não vem de livros. Se você pensar na imagem de um bebê recém-nascido, vai perceber que ele tem um impulso de sucção, que é natural dele. Ele suga até quando não tem nada na boca: suga a própria língua. Qualquer coisa que você puser na boca do bebê, ele chupa. E você nota que, nesse ato de sugar, ele mama, mama, mama, até que quase sufoca; depois respira, respira desesperadamente; e depois mama, mama de novo.
 
 O primeiro desenvolvimento, que as mães às vezes notam, é que o bebê consegue puxar o leite, engolir o leite, respirar. Muito pequenininho, com dois, três, quatro meses, você vê que ele vai adquirindo essa disciplina de mamar e respirar. Essa pausa ao mamar já é um primeiro indício do movimento de perceber que, de algum modo, tenho a capacidade de deliberar se sugo com a boca o leite ou se puxo com o nariz o ar. E você vê que o bebê vai fazendo a escolha deliberada de uma mamada e de uma respirada. Na Casa II, existe sempre esse impulso de escolher alguma coisa, de tomar uma decisão a partir de um dado, de eleger algo.
 
-## Depois da boca, o penico
+### Depois da boca, o penico
 
 Para Freud, o prazer da criança estaria primeiro relacionado à capacidade que ela tem de incorporar o mundo a si mesma, isto é, de comer coisas e excitar a mucosa da boca: é a fase oral, que é um impulso de incorporação. A segunda fase do desenvolvimento psicossexual, segundo ele, seria a fase em que a criança é introduzida ao penico, em que ela é desfraldada. Ela vai começar a fazer cocô num lugar determinado, e o prazer, para a criança, vai se deslocar do eixo da incorporação, da vontade de fazer com que as coisas se tornem parte dela, que é a Casa II, para um prazer no controle: a capacidade que a criança tem de controlar o próprio ânus e o próprio intestino. A criança adquire a capacidade de prender as fezes para fazer depois, e a capacidade de prender e de soltar é o que lhe vai proporcionar prazer. A sua energia psíquica vai estar direcionada a elementos dessa ordem simbólica.
 
@@ -110,32 +140,8 @@ As consequências poderiam ser as seguintes. Se você tem uma mãe muito repress
 
 Freud cataloga ainda que algumas crianças, quando percebem que podem escolher quando evacuam, de propósito prendem até o último momento, para depois fazê-lo quando quase não conseguem mais segurar. Existe então um tipo de descarga muito violenta, em que ela sente um tipo de dor: o prazer de defecar e a dor viriam juntos, numa ambivalência marcada. Na vida adulta, essas pessoas podem ser controladoras em relação ao dinheiro. Têm um tipo de receio em relação aos gastos: passam a vida prendendo, prendendo, prendendo; não deixam que saia nada delas; tudo retêm. Mas esse comportamento não é constante na vida delas, porque sempre chega um momento em que, de repente, fazem uma grande besteira. O sujeito passa o ano inteiro guardando, guardando dinheiro, e chega um momento em que simplesmente vai lá e gasta tudo de uma vez só. Esse padrão de comportamento viria do tipo de treinamento interior que advém de um mau desenvolvimento da fase anal. A fase oral, que é a da Casa II, vem antes dela: é um impulso não de controle, mas ainda de incorporação.
 
-## O guerreiro e os ossos densos
-
-A Casa II é o conhecimento do real em termos concretos, a primeira entrada do mundo físico. Por isso a casa II é a casa de um signo de terra, que é **Touro**: a entrada no mundo físico é marcada por Touro e pela segunda camada da personalidade. Muitas pessoas vão dizer que a Casa II é o dinheiro, as posses, o mundo material, a relação com a matéria, o peso, a densidade das coisas, as texturas, os tamanhos, os sabores, os cheiros. A Casa II diz isso, e diz por tudo aquilo que se viu sobre a passagem da primeira para a segunda camada.
-
-O mundo dos objetos inclui o próprio corpo: o corpo do sujeito como imagem e como densidade. A diferença fundamental entre a Casa I e a Casa II é que, na Casa I, você se relaciona com você como um eu, como uma unidade, enquanto na Casa II você se relaciona consigo como um ser que tem um contorno, um peso específico. Numa descrição de Casa I, eu digo: esse sujeito é muito forte, tem uma aparência que dá a entender que é alguém bravo, parece um guerreiro, tem as formas pontudas. Mas, se digo que ele tem os braços longos, um corpo pesado, os ossos densos, essa é uma descrição de Casa II.
-
-A Casa I marca a sua consciência, por exemplo a consciência de que, quando você dá um comando para mexer o braço, quem mexeu o braço foi você. Mas essa consciência age sobre um corpo, sobre uma matéria, sobre um mundo físico real. E esse mundo físico é determinado por aquilo que chamamos de hereditariedade: a minha existência real e concreta, que veio da minha família, os traços que vêm da minha compleição, a minha constituição física, o meu temperamento, a minha estrutura pulsional. É aqui que as tipologias, no geral, vão existir. As tipologias são aquelas que tentam separar os homens em tipos de acordo com instâncias muito elementares: existe um tipo ambicioso, um tipo apaixonado, um tipo amorfo; ou um tipo colérico, um sanguíneo, um melancólico, um fleumático; ou ainda uma tipologia que vai determinar o modo de as pessoas serem ativas ou passivas, com um tipo ativo e um não ativo, um emotivo e um não emotivo, um secundário e um primário. As tipologias versam sobre isto: sobre aquilo que herdei enquanto corpo, enquanto constituição física, da minha hereditariedade, e em relação ao que tendo a reproduzir certos pensamentos e comportamentos.
-
-Nessa camada começo a receber influências externas, como o calor, o frio, o incômodo físico, a fome. Não que elas surjam aqui, porque já existem para mim como realidade desde a primeira camada; mas é só aqui que essas coisas se tornam realidades inteligíveis para mim, fatos, dados do real. E, portanto, aquilo que herdei dos meus antepassados também entra aqui. Psicólogos como Léopold Szondi estudam fundamentalmente essas influências.
-
-## A cadeira de madeira
-
-Aquilo que é seu é aquilo a que você misturou o seu trabalho, e que, portanto, se tornou seu. Se você pegou uma árvore na natureza, arrancou, tirou a madeira e fez uma cadeira, a cadeira é sua, porque você misturou o seu trabalho àquela matéria-prima e a tornou sua. Ou, se alguém fez isso primeiro e depois você comprou aquilo da pessoa, você se tornou o dono legítimo: ela passou a posse daquilo para você. O dinheiro é justamente uma extensão desses domínios. Você pode possuir uma coisa por misturar o seu trabalho a ela, ou por adquiri-la, das mãos de quem a fez, por meio de alguma coisa que tenha valor, que é o dinheiro.
-
-Por extensão, todos os seus recursos também são significados pela Casa II, aquilo de que você dispõe para agir; e, por fim, aquilo que sustenta o seu corpo. Em questões horárias, por exemplo, um advogado vai ser a Casa II, porque está sustentando você, está auxiliando você; está literalmente fazendo uma sustentação para mantê-lo de pé, poderíamos dizer. É muito importante notar que a Casa II é um elemento de terra: marca uma entrada na vida material, no mundo físico. Na **Casa VI**, que é a próxima casa de terra, vamos ver esse mesmo elemento acontecer, essa entrada também no mundo físico.
-
-Se eu tenho Áries na Casa II, a Casa II é o meu modo de ter, de possuir, de me relacionar com os bens: um modo violento, impulsivo, colérico, que tende à disputa. E como isso se materializa na minha vida? Vou olhar para onde Marte está. Se Marte está na Casa V, em Câncer, o meu dinheiro e as minhas posses, que busco com afinco, com um certo impulso, vêm por meio das obras e criações que produzo, provavelmente na direção de proteger ou de defender alguma coisa, que é o que tem Câncer. Se tenho Virgem na Casa II, o meu trato com as coisas, as posses, os bens tende a ser meticuloso, detalhado; e, se Mercúrio está em Peixes na Casa VIII, tendo a ganhar e a gastar como que por meio de me relacionar de algum modo com a infinitude, com a perda dos limites, do dinheiro dos outros.
-
-## O jarro vazio
+### O jarro vazio
 
 Até a segunda camada da personalidade, notamos que o mundo para a criança é um mundo bem restrito, bem apequenado, porque, mais ou menos até os dois anos, a criança quase só se relaciona com bens presentes. A criança só consegue imaginar o que é um fone de ouvido na medida em que vê um fone de ouvido na frente dela. Só consegue imaginar o que é um celular na medida em que vê um celular na frente dela. Um mouse, uma chave, o que quer que seja.
 
 O interesse dela está voltado para incorporar o mundo a si. A criança vai percebendo-se como um tipo de jarro vazio que precisa ser preenchido por alguma coisa. E, portanto, começa a colocar o mundo para dentro, a experimentar o mundo. É por isso que eu digo que, nessa fase, o principal de tudo é o que o seu filho vê e o que o seu filho come: aquilo que ele incorpora a si mesmo de maneira imediata e absolutamente sem filtros.
-
-## Os planetas plásticos
-
-Os piores planetas para estarem na casa das posses, na casa do dinheiro, que é a Casa II, são **Saturno**, **Marte** e depois o **Sol**, porque todos eles dão um tipo de inadaptação na vida financeira. Já **Júpiter** e **Vênus** na Casa II são muito benéficos. E o que Júpiter e Vênus têm em comum? O fato de serem plásticos: Júpiter e Vênus são úmidos, são adaptáveis. As pessoas que se darão melhor na vida financeira serão aquelas que tiverem uma plasticidade maior para se mover dentro da situação material sem sofrer muito pelas mudanças que vão ocorrendo.
-
-A vida material não é a totalidade do cumprimento da vocação, mas é parte constituinte do cumprimento da vocação; e a inadequação em relação à vida material é um defeito, um vício, e não uma virtude. Há pessoas que creem que ter dinheiro é sinônimo de ser dinheirista, de ser devoto do dinheiro; que, se se dedicarem às técnicas de vendas, vão estar se igualando às pessoas que enganam os outros. Pressupõem que, se tiverem dinheiro, vão ser avarentas. Por que, sendo uma pessoa que tem dinheiro, você não pode ser o sujeito caridoso, o que ajuda os outros, e não o que pisa nos outros? A vida prática acontece com dinheiro. Quando você quiser ser virtuoso, ser caridoso, ajudar alguém numa situação, pode ser a pessoa mais bondosa do mundo, pode ter muitas ave-marias para rezar; mas, se o sujeito estiver devendo dinheiro, ele não precisa da sua ave-maria, precisa do seu dinheiro, do seu empréstimo. Você escolhe estar inapto para ajudar, para estender a mão a essas pessoas, porque pressupõe que, se tiver dinheiro, vai ser corrupto, vai ser mau.

@@ -2,33 +2,17 @@ titulo: Casa IV
 resumo: A Casa IV é o fundo do céu: a família, o pai, a casa natal, as raízes, a terra. E a imagem que você forma de si mesmo no tempo.
 figura: pai-com-filho
 ---
-## O fundo do céu
+## O campo
 
-A Casa IV começa no ponto mais baixo do céu, o **Fundo do Céu**, por onde o Sol passa à meia-noite. O Ascendente é onde o Sol nasce; o Descendente, onde ele se põe; o Meio do Céu, onde ele culmina ao meio-dia; e o Fundo do Céu, onde ele fica mais baixo. As quatro casas que começam nesses pontos, a I, a IV, a VII e a X, são as mais fortes do mapa.
-
-Por isso a Casa IV significa o que está enterrado, o que está fundo em você: a fundação, a base, a ancestralidade, a família. É a casa natal, aquela em que você nasceu e foi criado; a casa em que você mora agora é da Casa I. São as terras, os imóveis, os bens de raiz; e é também o fim das coisas. Na tradição, é a casa do pai.
-
-## A casa de Câncer
+### A casa de Câncer
 
 A Casa IV é a casa natural de Câncer, o signo da colheita, em que os primeiros frutos surgem e há o ímpeto de tirar algo do mundo e trazê-lo para dentro do celeiro, onde os bens ficam protegidos. É também o passado, como o caranguejo, que anda para trás. E é a vida privada e pessoal, porque é o que está enterrado, o que ninguém vê.
 
-## A síntese pessoal
+### A síntese pessoal
 
 Na ordem das camadas da personalidade, a Casa IV vem depois da palavra. Com a linguagem, a criança passa a guardar dentro de si as figuras das coisas, e começa a juntar o que viveu: o que teve, o que nomeou, os caminhos, as pessoas, as músicas. Tudo isso se junta numa síntese, e é essa síntese que a Casa IV significa: **a imagem que você tem de si mesmo, a percepção de si no tempo.** É a primeira das casas de síntese, a síntese pessoal. E depende da camada anterior: se a palavra faltou, a imagem de si tende a sair confusa, meio torta.
 
-## A Casa IV no mapa
-
-O signo da cúspide dá o tom da vida em família e da relação com as próprias raízes. O seu senhor, onde estiver, mostra onde esses assuntos se materializam, e a dignidade dele dá a força deles: o senhor da IV debilitado, numa casa difícil, tende a mostrar um pai fraco. Os planetas dentro da casa agem sobre o lar e sobre a memória. Saturno na IV, por exemplo, tende a dar uma relação difícil com a passagem do tempo: a pessoa quer reter o momento em que foi feliz, e ele já passou.
-
-A Casa IV se entende pela sua oposta, a **Casa X**. A IV é a vida escondida, privada; a X é a vida pública, o modo como o mundo o vê. Sair da IV para a X é sair do ponto mais baixo para o mais alto.
-
-De onde você vem não se escolhe. O que você faz com isso é obra da liberdade.
-
-## Exemplos
-
-A casa 4 em [Gêmeos](enciclopedia/signos/gemeos/) dá um ambiente familiar móbil, instável, com possíveis muitas mudanças ao longo da vida: uma vida familiar baseada no diálogo, na troca, na fala — as ideias vindas da família, e uma forte ligação entre a casa natal e a educação básica.
-
-## O pai e a linhagem
+### O pai e a linhagem
 
 Pensa-se: "a Casa IV é a casa natural de Câncer, que é um signo maternal". Mas isso é não considerar a essência, e sim um acidente fortuito. Essa associação é vulgar, no sentido de que é feita pelo senso comum, mas não é o que define a Casa IV. A Casa IV é o fundo do céu, isto é, a "raiz" do mapa, e significa justamente o que é anterior a você, a sua ascendência. E a família é fundada sempre em torno do patriarca, não da mãe: um homem toma uma mulher para si e assim nasce uma família, então quem define a sua raiz é o seu pai. Você nota isso facilmente na Rússia, em que todo nome tem um patronímico: Anna Arkádievna Kariênina; Anna, filha de Arkádi, esposa de Kariênin. Então a IV simboliza as suas raízes, aquilo que veio antes de você e que te deu a fundação, o "clã" em que você nasceu etc.
 
@@ -36,39 +20,13 @@ A Casa X significar a mãe, aliás, não tem nenhum significado radical: o é t�
 
 Na natureza, as mães colocam os filhotes na toca e saem para caçar, e depois trazem a comida para o filhote que estava "enterrado". É, novamente, a dinâmica canceriana dual de protetor e protegido.
 
-## Machado
-
-O Machado é um simbolista primoroso. É difícil entender o simbolismo ali porque ele não usa o simbolismo como recurso estilístico, mas como linguagem ocasional, cotidiana: Machado pressupõe simbolismo o tempo todo. Se quer falar de uma experiência mística, sempre remete ao alto (montanhas, picos, Alpes etc.) ou a ambientes de tentação (florestas, desertos, ilhas isoladas etc.). Mas você nem percebe, porque ele não usa isso como metáfora: às vezes só coloca a ilha lá como cenário, como é uma casa num mapa. Aí você acaba "olhando para os planetas nos signos" (o alferes de "O Espelho" é um Saturno em Câncer, a "alma exterior" etc.) e não vê que a própria circunstância já é uma situação perfeita de Casa IV: o homem na casa da tia que o chama por um título e que lhe confere uma identidade desde fora, à qual ele se agarra e da qual depende.
-
-## O ursinho da avó
-
-Mais ou menos dos sete aos dez, onze anos, a criança mais ou menos entendeu as relações entre as relações. Se jogar o copo no chão, acontece isto; se puser o dedo na tomada, acontece aquilo. Mas suponha que você tenha recebido um ursinho de pelúcia da sua avó, e que tenha visto a sua avó morrer na sua frente. A vovó morreu e não vai voltar mais. Então você se apega àquele ursinho de pelúcia. Ele começa a ter um valor sentimental, subjetivo, para você. Esse é o ursinho que a vovó me deu quando eu tinha quatro anos; eu tinha muito medo de dormir sozinho e dormia abraçado com o meu ursinho; quando dormia abraçado com ele, conseguia ficar mais calmo lembrando da vovó, porque ele tinha o cheiro da vovó, e eu lembrava da comida da vovó. O seu ursinho é muito importante para você. Mas, quando o ursinho já tem seis, sete anos, o colega do lado vai dizer: "que feio, todo velho, desgastado, fedorento; por que você não compra um novo?" E você vai dizer: "Não! Esse é o ursinho que a vovó me deu! Ele me lembra a minha infância, todas as noites que passei com medo do bicho-papão embaixo da cama, e eu lembrava da vovó cantando a canção de ninar e dizendo: 'meu filho, pense no seu ursinho de pelúcia'."
-
-Desse modo, a Casa IV é a sua vida afetiva, a quarta coisa que vai se desenvolver na sua vida. Assim: as coisas têm um valor subjetivo para mim, mas os outros não se importam com isso. O colega se importa com um caderno de desenho que ganhou quando era criança, o primeiro que ganhou da mãe; mas, para ele, o ursinho que para você é tão importante não vale nada.
-
-É a quarta camada: quando você está experimentando o mundo com os seus desejos e as suas emoções. Você está pensando o mundo deste modo: isto aqui é importante para mim; eu provo isto, e isto provoca um movimento da minha alma, provoca uma memória, um sentimento, uma emoção em mim. E você percebe a importância subjetiva que um determinado objeto, uma determinada experiência, tem para você. A pessoa de quarta camada pensa assim. Tem o urso que ganhou da avó e quer que você atribua ao urso dela o mesmo valor que ela atribui. E a resposta é: "isso é muito importante para você, mas eu não ligo; não tenho nada a ver com isso; o problema é seu". A pessoa não consegue ter segurança de que o que é importante para ela só vale para ela, e não no universal. Isso é normal em crianças até os onze, doze anos. Depois dos doze, já não dá para ficar assim.
-
-## Na relojoaria do pai
-
-A Casa IV é aquela parte que desenvolve para você a vida subjetiva. É quando você é integrado ao lar e começa a conviver com os seus pais. É nesse período que, antigamente, as crianças iam aprender a profissão com o pai. Se o seu pai era relojoeiro, você ficava com ele na relojoaria para aprender a consertar relógio. Se era sapateiro, ficava com ele na sapataria para aprender a engraxar sapato. Aqui é quando você convive com a sua família natal, os seus pais, o domicílio pessoal, o seu lar. E é quando desenvolve o seu mundo interior.
-
-## A música do Cazuza
-
-Eu vou vivendo com os meus primos, brincando, acumulando experiências. Tenho essa curiosidade de ir para lá, ir para cá, essa mobilidade geminiana da criança que está o tempo todo pesquisando, pesquisando, pesquisando. Chega um momento em que faço onze, doze anos. Estou na escola, no sexto ano, no sétimo ano, até que um dia, numa sala de aula, numa atividade qualquer, uma professora põe uma música. E essa música é, digamos, "Exagerado", do Cazuza. Quando a professora põe "Exagerado", imediatamente penso: nossa, essa música me lembra aquela viagem que eu fiz com a minha família quando eu tinha sete anos; nós íamos e vínhamos ouvindo isso. E de repente você percebe que aquele universo simbólico, aqueles sinais, aquele som o transportam para outro ambiente. Inspiram-lhe um estado anímico específico.
-
-E você fica emocionado. Primeiro fecha os olhos, curte a música e lembra de como foi a sua viagem. E diz: vou contar a todo mundo como essa música é boa. Quando abre os olhos, está todo mundo olhando para você sem entender por que você está gostando daquela música, porque eles vão falar de como essa música é ruim: "esse cara era um péssimo músico; não, essa música é chata, essa música é de velho". E você vai dizer: "Mas como assim? Essa música tem sabor de infância. Vocês não lembram da infância quando ouvem essa música?" E um colega seu vai olhar para você e dizer: "Não, eu não lembro da minha infância. O que me lembra a minha infância é ouvir xote, baião, porque o meu pai, na minha infância, ouvia muito isso."
-
-E aí você vai perceber que, para além desse universo de signos e significados, existe uma posição subjetiva que você assume diante desses fatos. Para além da funcionalidade das coisas, para além do nome das coisas, para além das relações que as coisas têm umas com as outras, elas têm um valor. É aqui que o valor aparece pela primeira vez para você. Até esse terceiro estágio da vida, você não concebe valor para as coisas: só concebe funcionalidade, utilidade. Só pensa assim: "Pai, para que serve isto? Pai, para que isto? Para que isto?" A criança, quando tem sete, oito, nove anos, quer montar, combinar as coisas umas com as outras, mas não se apega emocionalmente a elas.
-
-O que é a valoração subjetiva? Isto aqui é uma caneta. A caneta serve para escrever: essa é a funcionalidade da caneta, a operacionalidade da caneta. É o valor objetivo da caneta. Mas essa caneta pode ser uma caneta especial para mim, porque foi o último presente que o meu pai me deu antes de eu sair da minha cidade natal; desde então não nos vimos, porque o meu pai é muito ocupado, e eu também, e por isso eu sempre lembro do dia em que ele me deu. Isso já não diz respeito ao objeto, à caneta. Diz respeito à memória que é evocada em você, a essa vivência das emoções: você recobrar uma coisa, um ato que aconteceu.
-
-## Quando eu era criança
+### Quando eu era criança
 
 Existe uma relação de **Câncer** com o tempo. A primeira vez que você percebe que existe uma coisa chamada tempo é quando entra na quarta camada da personalidade. O que significa perceber pela primeira vez o tempo? Isso é muito interessante, porque mostra como a cabeça canceriana funciona. O tempo funciona a partir do momento em que você junta a experiência necessária para ter o que se pode chamar de história pessoal.
 
 Há um momento, que é engraçado, em que a criança começa a falar assim. Com onze anos, com doze anos, ela diz: "Quando eu era criança, quando eu era pequeno, os meus pais faziam assim. Quando eu era criança..." Se você fizer esse exercício de observar, vai ver que nunca vai ouvir isso da boca de uma criança de sete, oito anos. Porque, aos sete, oito anos, a criança ainda não tem noção de história. Para ela, tudo ainda é presente, como se tudo fosse uma coisa nova. Só depois a criança começa a perceber os novos atos como atos do presente, que sucedem os atos do passado, que não voltam mais, a não ser pela memória, pela lembrança. E começa a pensar também no futuro por vir. Essa noção de que eu estou no agora, de que o ontem é o antes e de que o amanhã é o depois, surge para a criança nesse momento. E é aí que surge a valoração subjetiva das coisas.
 
-## Onde está a dor?
+### Onde está a dor?
 
 Aqui percebemos a diferença entre a sensibilidade e a sensitividade. A dor do corpo é sentida, por assim dizer, na sua Casa II. A sua sensitividade, o sentir as coisas com o corpo, sentir o objeto, o peso, a densidade, a resistência da caneta, é feita com a Casa II. A Casa IV já não é mais isso. É outra coisa. E que coisa é essa? Imagine que eu dei um soco no seu braço. Quando dou um soco no seu braço, você diz: o meu braço está doendo. E eu posso perguntar: onde está a dor? Você vai responder: está aqui. Ou: está aqui, perto do cotovelo. Ou: está aqui, perto da minha mão. A dor física tem uma localidade, tem um onde. Mas, se eu digo "fulano partiu o meu coração", e faço a mesma pergunta, onde está a dor? Percebemos que a dor emocional não está num lugar do nosso corpo. Não existe um onde que eu possa indicar.
 
@@ -78,17 +36,7 @@ Parece haver um tipo de aura, de atmosfera. A atmosfera que algumas músicas sug
 
 E essa vivência do ritmo interior, da própria vida interior como um tipo de movimento, o movimento interior: Câncer e a Casa IV têm a ver com isso. Têm a ver com a dinâmica, com a dança, com a balança. É justamente o desejo, a emoção, o estar balançado, a queda em alguma coisa. "Fulano me disse uma coisa que me deixou balançada." Esse balançar-se é o ritmo interior, é o passo interior, é o modo como a pessoa vive a sua própria interioridade.
 
-## A tesoura emprestada
-
-Por que existe essa ideia da quarta camada como ofensa? Por que é ruim ser quarta camada quando se é adulto? Nos estágios da vida, você entra na quarta camada quando é criança, e nessa época você precisa de validação, precisa se sentir feliz, precisa se sentir emocionalmente gratificado.
-
-Podemos dizer que o objetivo e o sofrimento da criança na primeira camada é dominar o movimento do próprio corpo, e ela sofre porque não domina. O objetivo e o sofrimento da criança na segunda camada da personalidade é dominar os seus gostos, relacionar-se com aquilo de que gosta e eliminar aquilo de que não gosta. O objetivo e o sofrimento da criança na terceira camada é relacionar-se com os nomes e com as próprias relações, inserir-se no ambiente imediato em que vive, aprender o nome das coisas, falar, expressar-se, falar e ouvir. O objetivo da Casa IV é a satisfação pessoal: o sentir que está feliz, o desejar e ter o seu desejo cumprido. Não mais no nível objetivo, lá na Casa II. Lá na Casa II eu sentia fome e queria comer. Agora, na Casa IV, também sinto fome, também sinto uma necessidade, sinto que estou incompleto de uma coisa de que preciso ser preenchido; mas essa fome já não é uma coisa física. É de um estado anímico, de uma coisa que eu chamo de felicidade, de satisfação pessoal.
-
-Por que a pessoa de camada quatro é, nesse sentido, uma pessoa inferior? Porque é uma pessoa que, quando está no trabalho, vai pensar a sua relação com o colega de trabalho em função das suas satisfações pessoais. Pedi ao fulano que me emprestasse a tesoura, e ele disse: "Espere, daqui a pouco você usa, estou ocupado, é rapidinho." Eu não gostei do modo como o fulano falou, e então comecei a me sentir negado por ele, entristecido por ele. É uma pessoa que leva muito a sério o seu mundo interior: os seus desejos, os seus anseios, as suas aspirações, os seus temores, a sua atmosfera psicológica, os seus estados passageiros. Quando está irritada, fica muito irritada: "eu não aguento mais". Quando está triste, está muito triste: "por que a vida é assim? Por que comigo? Por que eu?"
-
-E a criança, nesse estágio, está brincando de coisas. Quer ser um monte de coisas diferentes: faz de conta que é médica, faz de conta que é empregada. E quer ser vista: "olhe, mãe!". Quer ser elogiada, quer ser gostada. Essa é a idade em que as crianças ficam carentes.
-
-## O medo de cair
+### O medo de cair
 
 O signo de água não tem um significado próprio, como o de fogo. O de fogo significa a ação; o de terra, a matéria; o de ar, a relação, a palavra; o de água significa os três anteriores combinados. E, portanto, o que chamamos de emoção, de sentimento. O que é o sentimento humano? O sentimento é essa instância de significado que um determinado objeto, uma determinada pessoa ou uma determinada experiência toma para mim em relação à minha historicidade, à minha história passada.
 
@@ -98,7 +46,7 @@ Imagine que você tem um filho meio extrovertido, aquele menino que sorri para t
 
 A Casa IV diz respeito a esse procedimento: o de adquirir uma história pessoal em relação aos fatos passados que envolvem as minhas relações pessoais, a Casa III, os nomes que conheço, as figuras que povoam a minha mente; os bens pessoais e os objetos que conheço, as coisas com que tive contato e das quais, aliás, tirei os nomes, a Casa II; e, por fim, as minhas capacidades pessoais, a Casa I. A síntese dessas três coisas forma a quarta. E esse é o mecanismo do sentimento humano.
 
-## Um eu, as coisas, os outros eus
+### Um eu, as coisas, os outros eus
 
 Na Casa I, ganhamos um eu. Na Casa II, percebemos que existem outros objetos no mundo: além do eu, existe um mundo imediatamente circundante que pode se fundir a mim, principalmente pelo ato de comer. Depois, percebo que, para além de mim, existem no mundo outros eus. Quer dizer, as outras pessoas não são objetos, mas são também eus, para os quais as coisas com que estou me relacionando também são objetos. E, a partir do contato com essas coisas, vou guardando dentro de mim figuras das coisas, que é justamente a Casa IV: o ato de guardar figuras que ficam dentro de você.
 
@@ -108,7 +56,7 @@ Uma pessoa de quarta camada é uma pessoa para quem os únicos critérios de jul
 
 E, quando eu ainda não tenho essa capacidade por mim mesmo, quem é o meu passado? Os meus antepassados, a minha ascendência: o meu pai e a minha mãe, no fim das contas. Qual é, então, o papel do pai e da mãe na vida da criança? É transmitir-lhe esses elementos.
 
-## As figuras da alfabetização
+### As figuras da alfabetização
 
 A formação da imagem que eu tenho de mim mesmo no tempo depende do quê? Do que eu fiz, Casa I; do que eu tive, Casa II; do que eu relacionei, Casa III. Das figuras que fui capaz de apreender da realidade, ou seja, dos bens externos que consegui transformar em bens internos. Então, o processo de alfabetização e de contato com os primeiros elementos forma as imagens e as figuras com que a criança vai cristalizar a imagem que tem de quem ela é. Perceba como isso é grave.
 
@@ -122,7 +70,7 @@ Imagine que o seu filho sente saudade da mãe. Se está acostumado a uma linguag
 
 Por isso, tome cuidado com a escola em que você põe o seu filho, porque o que ele vai ver lá vai se tornar, em alguma medida, a síntese de quem ele é. Você precisa fazer essa escolha de maneira consciente.
 
-## A pontada no peito
+### A pontada no peito
 
 Quando você diz "estou sentindo uma queimação no peito", é claro que não está sentindo o seu peito queimar, especialmente se essa sensação não for física. Se você terminou um namoro, por exemplo, e diz "estou sentindo o meu peito doer, estou sentindo uma pontada no peito", o que está fazendo, no fim das contas? Está pegando algo que aconteceu emocionalmente, internamente, dentro de você, e atribuindo isso a uma imagem: uma pontada. O que uma ponta faz? Uma ponta incide sobre uma área com muita intensidade. É como se eu tomasse um golpe muito forte no peito. O que eu fiz? Primeiro, peguei um objeto, um lápis pontudo. Depois, peguei o nome dessa característica, dessa qualidade: pontudo. E agora expliquei o meu movimento interior por essa imagem.
 
@@ -132,11 +80,7 @@ A raiva é um movimento que sucede nesses momentos. Isso é fácil de observar q
 
 A memória fotográfica tem a ver com a Casa IV? Sim, também, mas não estritamente. O que seria o fotográfico? Lembrar da imagem do que você viu. Existem testemunhos técnicos que podemos indicar para isso: uma boa relação entre **Mercúrio** e a **Lua**, uma boa dignidade de Mercúrio e da Lua, uma Casa IV forte, o regente da IV forte. Tudo isso contribui, mas na prática é um mistério. Quando olhamos os prodígios de memória, as pessoas que têm grande memória, vemos que os testemunhos não são tão homogêneos assim.
 
-## Em busca do tempo perdido
-
-Com Saturno na IV em Câncer, é uma nostalgia infinita mesmo. Mas você pode ser como Marcel Proust. Olhe que engraçado: Marcel Proust, que tem tudo em Câncer na Casa IV, escreveu uma série de livros chamada *Em Busca do Tempo Perdido*. E, nesses romances, o que ele faz? Representa os estados interiores dos seus personagens no momento em que eles os sentem. O que faz com que Proust seja especialmente respeitado é essa capacidade: apresentar um personagem, representá-lo num estado interior, depois representá-lo em outro estado interior, e mostrar que o personagem não é nem o primeiro nem o segundo estado, mas aquela coisa permanente que ele é. Essa busca de quem sou eu, de refazer as minhas emoções, é uma coisa que Proust tinha, e tinha porque tinha tudo na IV em Câncer. Então, vantagem e desvantagem: essa busca pelo tempo perdido pode se tornar o seu grande romance.
-
-## O celeiro úmido
+### O celeiro úmido
 
 A Casa IV é a casa natural de **Câncer**, e Câncer é o signo da colheita, em que os primeiros frutos surgem na natureza e existe um ímpeto de tirar algo do mundo externo e trazê-lo para dentro do celeiro, onde você vai proteger esses bens dentro de você. Existe toda uma disciplina necessária para que essas coisas sejam guardadas, porque senão elas podem apodrecer. Podem ser tragadas pelas próprias qualidades do seu mundo interior, do seu celeiro. Se o seu celeiro for muito úmido (e o que é a umidade? são os sentimentos, as paixões), essa coisa que você colheu da realidade pode ser destruída, pode mofar dentro de você. Mas, fundamentalmente, essa operação fundamenta o ato de colher bens no mundo numa capacidade de receber, numa plasticidade psicológica, poderíamos dizer, que é o aspecto lunar, em relação à minha historicidade: a percepção que tenho de quem eu sou no tempo.
 
@@ -144,21 +88,7 @@ A Casa III é para fora, e a Casa IV é para dentro: você se volta a bens inter
 
 Até a Casa IV, a criança não tem interesse nenhum em aparecer para o mundo. Ela só importa para ela mesma. Por exemplo, a criança até aqui não tem vergonha de nada. Porque a vergonha é o quê? O medo do que os outros vão pensar de mim. E a criança ainda não tem uma imagem de quem ela é socialmente até a quarta camada. Esse ímpeto social surge na quinta camada, na adolescência.
 
-## Os signos no fundo do céu
-
-O signo da cúspide vai mostrar como é a sua Casa IV, a qualidade dessa área da sua vida. Se você tem **Capricórnio** na Casa IV, provavelmente sentiu a sua infância como um lugar meio austero, severo, distante. Se tem **Áries** na Casa IV, um lugar violento, impetuoso, com muito movimento, separações, coisas que acontecem de repente, em condições rápidas. E, no modo de guardar, Áries na IV é uma pessoa que não guarda as coisas com muita justeza, mas segue em frente; **Touro** na IV seria o devagar e sempre.
-
-Com **Virgem** na cúspide da IV, como é a vida interior da pessoa? É uma vida interior organizada. Ela busca organizar os próprios sentimentos, analisar os próprios sentimentos. É uma pessoa que busca sempre ser racional naquilo que sente.
-
-## Tudo era confusão na casa dos Oblónski
-
-Tolstói começa a sua obra nos apresentando à família dos Oblónski, com uma das frases mais famosas da história da literatura mundial: "Todas as famílias felizes são parecidas; cada família infeliz é infeliz a seu próprio modo. Tudo era confusão na casa dos Oblónski."
-
-E aqui já se manifesta um ponto muito importante sobre a escrita do Tolstói. Sendo virginiano, ele tem uma grande virtude, que é a de ser um estilista perfeito. Ele sabe dizer todas as coisas, tem o manuseio perfeito da palavra. E o lugar em que essa destreza literária, essa destreza linguística, parece se demorar, a zona de interesse sobre a qual ele escreve, é o seio familiar: a família como geradora de acontecimentos no mundo.
-
-E aqui você já nota qual é o valor da obra. Nós vivemos num tempo em que as pessoas acreditam que a família é um construto social: que as pessoas constroem família porque existe uma convenção social. Você, enquanto homem, foi levado a buscar um casamento, e você, como mulher, foi condicionada a isso. Só que o que o Tolstói vai propor é o contrário. Ele vai dizer que a sociedade é que é um construto familiar: é a partir da ação das famílias que a sociedade se tonifica. Ele vai apresentar a sociedade como um construto familiar.
-
-## Os dois botões
+### Os dois botões
 
 Quando você decide pensar fora da caixa, quando decide dar um passo um pouco maior, percebe que os seus familiares, os seus pais, os seus primos, os seus vizinhos, as pessoas que sempre cresceram próximas de você, parecem estar muito menos dispostas a ajudá-lo do que pessoas que lhe são desconhecidas. O que explica o fato de que essas pessoas parecem estar contra o nosso sucesso, contra o nosso crescimento, contra o nosso desenvolvimento?
 
@@ -171,3 +101,83 @@ Pergunte à sua mãe: a senhora tem dois botões para apertar. No primeiro, a se
 Por vezes você diz: os meus familiares não querem que eu cresça porque são egoístas, não se importam comigo. Mas pense no seguinte. Quando você decide tomar um risco e, antes de tomá-lo, comunica à sua mãe, ao seu pai, você está jogando nas costas dele a incumbência e o peso de lhe dar a anuência do que, para ele, pode ser a sua destruição. Câncer funciona sempre numa dinâmica de protetor e protegido: tudo o que Câncer rege é uma coisa fraca protegida por uma coisa forte. O bebê e a mãe, a costela e o órgão, o crânio e o cérebro, a gema do ovo e a casca. Na dinâmica da sua família hoje, você é a parte fraca que pede à parte forte proteção e apoio.
 
 O que eu sugiro é que você se comprometa com a consecução dos seus objetivos sem nunca exigir da sua família que o apoie. Ao contrário: seja um sujeito forte que realiza os seus objetivos enquanto presta à família a proteção, a ajuda, o ouvido de que ela precisa. Quando fizer isso, esse discurso de que a minha família está contra o meu sucesso vai parar de doer. A família é o seu porto seguro, o seu ponto mais baixo, e são as pessoas que vão estar sempre disponíveis para acolhê-lo sempre que você fracassar. Mas não espere deles que queiram que você se torne um bilionário, porque ser um bilionário envolve a possibilidade de você se tornar um mendigo. Quando a sua dinâmica no pensamento canceriano trocar, e você deixar de ser o órgão e se tornar a costela, deixar de ser o ovo e se tornar a casca, deixar de ser o cérebro e se tornar o crânio, isto é, deixar de ser o protegido e se tornar o protetor, você vai desenvolver força e oferecer essa força à sua família, em vez de chegar com um problema, com uma dor, com um sonho, e querer que os outros comprem o sonho que você está vendendo.
+
+## No céu
+
+### O fundo do céu
+
+A Casa IV começa no ponto mais baixo do céu, o **Fundo do Céu**, por onde o Sol passa à meia-noite. O Ascendente é onde o Sol nasce; o Descendente, onde ele se põe; o Meio do Céu, onde ele culmina ao meio-dia; e o Fundo do Céu, onde ele fica mais baixo. As quatro casas que começam nesses pontos, a I, a IV, a VII e a X, são as mais fortes do mapa.
+
+Por isso a Casa IV significa o que está enterrado, o que está fundo em você: a fundação, a base, a ancestralidade, a família. É a casa natal, aquela em que você nasceu e foi criado; a casa em que você mora agora é da Casa I. São as terras, os imóveis, os bens de raiz; e é também o fim das coisas. Na tradição, é a casa do pai.
+
+## No mapa
+
+### A Casa IV no mapa
+
+O signo da cúspide dá o tom da vida em família e da relação com as próprias raízes. O seu senhor, onde estiver, mostra onde esses assuntos se materializam, e a dignidade dele dá a força deles: o senhor da IV debilitado, numa casa difícil, tende a mostrar um pai fraco. Os planetas dentro da casa agem sobre o lar e sobre a memória. Saturno na IV, por exemplo, tende a dar uma relação difícil com a passagem do tempo: a pessoa quer reter o momento em que foi feliz, e ele já passou.
+
+A Casa IV se entende pela sua oposta, a **Casa X**. A IV é a vida escondida, privada; a X é a vida pública, o modo como o mundo o vê. Sair da IV para a X é sair do ponto mais baixo para o mais alto.
+
+De onde você vem não se escolhe. O que você faz com isso é obra da liberdade.
+
+### Exemplos
+
+A casa 4 em [Gêmeos](enciclopedia/signos/gemeos/) dá um ambiente familiar móbil, instável, com possíveis muitas mudanças ao longo da vida: uma vida familiar baseada no diálogo, na troca, na fala — as ideias vindas da família, e uma forte ligação entre a casa natal e a educação básica.
+
+### Os signos no fundo do céu
+
+O signo da cúspide vai mostrar como é a sua Casa IV, a qualidade dessa área da sua vida. Se você tem **Capricórnio** na Casa IV, provavelmente sentiu a sua infância como um lugar meio austero, severo, distante. Se tem **Áries** na Casa IV, um lugar violento, impetuoso, com muito movimento, separações, coisas que acontecem de repente, em condições rápidas. E, no modo de guardar, Áries na IV é uma pessoa que não guarda as coisas com muita justeza, mas segue em frente; **Touro** na IV seria o devagar e sempre.
+
+Com **Virgem** na cúspide da IV, como é a vida interior da pessoa? É uma vida interior organizada. Ela busca organizar os próprios sentimentos, analisar os próprios sentimentos. É uma pessoa que busca sempre ser racional naquilo que sente.
+
+## As imagens
+
+### O ursinho da avó
+
+Mais ou menos dos sete aos dez, onze anos, a criança mais ou menos entendeu as relações entre as relações. Se jogar o copo no chão, acontece isto; se puser o dedo na tomada, acontece aquilo. Mas suponha que você tenha recebido um ursinho de pelúcia da sua avó, e que tenha visto a sua avó morrer na sua frente. A vovó morreu e não vai voltar mais. Então você se apega àquele ursinho de pelúcia. Ele começa a ter um valor sentimental, subjetivo, para você. Esse é o ursinho que a vovó me deu quando eu tinha quatro anos; eu tinha muito medo de dormir sozinho e dormia abraçado com o meu ursinho; quando dormia abraçado com ele, conseguia ficar mais calmo lembrando da vovó, porque ele tinha o cheiro da vovó, e eu lembrava da comida da vovó. O seu ursinho é muito importante para você. Mas, quando o ursinho já tem seis, sete anos, o colega do lado vai dizer: "que feio, todo velho, desgastado, fedorento; por que você não compra um novo?" E você vai dizer: "Não! Esse é o ursinho que a vovó me deu! Ele me lembra a minha infância, todas as noites que passei com medo do bicho-papão embaixo da cama, e eu lembrava da vovó cantando a canção de ninar e dizendo: 'meu filho, pense no seu ursinho de pelúcia'."
+
+Desse modo, a Casa IV é a sua vida afetiva, a quarta coisa que vai se desenvolver na sua vida. Assim: as coisas têm um valor subjetivo para mim, mas os outros não se importam com isso. O colega se importa com um caderno de desenho que ganhou quando era criança, o primeiro que ganhou da mãe; mas, para ele, o ursinho que para você é tão importante não vale nada.
+
+É a quarta camada: quando você está experimentando o mundo com os seus desejos e as suas emoções. Você está pensando o mundo deste modo: isto aqui é importante para mim; eu provo isto, e isto provoca um movimento da minha alma, provoca uma memória, um sentimento, uma emoção em mim. E você percebe a importância subjetiva que um determinado objeto, uma determinada experiência, tem para você. A pessoa de quarta camada pensa assim. Tem o urso que ganhou da avó e quer que você atribua ao urso dela o mesmo valor que ela atribui. E a resposta é: "isso é muito importante para você, mas eu não ligo; não tenho nada a ver com isso; o problema é seu". A pessoa não consegue ter segurança de que o que é importante para ela só vale para ela, e não no universal. Isso é normal em crianças até os onze, doze anos. Depois dos doze, já não dá para ficar assim.
+
+### Na relojoaria do pai
+
+A Casa IV é aquela parte que desenvolve para você a vida subjetiva. É quando você é integrado ao lar e começa a conviver com os seus pais. É nesse período que, antigamente, as crianças iam aprender a profissão com o pai. Se o seu pai era relojoeiro, você ficava com ele na relojoaria para aprender a consertar relógio. Se era sapateiro, ficava com ele na sapataria para aprender a engraxar sapato. Aqui é quando você convive com a sua família natal, os seus pais, o domicílio pessoal, o seu lar. E é quando desenvolve o seu mundo interior.
+
+### A música do Cazuza
+
+Eu vou vivendo com os meus primos, brincando, acumulando experiências. Tenho essa curiosidade de ir para lá, ir para cá, essa mobilidade geminiana da criança que está o tempo todo pesquisando, pesquisando, pesquisando. Chega um momento em que faço onze, doze anos. Estou na escola, no sexto ano, no sétimo ano, até que um dia, numa sala de aula, numa atividade qualquer, uma professora põe uma música. E essa música é, digamos, "Exagerado", do Cazuza. Quando a professora põe "Exagerado", imediatamente penso: nossa, essa música me lembra aquela viagem que eu fiz com a minha família quando eu tinha sete anos; nós íamos e vínhamos ouvindo isso. E de repente você percebe que aquele universo simbólico, aqueles sinais, aquele som o transportam para outro ambiente. Inspiram-lhe um estado anímico específico.
+
+E você fica emocionado. Primeiro fecha os olhos, curte a música e lembra de como foi a sua viagem. E diz: vou contar a todo mundo como essa música é boa. Quando abre os olhos, está todo mundo olhando para você sem entender por que você está gostando daquela música, porque eles vão falar de como essa música é ruim: "esse cara era um péssimo músico; não, essa música é chata, essa música é de velho". E você vai dizer: "Mas como assim? Essa música tem sabor de infância. Vocês não lembram da infância quando ouvem essa música?" E um colega seu vai olhar para você e dizer: "Não, eu não lembro da minha infância. O que me lembra a minha infância é ouvir xote, baião, porque o meu pai, na minha infância, ouvia muito isso."
+
+E aí você vai perceber que, para além desse universo de signos e significados, existe uma posição subjetiva que você assume diante desses fatos. Para além da funcionalidade das coisas, para além do nome das coisas, para além das relações que as coisas têm umas com as outras, elas têm um valor. É aqui que o valor aparece pela primeira vez para você. Até esse terceiro estágio da vida, você não concebe valor para as coisas: só concebe funcionalidade, utilidade. Só pensa assim: "Pai, para que serve isto? Pai, para que isto? Para que isto?" A criança, quando tem sete, oito, nove anos, quer montar, combinar as coisas umas com as outras, mas não se apega emocionalmente a elas.
+
+O que é a valoração subjetiva? Isto aqui é uma caneta. A caneta serve para escrever: essa é a funcionalidade da caneta, a operacionalidade da caneta. É o valor objetivo da caneta. Mas essa caneta pode ser uma caneta especial para mim, porque foi o último presente que o meu pai me deu antes de eu sair da minha cidade natal; desde então não nos vimos, porque o meu pai é muito ocupado, e eu também, e por isso eu sempre lembro do dia em que ele me deu. Isso já não diz respeito ao objeto, à caneta. Diz respeito à memória que é evocada em você, a essa vivência das emoções: você recobrar uma coisa, um ato que aconteceu.
+
+### A tesoura emprestada
+
+Por que existe essa ideia da quarta camada como ofensa? Por que é ruim ser quarta camada quando se é adulto? Nos estágios da vida, você entra na quarta camada quando é criança, e nessa época você precisa de validação, precisa se sentir feliz, precisa se sentir emocionalmente gratificado.
+
+Podemos dizer que o objetivo e o sofrimento da criança na primeira camada é dominar o movimento do próprio corpo, e ela sofre porque não domina. O objetivo e o sofrimento da criança na segunda camada da personalidade é dominar os seus gostos, relacionar-se com aquilo de que gosta e eliminar aquilo de que não gosta. O objetivo e o sofrimento da criança na terceira camada é relacionar-se com os nomes e com as próprias relações, inserir-se no ambiente imediato em que vive, aprender o nome das coisas, falar, expressar-se, falar e ouvir. O objetivo da Casa IV é a satisfação pessoal: o sentir que está feliz, o desejar e ter o seu desejo cumprido. Não mais no nível objetivo, lá na Casa II. Lá na Casa II eu sentia fome e queria comer. Agora, na Casa IV, também sinto fome, também sinto uma necessidade, sinto que estou incompleto de uma coisa de que preciso ser preenchido; mas essa fome já não é uma coisa física. É de um estado anímico, de uma coisa que eu chamo de felicidade, de satisfação pessoal.
+
+Por que a pessoa de camada quatro é, nesse sentido, uma pessoa inferior? Porque é uma pessoa que, quando está no trabalho, vai pensar a sua relação com o colega de trabalho em função das suas satisfações pessoais. Pedi ao fulano que me emprestasse a tesoura, e ele disse: "Espere, daqui a pouco você usa, estou ocupado, é rapidinho." Eu não gostei do modo como o fulano falou, e então comecei a me sentir negado por ele, entristecido por ele. É uma pessoa que leva muito a sério o seu mundo interior: os seus desejos, os seus anseios, as suas aspirações, os seus temores, a sua atmosfera psicológica, os seus estados passageiros. Quando está irritada, fica muito irritada: "eu não aguento mais". Quando está triste, está muito triste: "por que a vida é assim? Por que comigo? Por que eu?"
+
+E a criança, nesse estágio, está brincando de coisas. Quer ser um monte de coisas diferentes: faz de conta que é médica, faz de conta que é empregada. E quer ser vista: "olhe, mãe!". Quer ser elogiada, quer ser gostada. Essa é a idade em que as crianças ficam carentes.
+
+## Nos livros e na vida
+
+### Machado
+
+O Machado é um simbolista primoroso. É difícil entender o simbolismo ali porque ele não usa o simbolismo como recurso estilístico, mas como linguagem ocasional, cotidiana: Machado pressupõe simbolismo o tempo todo. Se quer falar de uma experiência mística, sempre remete ao alto (montanhas, picos, Alpes etc.) ou a ambientes de tentação (florestas, desertos, ilhas isoladas etc.). Mas você nem percebe, porque ele não usa isso como metáfora: às vezes só coloca a ilha lá como cenário, como é uma casa num mapa. Aí você acaba "olhando para os planetas nos signos" (o alferes de "O Espelho" é um Saturno em Câncer, a "alma exterior" etc.) e não vê que a própria circunstância já é uma situação perfeita de Casa IV: o homem na casa da tia que o chama por um título e que lhe confere uma identidade desde fora, à qual ele se agarra e da qual depende.
+
+### Em busca do tempo perdido
+
+Com Saturno na IV em Câncer, é uma nostalgia infinita mesmo. Mas você pode ser como Marcel Proust. Olhe que engraçado: Marcel Proust, que tem tudo em Câncer na Casa IV, escreveu uma série de livros chamada *Em Busca do Tempo Perdido*. E, nesses romances, o que ele faz? Representa os estados interiores dos seus personagens no momento em que eles os sentem. O que faz com que Proust seja especialmente respeitado é essa capacidade: apresentar um personagem, representá-lo num estado interior, depois representá-lo em outro estado interior, e mostrar que o personagem não é nem o primeiro nem o segundo estado, mas aquela coisa permanente que ele é. Essa busca de quem sou eu, de refazer as minhas emoções, é uma coisa que Proust tinha, e tinha porque tinha tudo na IV em Câncer. Então, vantagem e desvantagem: essa busca pelo tempo perdido pode se tornar o seu grande romance.
+
+### Tudo era confusão na casa dos Oblónski
+
+Tolstói começa a sua obra nos apresentando à família dos Oblónski, com uma das frases mais famosas da história da literatura mundial: "Todas as famílias felizes são parecidas; cada família infeliz é infeliz a seu próprio modo. Tudo era confusão na casa dos Oblónski."
+
+E aqui já se manifesta um ponto muito importante sobre a escrita do Tolstói. Sendo virginiano, ele tem uma grande virtude, que é a de ser um estilista perfeito. Ele sabe dizer todas as coisas, tem o manuseio perfeito da palavra. E o lugar em que essa destreza literária, essa destreza linguística, parece se demorar, a zona de interesse sobre a qual ele escreve, é o seio familiar: a família como geradora de acontecimentos no mundo.
+
+E aqui você já nota qual é o valor da obra. Nós vivemos num tempo em que as pessoas acreditam que a família é um construto social: que as pessoas constroem família porque existe uma convenção social. Você, enquanto homem, foi levado a buscar um casamento, e você, como mulher, foi condicionada a isso. Só que o que o Tolstói vai propor é o contrário. Ele vai dizer que a sociedade é que é um construto familiar: é a partir da ação das famílias que a sociedade se tonifica. Ele vai apresentar a sociedade como um construto familiar.

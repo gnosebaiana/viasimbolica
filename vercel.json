@@ -39,6 +39,15 @@
           "value": "noindex, nofollow"
         }
       ]
+    },
+    {
+      "source": "/temp/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
     }
   ]
 }

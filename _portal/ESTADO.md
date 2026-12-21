@@ -105,6 +105,73 @@ Ele faz a curadoria depois. Meta: os 204 verbetes, em várias sessões; os 36 de
 - CNPJ 60.541.444/0001-66 na seção "Quem cuida dos dados". Em aberto: e-mail de contato (hoje só o WhatsApp).
   Se o pixel da Meta for carregado, mudar a página antes e pedir licença (banner).
 
+## Pente fino e parte mecânica (21/12/2026)
+- Revisão do portal inteiro (20/12) e plano para subir até 27/12; o Guiga mandou começar pela parte mecânica.
+- Fundamentos: as 155 seções do índice da Enciclopédia (conteudo/indices/enciclopedia.md, apagado) foram para
+  conteudo/fundamentos/<slug>.md, 9 páginas em /enciclopedia/fundamentos/ (ordem em dados.py FUNDAMENTOS):
+  simbolo, pensar, cosmos, ano, leitura, liberdade, psicologia, fe, artes. Texto intacto; títulos, resumos e
+  figuras das 9 páginas são provisórios (meus). O índice da Enciclopédia ficou com as grades e um bloco
+  "Antes dos verbetes" (164 mil px de altura → 6 mil; no celular, 315 mil → 10 mil). Fundamentos entram no
+  rodapé, no mapa do portal, na busca, no sitemap e no "Onde o termo aparece".
+- Verbetes: as seções dos 31 verbetes de planeta, signo e casa foram agrupadas em partes fixas (## parte,
+  ### seção), sem mudar o texto. Planeta: O princípio, No céu, A condição, No mapa, As imagens, Nos livros e na
+  vida. Signo: O princípio, A estação, Os regentes, O tipo, As imagens, Nos livros e na vida. Casa: O campo,
+  No céu, No mapa, As imagens, Nos livros e na vida. Parte vazia não aparece. Aspectos ficaram como estavam.
+  A classificação (agentes, conferida por script) está nos próprios .md: para mover uma seção, mova o bloco ###.
+- Celular: menu com botão (sem JavaScript, os links seguem à vista); Quadro e "Neste verbete" antes do texto,
+  o sumário fechado; no computador, nada mudou de lugar.
+- Escola: escola/index.html, temp/engenho e o noindex de /temp vieram do main (as correções de 20/12). O cartão
+  da Escola em A casa diz o mesmo que a página (inscrições em janeiro de 2027, Ivan Ilitch).
+- [CONFERIR] não sai mais no site (o gerador tira o marcador fora da prévia). O único que aparecia ("relvado
+  viçoso", fundamentos/ano) foi tirado do texto: conferir a palavra na fonte.
+- Sinais dos agentes para a curadoria (só marcados, nada tirado):
+  - jupiter, "O brilho que irradia": anedota pessoal (olhar Vênus e tentar se apaixonar); mistura sanguíneo, signos e brilho
+  - jupiter, "O elefante": anedota pessoal ('conheci um bispo em Salvador')
+  - lua, "A esfera mais próxima": repete a ideia de 0 (primeiro degrau, esfera mais próxima)
+  - lua, "O galho e o tronco": repete 'satélite de um satélite' de 1
+  - lua, "Estar azul": repete 6 (estamos dentro do sentimento) e 2
+  - lua, "A órbita de um sol": fala muito pessoal ('a minha fé', Cristo)
+  - sol, "A alma em que ninguém governa": repete 0 (Sol no meio da escada, governa) em tom de anedota
+  - sol, "O Sol que não cessa": repete 2 (luz e calor)
+  - mercurio, "No meio da cruz": repete em parte 9 (frio e seco, masculino/feminino)
+  - mercurio, "O beijo com baba": repete a idade de 13 (bebê/criança)
+  - casa-1, "Alguma coisa antes": fala pessoal (exemplos com 'eu, Guilherme', esposa, filho)
+  - casa-1, "A autoestima é uma biografia": fala de consultório em 1ª pessoa ('ouço nas consultas'); ensaio sobre autoestima, tom de opinião
+  - casa-1, "Quem é você?": continuação do ensaio da autoestima, tom de autoajuda ('quem é você?')
+  - casa-3, "Os nomes de Adão": repete a ideia de casa-3#1 (saber o nome é ter à mão)
+  - casa-3, "O garçom e a cadeira": tom de crônica pessoal (Patti Smith, 'os chatos somos nós'); menção a Instagram
+  - casa-4, "O celeiro úmido": repete casa-4#1 (casa natural de Câncer, colheita, celeiro)
+  - casa-4, "Os dois botões": conselho de autoajuda sobre família, tom pessoal
+  - casa-5, "O sexo e a Casa V": polêmica ('degeneração moderna'); curta e repete ideias de 5#5
+  - casa-5, "Quem paga a festa": polêmica sobre valores sexuais modernos; fala longa e pessoal
+  - casa-7, "A mulher como ilusão": polêmica (a mulher como ilusão do homem, Ortega y Gasset), 806 palavras
+  - casa-8, "Atrás da porta": fala muito pessoal (hábito do autor de olhar atrás da porta)
+  - casa-9, "A casa IX e a casa III": repete casa-9#0 (III x IX, conhecimento necessário x desnecessário)
+  - casa-10, "O chamado": crítica ao 'astrólogo moderno', tom de opinião
+  - casa-11, "Depois da minha morte": fala pessoal ('eu, Guilherme, fundei uma universidade')
+  - touro, "O gosto": frase de stories: "Digo e repito: vão nas taurinas"
+  - touro, "Um mundo de Casa II": crítica de costumes/polêmica ("mulheres de 50, 60 anos que ficam se esticando")
+  - escorpiao, "Vênus em Escorpião": parêntese "Freud explica" (tom de stories)
+  - escorpiao, "A revolta que não vai até o fim": polêmica leve (uso de drogas explicado pela revolta)
+  - escorpiao, "Os que correm para a sujeira": fala muito pessoal em 1ª pessoa (relato de escolher ser terapeuta, histórias macabras)
+  - libra, "Libra no mapa": comentário político atual sobre Lula (polêmica)
+  - libra, "O quadro e a ideia do quadro": fala pessoal: "teoria minha, original minha; nunca vi nenhum autor falar isso"
+  - leao, "Mike Tyson e Putin": comparação anedótica Tyson/Putin (entrevista), repete Áries #1 e Leão #3/#4
+  - aries, "O signo hipermacho": Tyson e Putin, repetido em Leão #4/#9 (e polêmica política)
+  - cancer, "A banheira": repete Câncer #9 (imagem da banheira)
+  - peixes, "A dança da chuva": exemplo de sitcom admitido como "tosco" (How I Met Your Mother)
+  - virgem, "O olho virginiano": trecho "um aluno meu resumiu..." (fala pessoal de aula)
+  - fundamentos/simbolo, "Um Zodíaco dentro de você": frase de stories, poética e pessoal
+  - fundamentos/leitura, "É olho": anedota curta de um mapa em atendimento, sem doutrina
+  - fundamentos/pensar, "O suco gástrico": anedota sobre como o brasileiro estuda, tom de conselho
+  - fundamentos/artes, "A playlist da academia": polêmica sobre rap e funk
+  - fundamentos/artes, "A prisão na horizontalidade": polêmica sobre funk
+  - fundamentos/psicologia, "A parceira que não lê": conselho de relacionamento, muito pessoal
+  - fundamentos/artes, "O livro do seu signo": indicação de livros por signo, lista de gosto pessoal
+  - fundamentos/simbolo, "Esquecido, não destruído": depoimento pessoal de conversão à cosmovisão
+  - fundamentos/cosmos, "O piano sem a orquestra": digressão com lista de intérpretes de Rachmaninoff, gosto pessoal
+  - fundamentos/simbolo, "O quadro aponta para o artista": fala pessoal ('sou um homem do quotidiano'), tom de texto de rede
+
 ## A fazer (lista completa, 19/12)
 Decisões do Guiga:
 - Rever os textos provisórios (36 de base, 168 cruzamentos, biografias, introduções, Tetrabiblos I, 1) e fazer a curadoria.

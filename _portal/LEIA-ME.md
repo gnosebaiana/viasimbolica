@@ -16,7 +16,8 @@ O portal é gerado por `build.py` a partir de arquivos de texto. Para mudar uma 
 | Carta inteira | `conteudo/cartas/<n>.md` | `/correspondencias/<n>-<slug>/` |
 | Termo do glossário | `conteudo/glossario/<slug>.md` | `/enciclopedia/glossario/<slug>/` |
 | Autor | `conteudo/autores/<slug>.md` | `/biblioteca/autores/<slug>/` |
-| Texto das páginas de índice | `conteudo/indices/<nome>.md` (`enciclopedia`, `signos-doze-momentos`, `signos-um-aviso`) | `/enciclopedia/`, `/enciclopedia/signos/` |
+| Fundamentos | `conteudo/fundamentos/<slug>.md` (ordem em `dados.py`, `FUNDAMENTOS`) | `/enciclopedia/fundamentos/<slug>/` |
+| Texto das páginas de índice | `conteudo/indices/<nome>.md` (`signos-doze-momentos`, `signos-um-aviso`) | `/enciclopedia/signos/` |
 
 O que não é texto corrido fica em `dados.py`: os sete planetas, os doze signos, as casas, os aspectos, as dignidades, as cartas (título e primeira frase), as aulas (vídeos do YouTube), a biblioteca (obras, livros e sumários), os autores, a lista do glossário e os produtos.
 
@@ -34,6 +35,13 @@ Texto. **Lua**, **Áries**, **Casa I**, **Trígono** em negrito viram link para 
 ```
 
 Os modelos de cada tipo, com as seções-padrão, estão em `conteudo/_modelos/`.
+
+Nos planetas, signos e casas, o corpo se divide em partes fixas (`## `) e, dentro delas, em seções (`### `):
+- planeta: O princípio, No céu, A condição, No mapa, As imagens, Nos livros e na vida;
+- signo: O princípio, A estação, Os regentes, O tipo, As imagens, Nos livros e na vida;
+- casa: O campo, No céu, No mapa, As imagens, Nos livros e na vida.
+
+Seção nova entra com `### Título` dentro da parte certa. O sumário "Neste verbete" mostra as partes e as seções.
 
 ## O esqueleto
 
