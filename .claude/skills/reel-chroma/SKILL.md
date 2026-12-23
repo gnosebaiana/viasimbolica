@@ -1,14 +1,33 @@
 ---
 name: reel-chroma
-description: Edita os Reels de Guiga gravados em chroma key (fundo verde) no padrão aprovado da série da Via Simbólica, com cortes justos, legenda, colagem flamenga, zooms nas palavras-chave e trilha instrumental discreta. Use quando ele mandar um vídeo em chroma key ou fundo verde, falar no próximo vídeo da série, em "reel chroma" ou pedir ajuste em um deles.
+description: Edita os Reels que Guiga grava todo dia em chroma key (fundo verde), do roteiro no Notion e do vídeo bruto no Drive até o reel pronto, no padrão aprovado da Via Simbólica (cortes justos, legenda, colagem flamenga, zooms nas palavras-chave, trilha instrumental discreta). Use sempre que ele disser que subiu, gravou ou quer editar um vídeo ou reel, falar em chroma key, fundo verde, "o vídeo de hoje", no próximo vídeo da série ou no roteiro dele, ou pedir ajuste em um reel já editado.
 ---
 
 # Reel em chroma key
 
-Padrão aprovado em 23/12/2026 no primeiro vídeo (Áries, Leão e Sagitário: 2min48 de bruto, 55 s no ar).
+Padrão aprovado em 23/12/2026 no primeiro vídeo (Áries, Leão e Sagitário: 2min48 de bruto, 55 s no ar, publicado).
 A regra que decide tudo: **o vídeo peca por excesso, não por falta**. A dinâmica vem dos cortes; imagem, som e movimento só entram onde significam algo.
 
 Carregue antes a skill `identidade-via-simbolica` (cores, fontes, figuras).
+
+## De onde vem cada coisa
+Buscar as três sem perguntar. Só perguntar se faltar uma delas ou se não der para saber qual vídeo é.
+
+1. **Roteiro, no Notion:** Casa 5 (obras, criações) › **Roteiros**, uma página por vídeo, com o tema no título. É a fonte do texto: dele saem a grafia das legendas, a ordem das ideias e a conferência das falas.
+   - **O que está em negrito no roteiro é palavra-chave**: vai grande e em dourado, com zoom.
+   - Ele improvisa. Se a fala e o roteiro divergem, a legenda segue a fala.
+2. **Vídeo bruto, no Drive:** Conteúdo › Instagram › **Reels chroma key**. O nome do arquivo é um código, sem o tema: pegar o mais recente e confirmar pela transcrição que é o do roteiro.
+   - Achar o id pelo conector do Drive. O conector só baixa até 10 MB, então baixar por link:
+     `curl -L -o src.mp4 "https://drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t"`
+   - Se vier uma página HTML em vez do vídeo, o acesso por link está fechado: pedir que ele abra como **Leitor**, nunca Editor.
+3. **Padrão e motor, no GitHub:** esta skill.
+
+O repositório é público: nunca gravar nele links ou ids do Drive e do Notion, roteiros ainda não publicados nem vídeos.
+
+Hosts que o ambiente precisa liberar: `drive.google.com`, `drive.usercontent.google.com`, `www.wga.hu`.
+
+## Entrega
+O MP4 pronto para postar, com uma lista curta do que foi escolhido. Quando ele aprovar uma mudança de padrão, atualizar este arquivo no mesmo dia.
 
 ## Cortes
 - Nunca mostrar Guiga se abaixando ou levantando para ler o roteiro. Conferir o primeiro e o último quadro de cada trecho.
@@ -49,4 +68,3 @@ Trabalhar numa cópia de `motor/` no scratchpad, nunca no repositório.
 6. Conferir: folha a cada 0,5 s do vídeo final, quadros de cada transição, volume, e transcrição do vídeo pronto contra o roteiro.
 
 O áudio não pode ser ouvido por Claude: dizer isso e pedir que ele escute no celular e com fone.
-O conector do Drive só baixa até 10 MB; para o bruto, a pasta precisa estar aberta por link.
