@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Escola LiterAstro · matrícula de 2027</title>
-<meta name="description" content="Quatro livros em 2027, lidos ao vivo, pela internet, com a astrologia como linguagem. Plano mensal a R$ 69,90 e anual a R$ 690. A primeira aula é na segunda, 11 de janeiro.">
+<meta name="description" content="Quatro livros em 2027, lidos ao vivo, pela internet, com a astrologia como linguagem. Plano anual a R$ 690 e mensal a R$ 69,90. A primeira aula é na segunda, 11 de janeiro.">
 <link rel="canonical" href="https://www.viasimbolica.com.br/escola/matricula/">
 <link rel="icon" href="/escola/img/simbolo-vinho.svg" type="image/svg+xml">
 <meta name="theme-color" content="#8f314c">
@@ -32,7 +32,8 @@
       pelo endereço do checkout (pay.kiwify.com.br) e apague os avisos. Enquanto não houver link, os botões
       abrem o WhatsApp da secretaria. O checkout tem de ser o do produto novo, com os preços desta página.
    2. [PARCELAMENTO DO ANUAL]: o número de parcelas e o valor de cada uma, como aparecem na Kiwify. Leia
-      antes o item do parcelamento nas notas.
+      antes o item do parcelamento nas notas. [PREÇO DOS PLANOS], abaixo dos dois cartões: uma sugestão de
+      preço à espera da decisão do Guilherme; decidida, o aviso sai (o detalhe está nas notas).
    3. [FORMAS DE PAGAMENTO] e [TROCA DE PLANO]: nas perguntas frequentes.
    4. [ASTROLOGIA GRAVADA E MANUAL PRÁTICO], [AS AULAS QUE FALTAM DAS 12 CASAS] e [VALOR DA ESTANTE]:
       o que a estante traz e quanto ela vale.
@@ -109,6 +110,7 @@ img{max-width:100%}
 .botao{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:6px 34px;border:0;border-radius:999px;font-family:var(--apoio);font-weight:700;font-size:14px;line-height:1.25;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;text-align:center;cursor:pointer;background:linear-gradient(180deg,var(--vinho),var(--vinho2));color:var(--papel);transition:transform .25s var(--sai)}
 .botao.ouro{background:var(--ouro);color:var(--tinta)}
 .botao.sobre{background:var(--papel);color:var(--vinho2)}
+.botao.vazado{background:none;box-shadow:inset 0 0 0 1.5px var(--vinho);color:var(--vinho2)}
 .botao.menor{min-height:44px;padding:4px 22px;font-size:12.5px}
 @media (hover:hover) and (pointer:fine){.botao:hover{transform:translateY(-2px)}}
 .botao:active{transform:scale(.97);transition-duration:.12s}
@@ -128,6 +130,9 @@ img{max-width:100%}
 .barra ul a:hover{color:var(--vinho)}
 .barra .botao{flex:none;white-space:nowrap}
 .barra .b-preco{display:none;font:500 14px/1.3 var(--apoio);font-variant-numeric:lining-nums}
+.barra .b-preco b,.barra .b-preco span{display:block}
+.barra .b-preco b{font-weight:700}
+.barra .b-preco span{color:var(--suave)}
 /* A faixa da barra fica reservada tanto para as âncoras quanto para o foco do teclado. */
 html{scroll-padding-top:64px}
 
@@ -242,8 +247,8 @@ html{scroll-padding-top:64px}
 .pilha tbody th span{display:block;margin-top:3px;font-size:17.5px;line-height:1.45;color:var(--suave)}
 .pilha td{border-top:1px solid var(--linha);font:700 12px/1 var(--apoio);letter-spacing:.14em;text-transform:uppercase;color:var(--vinho)}
 .pilha td.n{color:var(--suave);font-weight:500}
-.pilha thead th:last-child,.pilha td:last-child{background:var(--cartao);border-left:1px solid var(--linha);border-right:1px solid var(--linha)}
-.pilha thead th:last-child{border-top:1px solid var(--linha);border-radius:8px 8px 0 0;color:var(--vinho)}
+.pilha thead th:nth-child(2),.pilha td:nth-child(2){background:var(--cartao);border-left:1px solid var(--linha);border-right:1px solid var(--linha)}
+.pilha thead th:nth-child(2){border-top:1px solid var(--linha);border-radius:8px 8px 0 0;color:var(--vinho)}
 .pilha tbody tr:last-child>*{border-bottom:1px solid var(--linha)}
 .conta{max-width:640px;margin:48px auto 0;text-align:left}
 .conta>div{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:14px 0;border-top:1px solid var(--linha)}
@@ -261,16 +266,26 @@ html{scroll-padding-top:64px}
 .oferta .maria{grid-area:maria;justify-self:start}
 .oferta .cabeca>div{grid-area:texto;padding-bottom:8px}
 .oferta .cabeca .rotulo{margin-bottom:16px}
-.planos{max-width:900px;margin:44px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:20px;text-align:left}
-.plano{display:flex;flex-direction:column;padding:36px 32px 30px}
+/* O plano anual vem primeiro e ocupa o cartão em vinho; o mensal fica embaixo, mais discreto. Em cada cartão,
+   o preço e o botão ficam à esquerda e a lista do que entra, à direita; no celular, uma coluna só. */
+.planos{max-width:900px;margin:44px auto 0;display:grid;gap:20px;text-align:left}
+.plano{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto 1fr;grid-template-areas:"cabeca lista" "pe lista";column-gap:48px;padding:40px 40px 34px}
+.plano .p-cabeca{grid-area:cabeca}
+.plano .p-lista{grid-area:lista}
+.plano .selo{display:inline-block;margin-bottom:16px;padding:6px 14px;border-radius:999px;background:var(--papel);color:var(--vinho2);font:700 11.5px/1.3 var(--apoio);letter-spacing:.16em;text-transform:uppercase}
 .plano.anual{background:linear-gradient(180deg,var(--vinho),var(--vinho2)) border-box;color:var(--papel);border-color:transparent}
 .plano h3{font-family:var(--apoio);font-weight:500;font-size:13px;line-height:1.5;letter-spacing:.18em;text-transform:uppercase;color:var(--vinho)}
 .plano.anual h3{color:var(--papel)}
 .preco{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin-top:16px;font:600 76px/1 var(--titulo);font-variant-numeric:lining-nums}
 .preco small{font-size:30px}
 .preco span{font:500 14px/1.3 var(--apoio);letter-spacing:.03em;opacity:.85}
+.plano.mensal .preco{font-size:56px}
+.plano.mensal .preco small{font-size:24px}
 .plano .resumo{margin-top:12px;font-family:var(--titulo);font-style:italic;font-size:25px;line-height:1.25}
-.entra{margin-top:22px;border-top:1px solid var(--linha)}
+.plano .ganho{margin-top:20px;border-top:1px solid rgba(246,240,230,.3)}
+.plano .ganho li{padding:11px 0;border-bottom:1px solid rgba(246,240,230,.3);font-size:19px;line-height:1.4}
+.plano .ganho b{font-weight:600}
+.entra{border-top:1px solid var(--linha)}
 .entra li{position:relative;padding:11px 0 11px 30px;border-bottom:1px solid var(--linha);font-size:18.5px;line-height:1.4}
 .entra li::before{content:"";position:absolute;left:3px;top:19px;width:13px;height:7px;border:solid var(--vinho);border-width:0 0 1.6px 1.6px;transform:rotate(-45deg)}
 .entra li.fora{color:var(--suave)}
@@ -279,8 +294,9 @@ html{scroll-padding-top:64px}
 .plano.anual .entra li::before{border-color:var(--papel)}
 .plano .prazo{margin-top:18px;font-size:17.5px;line-height:1.45}
 .plano .prazo+.prazo{margin-top:8px}
-.plano .pe{margin-top:auto;padding-top:26px}
+.plano .pe{grid-area:pe;align-self:end;padding-top:26px}
 .plano .botao{width:100%}
+.oferta>.falta{display:block;max-width:640px;margin:28px auto 0}
 .oferta .nota{max-width:640px;margin:34px auto 0}
 .oferta .nota a{color:var(--vinho)}
 
@@ -363,7 +379,9 @@ html{scroll-padding-top:64px}
   html{scroll-padding-top:0;scroll-padding-bottom:68px}
   .oferta .cabeca{grid-template-columns:1fr 1fr;grid-template-areas:"anjo maria" "texto texto";gap:26px 30px}
   .oferta .cabeca img{height:min(176px,44vw)}
-  .planos{grid-template-columns:1fr;max-width:480px}
+  .planos{max-width:480px}
+  .plano{grid-template-columns:1fr;grid-template-rows:auto;grid-template-areas:"cabeca" "lista" "pe";padding:36px 32px 30px}
+  .plano .p-lista{margin-top:22px}
   .dupla{grid-template-columns:1fr;max-width:640px}
 }
 @media (max-width:760px){
@@ -402,7 +420,7 @@ html{scroll-padding-top:64px}
   .campo input{min-height:48px;padding:9px 12px}
   .miudo{font-size:15px}
 }
-@media (max-width:360px){.botao{padding-left:16px;padding-right:16px;letter-spacing:.06em}.preco{font-size:58px}}
+@media (max-width:360px){.botao{padding-left:16px;padding-right:16px;letter-spacing:.06em}.preco{font-size:58px}.plano.mensal .preco{font-size:48px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 <noscript><style>.aviso-caixa form{display:none}</style></noscript>
@@ -418,7 +436,7 @@ html{scroll-padding-top:64px}
     <li><a href="#semana">A semana</a></li>
     <li><a href="#duvidas">Dúvidas</a></li>
   </ul>
-  <p class="b-preco">A partir de R$&nbsp;69,90 por mês</p>
+  <p class="b-preco"><b>Anual: R$&nbsp;690</b> <span>Mensal: R$&nbsp;69,90</span></p>
   <a class="botao menor" href="#planos">Ver os planos</a>
 </nav>
 
@@ -673,6 +691,7 @@ html{scroll-padding-top:64px}
       <p class="falta">[AS AULAS QUE FALTAM DAS 12 CASAS] Quando e como entram as oito que faltam.</p>
     </div>
   </div>
+  <a class="botao" href="#planos">Ver o plano anual</a>
 </section>
 
 <section class="faixa vinho mestre" id="guilherme">
@@ -694,9 +713,9 @@ html{scroll-padding-top:64px}
     <h2>Tudo o que entra em cada plano</h2>
   </div>
   <table class="pilha">
-    <caption>O que entra no plano mensal e no plano anual</caption>
+    <caption>O que entra no plano anual e no plano mensal</caption>
     <thead>
-      <tr><th scope="col">Item</th><th scope="col">Mensal</th><th scope="col">Anual</th></tr>
+      <tr><th scope="col">Item</th><th scope="col">Anual</th><th scope="col">Mensal</th></tr>
     </thead>
     <tbody>
       <tr><th scope="row"><b>Os quatro Seminários, ao vivo</b> <span>Quarenta semanas de leitura. Duas aulas por semana, às segundas e quartas, das 20h às 22h.</span></th><td>Sim</td><td>Sim</td></tr>
@@ -706,8 +725,8 @@ html{scroll-padding-top:64px}
       <tr><th scope="row"><b>O Cine LiterAstro</b> <span>Uma vez por mês, o encontro em torno de um filme.</span></th><td>Sim</td><td>Sim</td></tr>
       <tr><th scope="row"><b>O Suporte</b> <span>Transcrições, material de apoio e bibliografia.</span></th><td>Sim</td><td>Sim</td></tr>
       <tr><th scope="row"><b>A turma</b> <span>No Discord, onde são as aulas, e no WhatsApp, onde chegam os avisos.</span></th><td>Sim</td><td>Sim</td></tr>
-      <tr><th scope="row"><b>A Astrologia gravada</b> <span>Cosmovisão, simbolismo e técnica. Novas aulas entram ao longo do ano.</span></th><td class="n">Não</td><td>Sim</td></tr>
-      <tr><th scope="row"><b>A estante</b> <span>A Psicologia das 12 Casas, Manual Prático de Astrologia, Astrologia em 4 Atos e Espelho de Vênus.</span></th><td class="n">Não</td><td>Sim</td></tr>
+      <tr><th scope="row"><b>A Astrologia gravada</b> <span>Cosmovisão, simbolismo e técnica. Novas aulas entram ao longo do ano.</span></th><td>Sim</td><td class="n">Não</td></tr>
+      <tr><th scope="row"><b>A estante</b> <span>A Psicologia das 12 Casas, Manual Prático de Astrologia, Astrologia em 4 Atos e Espelho de Vênus.</span></th><td>Sim</td><td class="n">Não</td></tr>
     </tbody>
   </table>
   <dl class="conta">
@@ -729,44 +748,63 @@ html{scroll-padding-top:64px}
     <img class="maria" src="/escola/img/maria-anunciacao.webp" alt="" width="671" height="900" loading="lazy" decoding="async">
   </div>
   <div class="planos">
-    <article class="cartao plano">
-      <h3>Plano mensal</h3>
-      <p class="preco"><small>R$</small>69,90 <span>por mês</span></p>
-      <p class="resumo">Os Seminários e a turma.</p>
-      <ul class="entra">
-        <li>Os quatro Seminários, ao vivo, com a gravação de cada aula</li>
-        <li>O trecho e o áudio de cada dia</li>
-        <li>O texto semanal</li>
-        <li>O Cine LiterAstro e o Suporte</li>
-        <li>A turma, no Discord e no WhatsApp</li>
-        <li class="fora">Sem a Astrologia gravada</li>
-        <li class="fora">Sem a estante</li>
-      </ul>
-      <p class="prazo">Renova-se todo mês. Você cancela quando quiser, sem multa.</p>
-      <div class="pe">
-        <a class="botao" data-plano="mensal" href="https://wa.me/557192469207?text=Ol%C3%A1.%20Quero%20me%20matricular%20no%20plano%20mensal%20da%20Escola%20LiterAstro.">Quero o plano mensal</a>
-        <p class="falta">[LINK DO CHECKOUT MENSAL] Enquanto não houver, este botão abre o WhatsApp.</p>
-      </div>
-    </article>
     <article class="cartao plano anual">
-      <h3>Plano anual</h3>
-      <p class="preco"><small>R$</small>690 <span>por 12 meses</span></p>
-      <p class="resumo">Tudo o que a Escola tem.</p>
-      <ul class="entra">
-        <li>Tudo o que está no plano mensal</li>
-        <li>A Astrologia gravada: cosmovisão, simbolismo e técnica</li>
-        <li>As novas aulas de Astrologia que entrarem ao longo do ano</li>
-        <li>A estante: A Psicologia das 12 Casas, Manual Prático de Astrologia, Astrologia em 4 Atos e Espelho de Vênus</li>
-      </ul>
-      <p class="prazo">Vale por 12 meses a partir da sua entrada. À vista, equivale a R$&nbsp;57,50 por mês.</p>
-      <p class="prazo">Nos primeiros 7 dias, você pode desistir; depois deles, não há reembolso, e o acesso segue até o fim dos 12 meses.</p>
-      <p class="falta">[PARCELAMENTO DO ANUAL] Número de parcelas e valor de cada uma.</p>
+      <div class="p-cabeca">
+        <p class="selo">O plano completo</p>
+        <h3>Plano anual</h3>
+        <p class="preco"><small>R$</small>690 <span>por 12 meses</span></p>
+        <p class="resumo">Tudo o que a Escola tem.</p>
+        <ul class="ganho">
+          <li>À vista, equivale a <b>R$&nbsp;57,50 por mês</b>.</li>
+          <li>À vista, são <b>R$&nbsp;148,80 a menos</b> que doze meses do plano mensal.</li>
+        </ul>
+        <p class="falta">[PARCELAMENTO DO ANUAL] Número de parcelas e valor de cada uma.</p>
+      </div>
+      <div class="p-lista">
+        <ul class="entra">
+          <li>Os quatro Seminários, ao vivo, com a gravação de cada aula</li>
+          <li>O trecho e o áudio de cada dia</li>
+          <li>O texto semanal</li>
+          <li>O Cine LiterAstro e o Suporte</li>
+          <li>A turma, no Discord e no WhatsApp</li>
+          <li>A Astrologia gravada: cosmovisão, simbolismo e técnica</li>
+          <li>As novas aulas de Astrologia que entrarem ao longo do ano</li>
+          <li>A estante: A Psicologia das 12 Casas, Manual Prático de Astrologia, Astrologia em 4 Atos e Espelho de Vênus</li>
+        </ul>
+        <p class="prazo">Vale por 12 meses a partir da sua entrada.</p>
+        <p class="prazo">Nos primeiros 7 dias, você pode desistir; depois deles, não há reembolso, e o acesso segue até o fim dos 12 meses.</p>
+      </div>
       <div class="pe">
         <a class="botao ouro" data-plano="anual" href="https://wa.me/557192469207?text=Ol%C3%A1.%20Quero%20me%20matricular%20no%20plano%20anual%20da%20Escola%20LiterAstro.">Quero o plano anual</a>
         <p class="falta">[LINK DO CHECKOUT ANUAL] Enquanto não houver, este botão abre o WhatsApp.</p>
       </div>
     </article>
+    <article class="cartao plano mensal">
+      <div class="p-cabeca">
+        <h3>Plano mensal</h3>
+        <p class="preco"><small>R$</small>69,90 <span>por mês</span></p>
+        <p class="resumo">Os Seminários e a turma.</p>
+        <p class="prazo">Renova-se todo mês. Você cancela quando quiser, sem multa.</p>
+        <p class="prazo">Doze meses no plano mensal somam R$&nbsp;838,80.</p>
+      </div>
+      <div class="p-lista">
+        <ul class="entra">
+          <li>Os quatro Seminários, ao vivo, com a gravação de cada aula</li>
+          <li>O trecho e o áudio de cada dia</li>
+          <li>O texto semanal</li>
+          <li>O Cine LiterAstro e o Suporte</li>
+          <li>A turma, no Discord e no WhatsApp</li>
+          <li class="fora">Sem a Astrologia gravada</li>
+          <li class="fora">Sem a estante</li>
+        </ul>
+      </div>
+      <div class="pe">
+        <a class="botao vazado" data-plano="mensal" href="https://wa.me/557192469207?text=Ol%C3%A1.%20Quero%20me%20matricular%20no%20plano%20mensal%20da%20Escola%20LiterAstro.">Quero o plano mensal</a>
+        <p class="falta">[LINK DO CHECKOUT MENSAL] Enquanto não houver, este botão abre o WhatsApp.</p>
+      </div>
+    </article>
   </div>
+  <p class="falta">[PREÇO DOS PLANOS] Há uma sugestão de preço para os dois planos à espera da decisão do Guilherme. O motivo e as contas estão nas notas que acompanham esta prévia.</p>
   <p class="nota">O pagamento é feito na Kiwify. Nos primeiros 7 dias contados da liberação do acesso, você pode desistir e receber de volta todo o valor pago. Veja <a href="#garantia">as condições da garantia</a> e os <a href="/escola/termos/">termos de uso</a>.</p>
 </section>
 
@@ -850,6 +888,7 @@ html{scroll-padding-top:64px}
       <summary>Qual é a diferença entre o mensal e o anual?</summary>
       <div class="resposta">
         <p>O mensal dá os Seminários, o trecho e o áudio de cada dia, o texto semanal, o Cine LiterAstro, o Suporte e a turma. O anual dá tudo isso, mais a Astrologia gravada e a estante, por 12 meses a partir da sua entrada.</p>
+        <p>Para quem fica doze meses, o anual custa menos: R$&nbsp;690 à vista, contra R$&nbsp;838,80 no mensal.</p>
       </div>
     </details>
     <details>
