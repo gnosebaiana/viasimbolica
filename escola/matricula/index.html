@@ -24,33 +24,41 @@
   Identidade da Escola: vinho em degradê e papel, ouro uma vez só (o botão do plano anual), Cormorant nos títulos,
   EB Garamond no texto, Satoshi nos rótulos, composição centrada. Figuras só do acervo da casa, sem sombra.
 
+  ESTE COMENTÁRIO VAI AO AR com a página: qualquer pessoa o lê em "ver código-fonte". Ao publicar, apague o
+  bloco ANTES DE PUBLICAR inteiro, até o item 6. O detalhe de cada item fica fora do site, em
+  referencias/decisoes-pendentes-notion.md ("Página de matrícula da Escola LiterAstro").
   ANTES DE PUBLICAR, procure por class="falta": cada um é um dado ou uma decisão que ainda não existe.
    1. [LINK DO CHECKOUT MENSAL] e [LINK DO CHECKOUT ANUAL]: troque o href dos dois botões com data-plano
       pelo endereço do checkout (pay.kiwify.com.br) e apague os avisos. Enquanto não houver link, os botões
-      abrem o WhatsApp da secretaria. O anual antigo da Kiwify ("Anual teste") custa R$ 497: não serve aqui.
-   2. [PARCELAMENTO DO ANUAL]: o número de parcelas e o valor de cada uma, como aparecem na Kiwify.
-      Se a parcela em 12 vezes passar de R$ 69,90, avise o Guilherme antes: a conta "R$ 838,80 no mensal,
-      R$ 690 no anual" só vale à vista.
+      abrem o WhatsApp da secretaria. O checkout tem de ser o do produto novo, com os preços desta página.
+   2. [PARCELAMENTO DO ANUAL]: o número de parcelas e o valor de cada uma, como aparecem na Kiwify. Leia
+      antes o item do parcelamento nas notas.
    3. [FORMAS DE PAGAMENTO] e [TROCA DE PLANO]: nas perguntas frequentes.
    4. [ASTROLOGIA GRAVADA E MANUAL PRÁTICO], [AS AULAS QUE FALTAM DAS 12 CASAS] e [VALOR DA ESTANTE]:
-      o que a estante traz e quanto ela vale. O plano diz que a Astrologia gravada é, por enquanto, a segunda
-      turma do Manual Prático, que também aparece na estante.
-   5. [DIAS DO ÁUDIO], [HORÁRIO] e [MENSAL SEM A ASTROLOGIA GRAVADA]: três confirmações do Guilherme.
-  A CADA JANELA de inscrição: o título e as duas descrições aqui em cima, a imagem matricula.jpg, a data da
-  capa, o cartão em vinho dos Seminários (class "curso"), o bloco "O primeiro livro", a frase de datas dos
-  planos, "Os quatro Seminários, ao vivo" e "Quarenta semanas" (tabela e cartão do mensal), o passo III de
-  "Depois da matrícula", as perguntas sobre as edições e sobre entrar depois de janeiro, e o bloco
-  "Para entrar depois".
+      o que a estante traz e quanto ela vale.
+   5. [DIAS DO ÁUDIO], [HORÁRIO], [MENSAL SEM A ASTROLOGIA GRAVADA] e [LINK ANTES DA PRIMEIRA AULA]:
+      quatro confirmações do Guilherme.
+   6. A página /escola/termos/ sobe no mesmo push e tem a lista dela no cabeçalho.
+  A CADA JANELA de inscrição: a primeira linha deste comentário, o título e as duas descrições aqui em cima,
+  a imagem matricula.jpg, a data da capa, a nota "sem nunca ter lido Tolstói" (o autor muda em Os Noivos),
+  o cartão em vinho dos Seminários (class "curso"), a nota da pausa embaixo dos livros ("De 21 de junho a
+  9 de julho": muda depois de 9 de julho), o bloco "O primeiro livro", "o primeiro Seminário" na Astrologia
+  gravada, "Das 16 aulas, oito já foram dadas" na estante (muda a cada aula dada), a frase de datas dos
+  planos, "Os quatro Seminários, ao vivo" (tabela e cartão do mensal), "Quarenta semanas" e "Perto de
+  200 áudios no ano" (tabela), o passo III de "Depois da matrícula", as perguntas sobre as edições, sobre
+  entrar depois de janeiro e sobre a pausa do meio do ano (esta sai depois de 9 de julho), e o bloco
+  "Para entrar depois". As frases que contam os quatro livros do ano (capa, "O que é", cartão
+  "Literatura" e "Os livros de 2027") valem o ano todo: releia, sem obrigação de mudar.
   FORMULÁRIO do aviso: grava na planilha "Contatos do site" (Apps Script), produto "Escola LiterAstro · aviso da
   próxima janela". O endereço do Apps Script fica só no script do fim da página: o form não tem action, para
-  robô de formulário não achar o destino. Em endereço de teste (localhost, rede de casa, .local, prévia da
-  Vercel) ele não grava nada e a confirmação avisa: "Endereço de teste: este contato não foi gravado." O teste
-  de verdade, com linha na planilha, só no endereço publicado.
+  robô de formulário não achar o destino. Fora do endereço publicado (viasimbolica.com.br, com ou sem www),
+  isto é, em localhost, rede de casa, túnel ou prévia da Vercel, ele não grava nada e a confirmação avisa:
+  "Endereço de teste: este contato não foi gravado." O teste de verdade, com linha na planilha, só no
+  endereço publicado. Esse endereço está escrito no script (const local): se o domínio mudar, troque lá.
   PIXEL: para ligar o pixel da Meta, cole aqui o código-base com o ID do pixel. A página já dispara
-  "InitiateCheckout" nos botões de matrícula, "Contact" no WhatsApp e "Lead" no aviso, se o pixel existir.
-  Antes de ligar: o advogado revê "Dados pessoais" (o texto diz "Não vendemos nem repassamos seus dados a
-  ninguém"), a página ganha aviso de consentimento, e a correspondência avançada automática fica desligada
-  no Gerenciador de Eventos da Meta (ela lê o e-mail e o telefone do formulário).
+  "InitiateCheckout" nos botões de matrícula ("Contact" enquanto eles abrirem o WhatsApp), "Contact" nos
+  links do WhatsApp e "Lead" no aviso, se o pixel existir. Antes de ligar, siga o item "Pixel da Meta" das
+  notas (referencias/decisoes-pendentes-notion.md).
 -->
 <style>
 @font-face{font-family:"Cormorant";src:url("/escola/fontes/Cormorant-Variable.woff2") format("woff2");font-weight:300 700;font-display:swap}
@@ -578,7 +586,7 @@ html{scroll-padding-top:64px}
       </div>
     </li>
   </ol>
-  <p class="nota">Entre um livro e outro há uma semana de fechamento, sem leitura nova. De 21 de junho a 9 de julho, a Escola faz uma pausa, com o Cine LiterAstro, o encontro mensal em torno de um filme, e uma aula ao vivo. O ano se encerra na semana de 6 de dezembro.</p>
+  <p class="nota">Entre um livro e outro há uma semana de fechamento, sem leitura nova. De 21 de junho a 9 de julho, a Escola faz uma pausa, com uma aula ao vivo e o Cine LiterAstro, o encontro mensal em torno de um filme. O ano se encerra na semana de 6 de dezembro.</p>
 </section>
 
 <section class="faixa folha ilitch antes" id="primeiro-livro">
@@ -618,7 +626,7 @@ html{scroll-padding-top:64px}
       <li><b>Sempre</b> <span>O Suporte: transcrições, material de apoio e bibliografia.</span></li>
     </ul>
     <p class="nota">As aulas ao vivo são gravadas, e a gravação fica só para a turma.</p>
-    <p class="falta">[DIAS DO ÁUDIO] Todos os dias, ou de segunda a sexta nas semanas de leitura? O plano fala em cerca de 200 áudios no ano.</p>
+    <p class="falta">[DIAS DO ÁUDIO] Todos os dias, ou de segunda a sexta nas semanas de leitura? O plano fala em cerca de 200 áudios no ano. Confirmar também se o áudio chega pelo WhatsApp.</p>
   </div>
 </section>
 
@@ -810,18 +818,19 @@ html{scroll-padding-top:64px}
         <p>Ao vivo, no Discord, às segundas e quartas, das 20h às 22h. O link da sala chega na mensagem de boas-vindas.</p>
         <p>Na segunda, o Guilherme apresenta a leitura dele sobre o trecho da semana. Na quarta, a turma discute. Ligar a câmera e falar são escolhas suas: você pode assistir só ouvindo.</p>
         <p class="falta">[HORÁRIO] Confirmar se as 20h são do horário de Brasília.</p>
+        <p class="falta">[LINK ANTES DA PRIMEIRA AULA] Quem entra em 10 de janeiro recebe o link da sala e o acesso ao Discord antes das 20h do dia 11? Falta definir o horário da conferência diária da Kiwify.</p>
       </div>
     </details>
     <details>
       <summary>E se eu não puder assistir ao vivo?</summary>
       <div class="resposta">
-        <p>Você assiste depois, pela gravação. As aulas ao vivo são gravadas. A gravação fica disponível só para os alunos da Escola.</p>
+        <p>Você assiste depois. As aulas ao vivo são gravadas. A gravação fica disponível só para os alunos da Escola.</p>
       </div>
     </details>
     <details>
       <summary>Quanto tempo a Escola pede por dia?</summary>
       <div class="resposta">
-        <p>A Regra pede 30 minutos de leitura por dia, de segunda a sexta. No sábado, o estudo é reduzido, e o domingo é livre. Some a isso o áudio do dia, de cerca de cinco minutos, as duas aulas da semana, de duas horas cada uma, e o texto semanal.</p>
+        <p>A Regra pede 30 minutos de leitura por dia, de segunda a sexta. No sábado, o estudo é reduzido, e o domingo é livre. Some a isso o áudio do dia, de cerca de cinco minutos; as duas aulas da semana, de duas horas cada uma; e o texto semanal.</p>
       </div>
     </details>
     <details>
@@ -994,8 +1003,10 @@ html{scroll-padding-top:64px}
   const pixel = (evento, dados) => { try { if (window.fbq) window.fbq('track', evento, dados); } catch (e) {} };
   const chegada = new URLSearchParams(location.search);
   document.querySelectorAll('a[data-plano]').forEach(a => {
+    let zap = false;
     try {
       const u = new URL(a.href);
+      zap = /(^|\.)(wa\.me|whatsapp\.com)$/.test(u.hostname);
       if (/(^|\.)kiwify\.(com\.br|app)$/.test(u.hostname)) {
         ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'src', 'sck'].forEach(k => {
           if (chegada.get(k) && !u.searchParams.has(k)) u.searchParams.set(k, chegada.get(k));
@@ -1003,7 +1014,8 @@ html{scroll-padding-top:64px}
         a.href = u.toString();
       }
     } catch (e) {}
-    a.addEventListener('click', () => pixel('InitiateCheckout', { content_name: 'Escola LiterAstro · plano ' + a.dataset.plano }));
+    /* Enquanto o botão abrir o WhatsApp, o clique é um contato; com qualquer outro destino, é o começo do checkout. */
+    a.addEventListener('click', () => pixel(zap ? 'Contact' : 'InitiateCheckout', { content_name: 'Escola LiterAstro · plano ' + a.dataset.plano }));
   });
   document.querySelectorAll('a[data-zap]').forEach(a => a.addEventListener('click', () => pixel('Contact', { content_name: 'Escola LiterAstro · ' + a.dataset.zap })));
 
@@ -1015,7 +1027,7 @@ html{scroll-padding-top:64px}
   const form = caixa.querySelector('form'), feito = caixa.querySelector('.feito');
   const enviar = form.querySelector('button'), erroEnvio = form.querySelector('.envio');
   const TEXTO = enviar.textContent;
-  const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  const EMAIL = /^[^\s@<>()[\],;:"\\]+@(?:[^\s@<>()[\],;:"\\\/?#.]+\.)+[^\s@<>()[\],;:"\\\/?#.]{2,}$/;
   const origem = () => {
     const p = [];
     ['utm_source', 'utm_medium', 'utm_campaign'].forEach(k => { if (chegada.get(k)) p.push(chegada.get(k)); });
@@ -1030,15 +1042,17 @@ html{scroll-padding-top:64px}
     if (texto) campo.setAttribute('aria-invalid', 'true'); else campo.removeAttribute('aria-invalid');
   };
   form.addEventListener('input', e => { if (e.target.hasAttribute('aria-invalid')) marcar(e.target, ''); });
-  /* A tecla Seguinte (ou Enter) no nome e no e-mail leva ao próximo campo vazio, em vez de enviar o
-     formulário pela metade e acender os avisos dos campos que a pessoa ainda não viu. */
+  /* O Firefox guarda o botão desligado quando a página é recarregada: religa ao mostrar a página. */
+  addEventListener('pageshow', () => { if (!form.hidden && enviar.textContent === TEXTO) enviar.disabled = false; });
+  /* A tecla Seguinte (ou Enter) no nome e no e-mail sempre leva adiante: ao próximo campo vazio ou, se
+     não houver, ao campo seguinte. Só o telefone (tecla Enviar) e o botão enviam. */
   form.addEventListener('keydown', e => {
     if (e.key !== 'Enter' || e.isComposing) return;
     const ordem = [form.elements.nome, form.elements.email, form.elements.telefone];
     const i = ordem.indexOf(e.target);
-    if (i < 0) return;
-    const vazio = ordem.slice(i + 1).find(c => !c.value.trim());
-    if (vazio) { e.preventDefault(); vazio.focus(); }
+    if (i < 0 || i === ordem.length - 1) return;
+    e.preventDefault();
+    (ordem.slice(i + 1).find(c => !c.value.trim()) || ordem[i + 1]).focus();
   });
   form.addEventListener('submit', e => {
     e.preventDefault();
@@ -1057,12 +1071,14 @@ html{scroll-padding-top:64px}
       feito.querySelector('[data-nome]').textContent = nome.split(' ')[0];
       form.hidden = true; feito.hidden = false;
       feito.querySelector('h3').focus({ preventScroll: true });
+      /* A confirmação é mais baixa que o formulário: se o começo da caixa ficou acima da tela, traz a caixa de volta. */
+      if (caixa.getBoundingClientRect().top < 0) caixa.scrollIntoView({ block: 'center' });
     };
-    const falhou = () => { enviar.disabled = false; enviar.textContent = TEXTO; erroEnvio.textContent = 'Não consegui registrar agora. Confira a sua conexão e tente de novo.'; };
-    /* Em endereço de teste não grava, e a confirmação diz isso: máquina local, rede de casa, nomes
-       .local e prévias da Vercel. O teste de verdade é feito no endereço publicado. */
-    const h = location.hostname;
-    const local = !h || /^(localhost|0\.0\.0\.0|127(\.\d+){3}|\[::1?\]|10(\.\d+){3}|192\.168(\.\d+){2}|172\.(1[6-9]|2\d|3[01])(\.\d+){2})$/.test(h) || /\.(local|localhost|test|vercel\.app)$/.test(h);
+    const falhou = () => { enviar.disabled = false; enviar.textContent = TEXTO; erroEnvio.textContent = 'Não conseguimos registrar agora. Confira a sua conexão e tente de novo. Se não der certo, escreva para a secretaria pelo WhatsApp, (71)\u00a099246-9207.'; };
+    /* Fora do endereço publicado não grava, e a confirmação diz isso: máquina local, rede de casa, túnel,
+       prévia da Vercel ou cópia da página em outro domínio. O teste de verdade é feito no endereço publicado.
+       Se a página mudar de domínio, troque o endereço abaixo: fora dele, nenhum contato é gravado. */
+    const local = !/^(www\.)?viasimbolica\.com\.br\.?$/.test(location.hostname);
     if (c.site.value || local) { setTimeout(() => { feito.querySelector('[data-teste]').hidden = !local; pronto(); }, 400); return; }
     const dados = new URLSearchParams({
       nome, email, telefone: tel,
