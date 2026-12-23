@@ -1,0 +1,11 @@
+art/
+out/
+v/
+*.mp4
+*.wav
+*.ttf
+*.mid
+words.json
+sherpa-onnx-*/
+__pycache__/
+folha*.jpg
