@@ -19,15 +19,15 @@
 <link rel="preload" href="/escola/img/retabulo-celular.webp" as="image" media="(max-width:760px)">
 <!--
   Página de matrícula da Escola LiterAstro (versão de 22/12/2026, janela de janeiro de 2027).
-  Fonte dos dados: referencias/pacote-guiga-2026-12-22 (o plano de 2027, o ano semana a semana e os textos
+  Fonte dos dados: o pacote de 22/12/2026 (o plano de 2027, o ano semana a semana e os textos
   de matrícula, cancelamento e reembolso). Preços, datas e condições foram copiados de lá.
   Identidade da Escola: vinho em degradê e papel, ouro uma vez só (o botão do plano anual), Cormorant nos títulos,
   EB Garamond no texto, Satoshi nos rótulos, composição centrada. Figuras só do acervo da casa, sem sombra.
 
-  ESTE COMENTÁRIO VAI AO AR com a página: qualquer pessoa o lê em "ver código-fonte". Ao publicar, apague o
-  bloco ANTES DE PUBLICAR inteiro, até o item 6. O detalhe de cada item fica fora do site, em
-  referencias/decisoes-pendentes-notion.md ("Página de matrícula da Escola LiterAstro").
-  ANTES DE PUBLICAR, procure por class="falta": cada um é um dado ou uma decisão que ainda não existe.
+  ESTE COMENTÁRIO VAI AO AR com a página: qualquer pessoa o lê em "ver código-fonte".
+  ANTES DE PUBLICAR (ao publicar, apague este bloco inteiro, desta linha até o item 6; o detalhe de cada item
+  está em referencias/decisoes-pendentes-notion.md, "Página de matrícula da Escola LiterAstro"):
+  procure por class="falta": cada um é um dado ou uma decisão que ainda não existe.
    1. [LINK DO CHECKOUT MENSAL] e [LINK DO CHECKOUT ANUAL]: troque o href dos dois botões com data-plano
       pelo endereço do checkout (pay.kiwify.com.br) e apague os avisos. Enquanto não houver link, os botões
       abrem o WhatsApp da secretaria. O checkout tem de ser o do produto novo, com os preços desta página.
@@ -1027,7 +1027,7 @@ html{scroll-padding-top:64px}
   const form = caixa.querySelector('form'), feito = caixa.querySelector('.feito');
   const enviar = form.querySelector('button'), erroEnvio = form.querySelector('.envio');
   const TEXTO = enviar.textContent;
-  const EMAIL = /^[^\s@<>()[\],;:"\\]+@(?:[^\s@<>()[\],;:"\\\/?#.]+\.)+[^\s@<>()[\],;:"\\\/?#.]{2,}$/;
+  const EMAIL = /^[^\s@<>()[\],;:"\\\u2000-\u206f]+@(?:[^\s@<>()[\],;:"\\\/?#.!$%&'*+=^_`{|}~\u00a1-\u00bf\u2000-\u206f]+\.)+[^\s@<>()[\],;:"\\\/?#.!$%&'*+=^_`{|}~\u00a1-\u00bf\u2000-\u206f]{2,}$/;
   const origem = () => {
     const p = [];
     ['utm_source', 'utm_medium', 'utm_campaign'].forEach(k => { if (chegada.get(k)) p.push(chegada.get(k)); });
@@ -1058,7 +1058,7 @@ html{scroll-padding-top:64px}
     e.preventDefault();
     const c = form.elements;
     const nome = c.nome.value.trim().replace(/\s+/g, ' ');
-    const email = c.email.value.trim().toLowerCase();
+    const email = c.email.value.replace(/[\u00ad\u200b-\u200f\u202a-\u202e\u2060-\u2069\ufeff]/g, '').trim().toLowerCase();
     const tel = c.telefone.value.replace(/[^\d+]/g, '');
     marcar(c.nome, nome.length < 2 ? 'Escreva o seu nome.' : '');
     marcar(c.email, !EMAIL.test(email) ? 'Confira o e-mail.' : email.length > 60 ? 'Use um e-mail de até 60 caracteres.' : '');
