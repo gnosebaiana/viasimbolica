@@ -644,6 +644,7 @@
    "origem": utm_source/utm_medium/utm_campaign, ou ?origem=, ou o site de onde
    a pessoa veio, ou "direto". */
 (function () {
+  var PAINEL = 'https://via-simbolica-cartas.vercel.app/api/inscricao';
   var PLANILHA = 'https://script.google.com/macros/s/AKfycbzlSehDlHXqCe-Wgx02_WAEtPvBhAuPBYfOpXM03Th8-OWeOS0ZXRS2SvNGPxpQSDgd/exec';
   var caixa = document.getElementById('inscricao');
   var form = caixa.querySelector('form');
@@ -708,6 +709,14 @@
       nome: nome, email: email,
       produto: 'Correspondências', origem: 'e-mail: ' + email + ' · origem: ' + ORIGEM, pagina: location.pathname
     });
+    // O leitor entra tambem no painel das Correspondencias. Se o painel falhar, tenta mais uma vez;
+    // a inscricao nao depende disso, porque a planilha continua recebendo tudo.
+    (function painel(vezes) {
+      fetch(PAINEL, { method: 'POST', keepalive: true, body: JSON.stringify({ nome: nome, email: email, origem: ORIGEM }) })
+        .then(function (r) { if (r.status >= 500) throw new Error('painel'); })
+        .catch(function () { if (vezes) setTimeout(function () { painel(vezes - 1); }, 2000); });
+    })(1);
+
     // no-cors: a resposta e opaca, mas a promessa so se cumpre quando o pedido chegou ao servidor.
     var limite = new Promise(function (_, rej) { setTimeout(function () { rej(new Error('tempo')); }, 15000); });
     Promise.race([fetch(PLANILHA, { method: 'POST', mode: 'no-cors', body: dados }), limite])
